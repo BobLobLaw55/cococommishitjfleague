@@ -1,5 +1,5 @@
 {
- "updated": "Saturday, Nov 28, 2026 · 7:00 AM ET",
+ "updated": "Sunday, Nov 29, 2026 · 7:00 AM ET",
  "week": 12,
  "ticker": [
   [
@@ -41,47 +41,59 @@
  ],
  "wire": [
   {
-   "t": "The Pittsburgh defense scored 28.0 on the McCallyCockin(his butt) bench Friday, the best defensive score of Week 12 so far. Pittsburgh held Denver to 3 points with two interceptions, a fumble recovery, three sacks and two defensive touchdowns; I'm starting the Tampa Bay defense, which plays Monday night.",
-   "src": "Sleeper stats",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
+   "t": "Skatabooboo projects to 97.27 against Likely Cookin That Diaper's 111.36, which makes ClaytonBigsbi about 30 percent to win his first game of the season. That's 3.90 now plus 93.37 in Sleeper projections from eight Sunday starters, led by Trevor Lawrence (21.3) and Cam Skattebo (16.3); Likely Cookin That Diaper has five starters left for 57.10.",
+   "src": "Sleeper projections",
+   "url": "https://api.sleeper.com/projections/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   },
   {
-   "t": "I Pulled My McCaff leads McCallyCockin(his butt) 34.10 to 29.10 after Jaylen Warren's 5.6 on Black Friday. Hing1eMcCring13berry has seven starters left and I have seven, with Bhayshul Tuten now listed Out on Sleeper and still in my lineup.",
+   "t": "Brock Purdy is still listed Out and still in the JTWaddlesHisPurdyJohnson lineup, with Kirk Cousins, projected for 17.55, on the bench. Minnesota plays Atlanta Sunday, so GeorigaGoocher has until kickoff to make the swap; PickensMyPukaHurts! leads 46.54 to 10.30.",
    "src": "Sleeper",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
   },
   {
-   "t": "Bo Nix scored 1.46 for bo’sBENdingyouover😘😘 in Pittsburgh, a day after tballsmccall renamed the team after him. He threw for 169 yards with two interceptions and a lost fumble, and Sam LaPorta's 14.4 sat on the bench from Thursday.",
-   "src": "Sleeper stats",
-   "url": "https://api.sleeper.com/stats/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&order_by=pts_ppr"
+   "t": "Bhayshul Tuten is still listed Out and still in my lineup. Alvin Kamara, projected for 5.32, is the swap; it moves me from about 29 to 35 percent against I Pulled My McCaff, which projects to win 131.04 to 113.20.",
+   "src": "Sleeper projections",
+   "url": "https://api.sleeper.com/projections/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   },
   {
-   "t": "Jonah Coleman caught eight passes for 15.2, and Allen-tents & Purposes is up to 148.94 against Your Mom’s Magic Dick's 19.60. RedDevil904 has only Parker Washington, listed Out on Sleeper, and the Seattle defense left; Travis Hunter, added Friday, is on the bench.",
+   "t": "Parker Washington is listed Out and still in the Allen-tents & Purposes lineup, and it doesn't matter. RedDevil904 leads 148.94 to 19.60 and projects to 155.94 against 131.20; Cavemanfsu needs all eight Sunday starters, including Joe Burrow, Ja'Marr Chase and Trey McBride, to go off.",
    "src": "Sleeper",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
   },
   {
-   "t": "DK Metcalf caught a touchdown for 12.6, moving Slippery Balls to 32.52, still 67.38 behind Rome Alone. Shootyeah has five starters left on Sunday.",
-   "src": "Sleeper stats",
-   "url": "https://api.sleeper.com/stats/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&order_by=pts_ppr"
+   "t": "Slippery Balls is the favorite for the Week 12 can at about 29 percent, projecting to 89.32. JTWaddlesHisPurdyJohnson is next at 23, then Skatabooboo at 20 and bo’sBENdingyouover😘😘 at 11.",
+   "src": "Sleeper projections",
+   "url": "https://api.sleeper.com/projections/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   },
   {
-   "t": "Brock Purdy is listed Out on Sleeper and still in the JTWaddlesHisPurdyJohnson lineup, which has 10.30 after Jaylen Waddle's 10.3. Kirk Cousins is on the GeorigaGoocher bench; PickensMyPukaHurts! leads 46.54 to 10.30 after the Denver defense's 7.0.",
+   "t": "Tee Higgins and Saquon Barkley are both questionable on Sleeper for Slippery Balls. Barkley already played Thursday and scored 0.7; Higgins plays at home against New Orleans with Garrett Wilson, Braelon Allen and Tre Tucker also left.",
    "src": "Sleeper",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
   },
   {
-   "t": "Pat Bryant scored 8.2 for YourMomsGivin’ Bijan’s, which leads bo’sBENdingyouover😘😘 58.00 to 17.36. That's a 40.64 margin with six starters left, ahead of the 23.6 Shit Show pick.",
-   "src": "Sleeper",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
+   "t": "Brock Bowers is questionable on Sleeper and in the bo’sBENdingyouover😘😘 lineup, projected for 14.1. YourMomsGivin’ Bijan’s leads 58.00 to 17.36 and projects to win 141.50 to 105.66.",
+   "src": "Sleeper projections",
+   "url": "https://api.sleeper.com/projections/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   },
   {
-   "t": "Two waiver moves since Friday's edition: DuvalTiliFall claimed the Jacksonville defense for San Francisco, and Cavemanfsu cut Kenny Gainwell. RedDevil904 dropped Kimani Vidal for Travis Hunter.",
+   "t": "No transactions since Friday. The last Week 12 move was Cavemanfsu cutting Kenny Gainwell; DuvalTiliFall's Jacksonville defense claim and RedDevil904's Travis Hunter add came earlier Friday.",
    "src": "Sleeper transactions",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/12"
   }
  ],
  "stories": [
+  {
+   "id": "sun12",
+   "kicker": "Sunday",
+   "title": "Skatabooboo is 30 percent to win a football game, and I'm 29 percent with a guy listed Out in my lineup",
+   "dek": "ClaytonBigsbi has eight starters left against five, the Blowie pick is in trouble, Brock Purdy is still in the JTWaddlesHisPurdyJohnson lineup, and Slippery Balls is the can favorite.",
+   "body": [
+    "Here's the sentence I didn't expect to type in November: Skatabooboo has a real chance. It's 3.90 to 54.26, which looks like a funeral, but ClaytonBigsbi has eight starters left and DuvalTiliFall has five. Sleeper projects Skatabooboo for 93.37 more, with Trevor Lawrence at 21.3 and Cam Skattebo at 16.3, and Likely Cookin That Diaper for 57.10. Final projection: 111.36 to 97.27. That's about 30 percent for the first win of the season, and it would also blow up my Blowie pick at 38.9.",
+    "Now my problem. I Pulled My McCaff leads me 34.10 to 29.10, and Sleeper has it finishing 131.04 to 113.20. Bhayshul Tuten is listed Out and is still in my lineup. Alvin Kamara is on the bench, projected for 5.32, and swapping him in only moves me from 29 percent to 35. That's not a strategy, that's a prayer with a running back attached. The Pittsburgh defense's 28.0 is still sitting on my bench from Friday, by the way. I check on it like an ex's Instagram.",
+    "GeorigaGoocher has the same issue with more at stake: Brock Purdy is listed Out and still at quarterback for JTWaddlesHisPurdyJohnson, with Kirk Cousins projected for 17.55 on the bench. Make the swap, man. PickensMyPukaHurts! leads 46.54 to 10.30. Parker Washington is listed Out for Allen-tents & Purposes too, but RedDevil904 is up 129.34 and projects to win 155.94 to 131.20, so nobody cares.",
+    "The can, as of 7 AM: Slippery Balls 29 percent at 32.52 with five starters left, JTWaddlesHisPurdyJohnson 23, Skatabooboo 20, bo’sBENdingyouover😘😘 11, me 6. Rome Alone has 99.90 and three running backs left, so Shootyeah's best hope is Tee Higgins, who's questionable. tballsmccall, the Week 11 video is now five days late. Set your lineups. I mean me. I'm talking to me."
+   ]
+  },
   {
    "id": "sat12",
    "kicker": "Black Friday",
@@ -116,18 +128,6 @@
     "Week 12 Matchup of the Week is I Pulled My McCaff against McCallyCockin(his butt), a 260.7 total, the highest on the board. I'm the dog by 17.5. Hing1eMcCring13berry is at 90 percent, I'm at 87, and the loser is looking over his shoulder at Your Mom’s Magic Dick.",
     "Shit Show of the Week: YourMomsGivin’ Bijan’s against bo’sBENdingyouover😘😘. Two teams at 2 and 1 percent, playing for nothing but pride and the can. Blowie of the Week: Likely Cookin That Diaper over Skatabooboo by 38.9, the biggest spread of the week.",
     "Full write-ups are in The Picks. I picked against myself. It hurt to type."
-   ]
-  },
-  {
-   "id": "tue11",
-   "kicker": "Week 11 Recap",
-   "title": "tballsmccall drinks by 1.50, Rome Alone finishes the upset, and Chig Okonkwo comes up 1.28 short",
-   "dek": "Chase Brown needed 10.1 and got 8.6. Rome Alone goes to 7‑4, PickensMyPukaHurts! survives by a point, and Week 12 starts Wednesday.",
-   "body": [
-    "Monday night settled all three things it had left. Chase Brown scored 8.6 for bo’sBENdingyouover😘😘, 1.5 short of what tballsmccall needed, so the final is 74.90, the lowest score of Week 11 by 1.50. GeorigaGoocher, who spent Sunday night staring at a can, is off the hook at 76.40. tballsmccall, you're up. Video in the league chat.",
-    "Jayden Daniels scored 17.06, not 44.94, and Rome Alone beat I Pulled My McCaff 139.94 to 112.06. A week after owing the can, Marco_Polo is 7‑4 and at 85 percent in Erection Projections. I Pulled My McCaff is 6‑5 with 1,530.28 points, the most in the league, and a 90‑31 all-play. That record is a crime against math.",
-    "Chig Okonkwo needed 11.88 and scored 10.6, so PickensMyPukaHurts! beat YourMomsGivin’ Bijan’s 131.90 to 130.62. That's the closest game of the week and the highest losing score, and it puts YourMomsDildo at 4‑7 and 2 percent. Joe Burrow and Ja’Marr Chase closed out Your Mom’s Magic Dick's 113.00 to 89.54 win over Skatabooboo, Cavemanfsu's fourth straight, but it didn't cover.",
-    "The top: Likely Cookin That Diaper scored 148.16, the high of the week, and Allen-tents & Purposes won by 65.26, the blowout. Both are 8‑3. My game: McCallyCockin(his butt) 115.16, bo’sBENdingyouover😘😘 74.90, and I'm 7‑4. My reward is I Pulled My McCaff in Week 12, and the line says I'm getting 17.5. Week 12 starts Wednesday night in Los Angeles, and Thanksgiving has three games. Set your lineups early."
    ]
   }
  ],
@@ -447,13 +447,12 @@
    "w7": "vs. Skatabooboo · Line: Likely Cookin That Diaper -37.9, total 211.1",
    "inj": [
     "Mike Evans (Questionable on Sleeper)",
-    "Lamar Jackson (IR)",
-    "Isaiah Likely (Questionable on Sleeper)"
+    "Lamar Jackson (IR)"
    ],
    "body": [
     "8‑3, tied for first, with 1,380.30 points and a 77‑44 all-play.",
     "Week 11: beat Slippery Balls 148.16 to 88.16, the high score of the week. Travis Kelce 25.4, Patrick Mahomes 24.96, Mike Evans 22.9, Antonio Williams 21.2. Fernando Mendoza had 23.88 on the bench.",
-    "Week 12: leads Skatabooboo 54.26 to 3.90. James Cook III 19.5, Kyren Williams 16.5, Travis Kelce 11.1 on four catches, Patrick Mahomes 7.16. Drake London, Antonio Williams, Adonai Mitchell, Isaiah Likely and the Jacksonville defense, claimed Friday for San Francisco, play Sunday."
+    "Week 12: leads Skatabooboo 54.26 to 3.90 with five starters left, but Sleeper projects it to finish 111.36 to 97.27, about 70 percent. James Cook III 19.5, Kyren Williams 16.5, Travis Kelce 11.1 on four catches. Drake London, Antonio Williams, Adonai Mitchell, Isaiah Likely and the Jacksonville defense play Sunday."
    ]
   },
   {
@@ -479,7 +478,7 @@
    "body": [
     "First place at 8‑3 with 1,542.36 points and an 89‑32 all-play. Four straight wins.",
     "Week 11: beat JTWaddlesHisPurdyJohnson 141.66 to 76.40 (+65.26), the blowout of the week, with Josh Allen at 12.16. Jonah Coleman 34.9, Jahmyr Gibbs 27.8, and the Chicago defense's 17.0 won the Week 11 payout.",
-    "Week 12: leads Your Mom’s Magic Dick 148.94 to 19.60. Jahmyr Gibbs 49.2, DeVonta Smith 45.0, D'Andre Swift 29.2, Jonah Coleman 15.2. Parker Washington is listed Out and still in the lineup; Travis Hunter, added Friday, is on the bench."
+    "Week 12: leads Your Mom’s Magic Dick 148.94 to 19.60. Jahmyr Gibbs 49.2, DeVonta Smith 45.0, D'Andre Swift 29.2, Jonah Coleman 15.2. Only the Seattle defense is left; Parker Washington is listed Out and in the lineup. Projects to 155.94, about 84 percent."
    ]
   },
   {
@@ -503,7 +502,7 @@
    "body": [
     "6‑5 with 1,530.28 points, second in the league, and a 90‑31 all-play, the best in the league.",
     "Week 11: lost to Rome Alone 139.94 to 112.06. Jayden Daniels scored 17.06 on Monday night; Malik Nabers 18.5, George Kittle 18.4. Keon Coleman scored 3.7 with Brian Thomas Jr. (8.8) on the bench.",
-    "Week 12: leads McCallyCockin(his butt) 34.10 to 29.10 after Jaylen Warren's 5.6 on Friday. Blake Corum 28.5. Jayden Daniels, Christian McCaffrey, Malik Nabers, Nico Collins, KC Concepcion Jr., George Kittle and the New Orleans defense play Sunday."
+    "Week 12: leads McCallyCockin(his butt) 34.10 to 29.10 and projects to win 131.04 to 113.20. Blake Corum 28.5. Jayden Daniels, Christian McCaffrey, Malik Nabers, Nico Collins, KC Concepcion Jr., George Kittle and the New Orleans defense play Sunday."
    ]
   },
   {
@@ -521,13 +520,12 @@
    ],
    "w7": "vs. JTWaddlesHisPurdyJohnson · Line: PickensMyPukaHurts! -18.3, total 228.5",
    "inj": [
-    "Derrick Henry (Questionable on Sleeper)",
     "Puka Nacua (IR)"
    ],
    "body": [
     "7‑4 and third, with 1,357.46 points. Two straight wins.",
     "Week 11: beat YourMomsGivin’ Bijan’s 131.90 to 130.62, the closest game of the week. Dak Prescott scored 35.9, the best starter score of Week 11, and George Pickens 23.8. Cade Otton, picked up Wednesday, scored 1.8.",
-    "Week 12: leads JTWaddlesHisPurdyJohnson 46.54 to 10.30. Dak Prescott 25.54, George Pickens 11.7, the Denver defense 7.0 on Friday, Josh Downs 2.3. Derrick Henry is questionable for Sunday."
+    "Week 12: leads JTWaddlesHisPurdyJohnson 46.54 to 10.30 and projects to win 112.74 to 94.30. Dak Prescott 25.54, George Pickens 11.7, the Denver defense 7.0. Derrick Henry, Chris Rodriguez Jr., Zay Flowers and Kyle Pitts Sr. play Sunday; Jalen Coker plays Monday."
    ]
   },
   {
@@ -545,14 +543,14 @@
    ],
    "w7": "vs. I Pulled My McCaff · Line: I Pulled My McCaff -19.5, total 260.7",
    "inj": [
-    "Drake Maye (IR)",
+    "Drake Maye (Out on Sleeper)",
     "RJ Harvey (IR)",
     "Bhayshul Tuten (Out on Sleeper)"
    ],
    "body": [
     "7‑4 and fourth with 1,337.36 points.",
     "Week 11: beat bo’sBENdingyouover😘😘 115.16 to 74.90. DJ Moore scored 23.1, C.J. Stroud 21.46 and Breece Hall 19.0. Samaje Perine had 13.7 on the bench, and Bhayshul Tuten started for 8.3.",
-    "Week 12: trails I Pulled My McCaff 34.10 to 29.10. Amon-Ra St. Brown 21.6, Luther Burden III 7.5. The Pittsburgh defense scored 28.0 on the bench Friday while Tampa Bay waits for Monday. Bhayshul Tuten is listed Out and still in the lineup; Alvin Kamara is on the bench."
+    "Week 12: trails I Pulled My McCaff 34.10 to 29.10 and projects to lose 131.04 to 113.20. The Pittsburgh defense's 28.0 is on the bench. Bhayshul Tuten is listed Out and still in the lineup; Alvin Kamara (5.32 projected) would move it from 29 to 35 percent."
    ]
   },
   {
@@ -572,12 +570,12 @@
    "inj": [
     "Caleb Williams (Questionable on Sleeper)",
     "Colston Loveland (Out on Sleeper)",
-    "Jordan Addison (Doubtful on Sleeper)"
+    "Jordan Addison (Out on Sleeper)"
    ],
    "body": [
     "7‑4 and fifth, with 1,327.46 points.",
     "Week 11: beat I Pulled My McCaff 139.94 to 112.06, a week after scoring 71.60 and owing the can. CeeDee Lamb 30.2, Ashton Jeanty 28.9, Jameson Williams 20.3, Bucky Irving 19.0. Seth McGowan started and scored 1.8.",
-    "Week 12: leads Slippery Balls 99.90 to 32.52. Rome Odunze 27.7, Caleb Williams 26.3, CeeDee Lamb 20.4, Jameson Williams 14.0, the Rams defense 12.0. Ashton Jeanty, Rhamondre Stevenson and Bucky Irving are left."
+    "Week 12: leads Slippery Balls 99.90 to 32.52 and projects to 148.50, about 99 percent. Rome Odunze 27.7, Caleb Williams 26.3, CeeDee Lamb 20.4. Rhamondre Stevenson, Ashton Jeanty and Bucky Irving are left."
    ]
   },
   {
@@ -595,13 +593,12 @@
    ],
    "w7": "vs. bo’sBENdingyouover😘😘 · Line: YourMomsGivin’ Bijan’s -21.6, total 233.3",
    "inj": [
-    "Tetairoa McMillan (Questionable on Sleeper)",
     "Christian Watson (Out on Sleeper)"
    ],
    "body": [
     "4‑7 with 1,402.22 points, fourth in the league, and a 71‑50 all-play.",
     "Week 11: lost to PickensMyPukaHurts! 131.90 to 130.62, the highest losing score of the week. Chuba Hubbard 26.0, Javonte Williams 24.1 and Cam Ward 23.22. Chig Okonkwo needed 11.88 on Monday night and scored 10.6.",
-    "Week 12: leads bo’sBENdingyouover😘😘 58.00 to 17.36. Javonte Williams 33.3, Christian Watson 16.5, Pat Bryant 8.2. Deshaun Watson starts at quarterback Sunday. 2 percent."
+    "Week 12: leads bo’sBENdingyouover😘😘 58.00 to 17.36 and projects to win 141.50 to 105.66. Javonte Williams 33.3, Christian Watson 16.5. Deshaun Watson, Bijan Robinson and Harold Fannin Jr. play Sunday; Chuba Hubbard and Tetairoa McMillan Monday."
    ]
   },
   {
@@ -621,9 +618,7 @@
    "w7": "vs. PickensMyPukaHurts! · Line: PickensMyPukaHurts! -18.3, total 228.5",
    "inj": [
     "Tyrone Tracy Jr. (IR)",
-    "Dalton Schultz (Questionable on Sleeper)",
-    "Jakobi Meyers (Questionable on Sleeper)",
-    "Juwan Johnson (Questionable on Sleeper)",
+    "Juwan Johnson (Out on Sleeper)",
     "Jake Ferguson (Out on Sleeper)",
     "Brian Robinson Jr. (IR)",
     "Brock Purdy (Out on Sleeper)"
@@ -631,7 +626,7 @@
    "body": [
     "5‑6 with 1,156.26 points and a 49‑72 all-play.",
     "Week 11: lost to Allen-tents & Purposes 141.66 to 76.40. The Minnesota defense scored 0.0, Dalton Schultz and Ryan Flournoy 2.1 each, and Rashod Bateman (15.7) and Jakobi Meyers (12.5) were on the bench. Escaped the can by 1.50.",
-    "Week 12: trails PickensMyPukaHurts! 46.54 to 10.30 after Jaylen Waddle's 10.3. Brock Purdy is listed Out and still in the lineup, with Kirk Cousins on the bench. Roughly 21 percent to post the low score."
+    "Week 12: trails PickensMyPukaHurts! 46.54 to 10.30. Brock Purdy is listed Out and still in the lineup, with Kirk Cousins (17.55 projected) on the bench and Minnesota playing Sunday. About 23 percent to post the low score."
    ]
   },
   {
@@ -651,14 +646,12 @@
    ],
    "w7": "vs. YourMomsGivin’ Bijan’s · Line: YourMomsGivin’ Bijan’s -21.6, total 233.3",
    "inj": [
-    "Brock Bowers (Questionable on Sleeper)",
-    "Drew Lock (Questionable on Sleeper)",
-    "Jaxon Smith-Njigba (Questionable on Sleeper)"
+    "Brock Bowers (Questionable on Sleeper)"
    ],
    "body": [
     "5‑6 with 1,164.52 points and a 40‑81 all-play. Three-game win streak snapped.",
     "Week 11: lost to McCallyCockin(his butt) 115.16 to 74.90, the lowest score of the week. Ladd McConkey 20.7 and Justice Hill 17.6; Chase Brown 8.6 and Brock Bowers 0.0. tballsmccall owes the can.",
-    "Week 12: trails YourMomsGivin’ Bijan’s 58.00 to 17.36. Kyle Monangai 15.9, Bo Nix 1.46 the day after the rename. Sam LaPorta scored 14.4 on the bench; Brock Bowers and Jaxon Smith-Njigba are questionable for Sunday."
+    "Week 12: trails YourMomsGivin’ Bijan’s 58.00 to 17.36. Kyle Monangai 15.9, Bo Nix 1.46. Sam LaPorta scored 14.4 on the bench. Jaxon Smith-Njigba (24.2 projected) and Brock Bowers, questionable, play Sunday. About 11 percent for a second straight can."
    ]
   },
   {
@@ -681,7 +674,7 @@
    "body": [
     "6‑5 with four straight wins and 1,313.16 points.",
     "Week 11: beat Skatabooboo 113.00 to 89.54. Emmett Johnson 24.3, Joe Burrow 19.9, the Houston defense 15.0, Trey McBride 14.8 and Carnell Tate 14.8. Aaron Jones Sr. had 11.3 on the bench.",
-    "Week 12: trails Allen-tents & Purposes 148.94 to 19.60, all of it Emmett Johnson. Eight starters left, including Joe Burrow, Ja'Marr Chase and Trey McBride. Cut Kenny Gainwell Friday. 35 percent to make it."
+    "Week 12: trails Allen-tents & Purposes 148.94 to 19.60, all of it Emmett Johnson. Eight starters left, including Joe Burrow, Ja'Marr Chase and Trey McBride; Sleeper projects 131.20 to 155.94, about 16 percent."
    ]
   },
   {
@@ -700,10 +693,10 @@
    ],
    "w7": "vs. Rome Alone · Line: Rome Alone -20.8, total 220.5",
    "inj": [
-    "Woody Marks (Questionable on Sleeper)",
-    "Omar Cooper Jr. (Questionable on Sleeper)",
+    "Omar Cooper Jr. (Out on Sleeper)",
     "Saquon Barkley (Questionable on Sleeper)",
     "Josh Jacobs (Out on Sleeper)",
+    "Tee Higgins (Questionable on Sleeper)",
     "J.K. Dobbins (Suspended on Sleeper)",
     "Romeo Doubs (IR)",
     "Wan'Dale Robinson (IR)",
@@ -712,7 +705,7 @@
    "body": [
     "3‑8 with 1,098.42 points. Eliminated.",
     "Week 11: lost to Likely Cookin That Diaper 148.16 to 88.16. Jared Goff 21.36, Saquon Barkley 13.5, Tee Higgins 12.3, DK Metcalf 1.2. The bench scored 0.00.",
-    "Week 12: trails Rome Alone 99.90 to 32.52. Jared Goff 15.82, DK Metcalf 12.6, Tucker Kraft 3.4 on three catches, Saquon Barkley 0.7. Roughly 29 percent to post the low score, the highest in the league."
+    "Week 12: trails Rome Alone 99.90 to 32.52 and projects to 89.32. Tee Higgins, Garrett Wilson, Braelon Allen, Tre Tucker and the Cincinnati defense are left. About 29 percent to post the low score, the highest in the league."
    ]
   },
   {
@@ -736,11 +729,19 @@
    "body": [
     "0‑11 with 941.36 points. Eliminated.",
     "Week 11: lost to Your Mom’s Magic Dick 113.00 to 89.54, inside the 33.8-point line. David Montgomery 15.4, Chimere Dike 13.3, Mike Gesicki 12.7. Xavier Worthy had 11.8 on the bench. Picked up Chris Godwin Jr. and the Carolina defense.",
-    "Week 12: trails Likely Cookin That Diaper 54.26 to 3.90, all of it Rashee Rice. Eight starters left on Sunday. Roughly 20 percent to post the low score again."
+    "Week 12: trails Likely Cookin That Diaper 54.26 to 3.90, but has eight starters left to five and projects to 97.27 against 111.36. About 30 percent for the first win of the season, and 20 percent for the low score."
    ]
   }
  ],
  "rumors": [
+  {
+   "src": "Developing",
+   "t": "ClaytonBigsbi has reportedly set up a folding table in his garage labeled Victory Party and is said to have bought one balloon, on the grounds that a 30 percent chance only justifies 30 percent of a party."
+  },
+  {
+   "src": "Per league sources",
+   "t": "Bill_Buttlicker is said to have written Pittsburgh's 28.0 on a sticky note and stuck it to his bathroom mirror so he remembers every morning. Witnesses report he has also started calling the Tampa Bay defense by a nickname this site can't print."
+  },
   {
    "src": "Developing",
    "t": "tballsmccall has reportedly renamed his team after Bo Nix as a legal strategy, on the theory that a team called MarcusbetterLockNjigba can't owe a shotgun if it no longer exists. Co-commissioner RedDevil904 is said to have ruled that the can follows the username."
@@ -764,14 +765,6 @@
   {
    "src": "Unconfirmed",
    "t": "YourMomsDildo is believed to have sent Javonte Williams a fruit basket after the 33.3, and then cut the fruit basket for a defense. Deshaun Watson reportedly found out from the Sleeper notification."
-  },
-  {
-   "src": "Per league sources",
-   "t": "Shootyeah has reportedly asked whether DK Metcalf's touchdown can be applied retroactively to Week 9, when Slippery Balls drank with 69.60. League sources say cans are non-refundable."
-  },
-  {
-   "src": "Developing",
-   "t": "Bill_Buttlicker has reportedly filed a motion with himself, as co-commissioner, to count bench defenses in Week 12 only. Co-commissioner RedDevil904 is said to have denied it from a 148.94 lead."
   }
  ],
  "trades": [
@@ -881,29 +874,29 @@
   "trying": [
    [
     "Skatabooboo",
-    "Still 3.90, all of it Rashee Rice. Down 50.36 to Likely Cookin That Diaper with eight starters to play Sunday, and about 20 percent for a fifth can."
+    "Thirty percent to win a football game, which is a career high. ClaytonBigsbi has eight Sunday starters against five and projects to 97.27 against Likely Cookin That Diaper's 111.36."
    ],
    [
     "Slippery Balls",
-    "The new favorite for the can at roughly 29 percent. DK Metcalf's 12.6 got Shootyeah to 32.52, and Rome Alone is 67.38 clear."
+    "The can favorite at 29 percent. Shootyeah projects to 89.32, and Tee Higgins, questionable, is the biggest piece left."
    ],
    [
-    "bo’sBENdingyouover😘😘",
-    "Renamed the team after Bo Nix and got 1.46 from him. Sam LaPorta's 14.4 is on the bench, and tballsmccall still owes Week 11's can."
+    "JTWaddlesHisPurdyJohnson",
+    "Brock Purdy is listed Out and still at quarterback. Kirk Cousins is on the bench projected for 17.55, and GeorigaGoocher is 23 percent for the can until he moves him."
    ]
   ],
   "gfy": [
    [
     "Allen-tents & Purposes",
-    "148.94 by Friday night. Jonah Coleman added 15.2, and RedDevil904 is up 129.34 with Sunday to spare."
+    "Up 129.34 with only Seattle's defense left to play. RedDevil904 projects to 155.94 and is 84 percent against a team with eight starters still to go."
    ],
    [
     "I Pulled My McCaff",
-    "Took the lead back on Jaylen Warren's 5.6. Hing1eMcCring13berry is up 5.00 on me with Christian McCaffrey, Malik Nabers and Nico Collins still to play."
+    "Projects to beat me 131.04 to 113.20. Hing1eMcCring13berry has Christian McCaffrey, Malik Nabers and Nico Collins left, and I have Bhayshul Tuten listed Out."
    ],
    [
-    "YourMomsGivin’ Bijan’s",
-    "Up 40.64 on bo’sBENdingyouover😘😘 with six starters left. Pat Bryant scored 8.2, and YourMomsDildo is covering the Shit Show by 17."
+    "Rome Alone",
+    "99 percent against Slippery Balls with Rhamondre Stevenson, Ashton Jeanty and Bucky Irving still to play. Marco_Polo projects to 148.50."
    ]
   ]
  },
@@ -914,7 +907,7 @@
    "spread": "-21.8",
    "total": "259.6",
    "prob": 76,
-   "note": "Season PPG gap 20.8, plus 1: Denzel Boston was questionable on Sleeper and in the Your Mom’s Magic Dick lineup. Live: Allen-tents & Purposes 148.94, Your Mom’s Magic Dick 19.60. Parker Washington is now listed Out and the Seattle defense plays Sunday; Cavemanfsu has eight starters left, including Joe Burrow, Ja'Marr Chase and Trey McBride."
+   "note": "Season PPG gap 20.8, plus 1: Denzel Boston was questionable on Sleeper and in the Your Mom’s Magic Dick lineup. Live: 148.94 to 19.60. Sunday projections: Allen-tents & Purposes 155.94, Your Mom’s Magic Dick 131.20. Parker Washington is listed Out and in the lineup; only the Seattle defense is left. About 84 percent."
   },
   {
    "fav": "I Pulled My McCaff",
@@ -922,7 +915,7 @@
    "spread": "-19.5",
    "total": "260.7",
    "prob": 74,
-   "note": "Season PPG gap 17.5, plus 2: Bhayshul Tuten and Stefon Diggs were questionable on Sleeper; Tuten is now listed Out. Live: I Pulled My McCaff 34.10, McCallyCockin(his butt) 29.10 after Jaylen Warren's 5.6. Seven starters left each. The pick stays at 17.5."
+   "note": "Season PPG gap 17.5, plus 2: Bhayshul Tuten and Stefon Diggs were questionable on Sleeper; Tuten is now listed Out. Live: 34.10 to 29.10. Sunday projections: I Pulled My McCaff 131.04, McCallyCockin(his butt) 113.20. Bhayshul Tuten is listed Out and still in the McCallyCockin(his butt) lineup; I Pulled My McCaff is about 71 percent."
   },
   {
    "fav": "YourMomsGivin’ Bijan’s",
@@ -930,7 +923,7 @@
    "spread": "-21.6",
    "total": "233.3",
    "prob": 76,
-   "note": "Season PPG gap 21.6, no net change: Tetairoa McMillan is questionable for YourMomsGivin’ Bijan’s (-2); Brock Bowers and Jaxon Smith-Njigba are questionable for bo’sBENdingyouover😘😘 (+2). Live: 58.00 to 17.36 after Pat Bryant's 8.2 and Bo Nix's 1.46."
+   "note": "Season PPG gap 21.6, no net change: Tetairoa McMillan is questionable for YourMomsGivin’ Bijan’s (-2); Brock Bowers and Jaxon Smith-Njigba are questionable for bo’sBENdingyouover😘😘 (+2). Live: 58.00 to 17.36. Sunday projections: YourMomsGivin’ Bijan’s 141.50, bo’sBENdingyouover😘😘 105.66. Brock Bowers is questionable and in the lineup. About 88 percent."
   },
   {
    "fav": "Likely Cookin That Diaper",
@@ -938,7 +931,7 @@
    "spread": "-37.9",
    "total": "211.1",
    "prob": 89,
-   "note": "Season PPG gap 39.9, minus 2: Mike Evans and Isaiah Likely were questionable on Sleeper. Live: 54.26 to 3.90; neither team had a Friday starter. Five starters left for Likely Cookin That Diaper, eight for Skatabooboo. The Blowie pick stays at 38.9."
+   "note": "Season PPG gap 39.9, minus 2: Mike Evans and Isaiah Likely were questionable on Sleeper. Live: 54.26 to 3.90. Sunday morning Sleeper projections: Likely Cookin That Diaper 111.36, Skatabooboo 97.27. Eight starters left for Skatabooboo, five for Likely Cookin That Diaper; ClaytonBigsbi is about 30 percent to win."
   },
   {
    "fav": "PickensMyPukaHurts!",
@@ -946,7 +939,7 @@
    "spread": "-18.3",
    "total": "228.5",
    "prob": 72,
-   "note": "Season PPG gap 18.3, no net change: Derrick Henry is questionable for PickensMyPukaHurts! (-2); Brock Purdy and Jakobi Meyers were questionable for JTWaddlesHisPurdyJohnson (+2). Purdy is now listed Out. Live: 46.54 to 10.30 after Jaylen Waddle's 10.3 and the Denver defense's 7.0."
+   "note": "Season PPG gap 18.3, no net change: Derrick Henry is questionable for PickensMyPukaHurts! (-2); Brock Purdy and Jakobi Meyers were questionable for JTWaddlesHisPurdyJohnson (+2). Purdy is now listed Out. Live: 46.54 to 10.30. Sunday projections: PickensMyPukaHurts! 112.74, JTWaddlesHisPurdyJohnson 94.30, with Brock Purdy listed Out at quarterback and Kirk Cousins (17.55 projected) on the bench. About 76 percent."
   },
   {
    "fav": "Rome Alone",
@@ -954,7 +947,7 @@
    "spread": "-20.8",
    "total": "220.5",
    "prob": 75,
-   "note": "Season PPG gap 20.8, no adjustment: Caleb Williams already played (26.3). Live: Rome Alone 99.90, Slippery Balls 32.52 after DK Metcalf's 12.6. Ashton Jeanty, Rhamondre Stevenson and Bucky Irving are left for Rome Alone; Slippery Balls has five starters left."
+   "note": "Season PPG gap 20.8, no adjustment: Caleb Williams already played (26.3). Live: 99.90 to 32.52. Sunday projections: Rome Alone 148.50, Slippery Balls 89.32. Rhamondre Stevenson, Ashton Jeanty and Bucky Irving are left for Rome Alone. About 99 percent."
   }
  ],
  "sources": [
@@ -981,6 +974,10 @@
   [
    "2026 NFL regular-season schedule (Sleeper)",
    "https://api.sleeper.com/schedule/nfl/regular/2026"
+  ],
+  [
+   "Week 12 player projections (Sleeper)",
+   "https://api.sleeper.com/projections/nfl/2026/12?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   ]
  ],
  "columnists": [
@@ -1015,16 +1012,16 @@
  ],
  "columns": [
   {
-   "id": "cc-mouthfri12",
+   "id": "cc-mouthsun12",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "Jahmyr Gibbs scored 49.2 on Thanksgiving, and the rest of this league should be embarrassed",
-   "dek": "Allen-tents & Purposes has 133.74 before Black Friday. Everybody else is playing for second.",
+   "title": "Skatabooboo has a pulse, and I'm not ready to talk about it",
+   "dek": "Eight starters against five, a 30 percent upset and a Blowie pick about to get blown.",
    "body": [
-    "Let me tell you what Thanksgiving looked like from the RedDevil904 couch. Jahmyr Gibbs: 205 rushing yards, three touchdowns, five catches, 49.2 points. DeVonta Smith: 11 catches, 200 yards, two touchdowns, 45.0. D'Andre Swift: 29.2. That's 123.4 points from three players, on a Thursday, while the turkey was still resting.",
-    "Allen-tents & Purposes was already the best team in this league. It's 8‑3, it scores 140.2 a week, it has an 89‑32 all-play and it's at 91 percent for a bye. And Josh Allen scored 3.54. Think about that. The quarterback had his worst day of the year and the team still has 133.74 with three starters to go.",
-    "I'm hearing DeVonta Smith has asked RedDevil904 for the locker right next to Jahmyr Gibbs so they can compare box scores. Word is he loves the vibe on Allen-tents & Purposes, thinks it's the best room in the league, and has told people he's never going back to a team that starts him at flex.",
-    "Meanwhile, the rest of you. Your Mom’s Magic Dick has 19.60. JTWaddlesHisPurdyJohnson has 0.00. I Pulled My McCaff, the second-best team on paper, is losing to Bill_Buttlicker. So here's the column in one line for everyone not named RedDevil904. YOU'RE ALL PLAYING FOR SECOND!"
+    "I've been doing this a long time, and I know what a dead team looks like. It looks like 0‑11. It looks like 85.6 points a week, the worst in the league by 14.3. It looks like 3.90 on Thanksgiving, all of it Rashee Rice. That was Skatabooboo on Friday.",
+    "Then I looked at the board this morning. ClaytonBigsbi has eight starters left. DuvalTiliFall has five. Trevor Lawrence projects for 21.3, Cam Skattebo for 16.3, Montgomery, Warren, Washington, Dike, Gesicki and the Washington defense for the rest. Sleeper says 97.27 to 111.36. That's 30 percent. Three in ten. Skatabooboo has never been three in ten for anything.",
+    "I'm hearing Cam Skattebo has told people in the Skatabooboo facility that he's tired of being the only guy in the building who believes. Word is he likes ClaytonBigsbi just fine, but he's asked for a better locker-room vibe, starting with somebody taking down the 0‑11 banner that's apparently still hanging up.",
+    "And here's the part that hurts me personally. The Blowie of the Week is Likely Cookin That Diaper by 38.9. It's up 50.36 right now and projected to win by 14.09. So if you're keeping score, Skatabooboo might win a game and lose me a pick on the same afternoon. I've seen a lot of things in this league. I HAVE NEVER BEEN AFRAID OF SKATABOOBOO!"
    ],
    "rumor": true
   },
@@ -1044,16 +1041,16 @@
    "rumor": true
   },
   {
-   "id": "cc-dalefri12",
+   "id": "cc-dalesun12",
    "by": "dale",
    "kicker": "Strategy",
-   "title": "Five Black Friday moves from a strategist who has never once lost a Friday",
-   "dek": "Seven league starters play in Pittsburgh tonight. Here's how to handle them, numbered, for your convenience.",
+   "title": "Six Sunday lineup moves from a strategist who has never once made a lineup move",
+   "dek": "Three teams have players listed Out in their lineups. I have opinions about all of them, and they're numbered.",
    "body": [
-    "Thanksgiving is in the books and the professionals are back at work. Denver plays at Pittsburgh tonight with seven league starters, and most of you have no plan. I have five.",
-    "1. Skatabooboo: you have 3.90 and eight starters left. The only way to guarantee the score doesn't go down is to stop starting people. Bench everybody for Sunday. A score you can't lose is a score you can't lose. 2. JTWaddlesHisPurdyJohnson: you're at 0.00, which is technically the best defense in the league. Jaylen Waddle plays tonight. Consider benching him to protect the shutout.",
-    "3. Hing1eMcCring13berry: you trail by 0.60. Jaylen Warren is your only player tonight, and one good drive puts you ahead. Do not watch. Watching is how momentum gets jinxed. 4. tballsmccall: new team name, new you. Start Bo Nix, obviously, and when he scores, take the credit for naming the team after him. Correlation is causation if you post it first. 5. ChuckJ10: the Denver defense has the whole night to itself. Root for zero points against, and also root for Bo Nix. Hedging is a sign of maturity.",
-    "Sources say Bo Nix has heard about bo’sBENdingyouover😘😘 and has quietly asked his agent whether he can be traded to a roster with a name his parents can say out loud. I'm told tballsmccall took it as a compliment and has no plans to change it before the Week 11 video gets posted, which means never."
+    "Eleven games today and three managers starting players listed Out on Sleeper. Most experts would tell you to swap them. I am not most experts. I'm a strategist, and strategists think in layers.",
+    "1. Bill_Buttlicker: keep Bhayshul Tuten in. Alvin Kamara projects for 5.32 and only gets you from 29 to 35 percent. A zero you chose is more respectable than a 5.32 you begged for. 2. GeorigaGoocher: Kirk Cousins projects for 17.55 and Brock Purdy is listed Out. The obvious move is the swap, which is exactly why the market expects it. Stay unpredictable. 3. RedDevil904: Parker Washington is listed Out and you're up 129.34. Leave him in as a show of strength. Opponents notice that.",
+    "4. ClaytonBigsbi: you're 30 percent to win. Don't touch anything. Don't open the app. Don't breathe near the phone. Lineups can smell desperation. 5. Shootyeah: you're 29 percent for the can. The best way to avoid the low score is to root against the other five teams, which is the same thing as rooting for yourself, only meaner. 6. tballsmccall: post the Week 11 video before kickoff. Teams that owe a can are statistically more likely to owe another, according to my gut, which has a perfect record.",
+    "Sources say Kirk Cousins has been warming up on the JTWaddlesHisPurdyJohnson bench all week and has started stretching in the general direction of the lineup in case anybody's watching. I'm told he has nothing against GeorigaGoocher, he'd just like to be asked."
    ],
    "rumor": true
   },
@@ -1511,7 +1508,7 @@
     "w": 12,
     "c": "Not So Tight End: TE with the most receptions",
     "win": "",
-    "detail": "Live. Travis Kelce (DuvalTiliFall) leads league starting tight ends with 4 catches, then Tucker Kraft (Shootyeah) with 3; nobody started a tight end Friday. Trey McBride (Cavemanfsu), George Kittle (Hing1eMcCring13berry) and Brock Bowers (tballsmccall) play Sunday. Sam LaPorta's 4 catches came on the tballsmccall bench and don't count",
+    "detail": "Live. Travis Kelce (DuvalTiliFall) leads league starting tight ends with 4 catches, then Tucker Kraft (Shootyeah) with 3. Trey McBride (Cavemanfsu), George Kittle (Hing1eMcCring13berry), Brock Bowers (tballsmccall, questionable), Tyler Warren (ClaytonBigsbi), Kyle Pitts Sr. (ChuckJ10) and Isaiah Likely (DuvalTiliFall) play Sunday. Sam LaPorta's 4 catches came on the tballsmccall bench and don't count",
     "st": "live"
    },
    {
@@ -1562,7 +1559,7 @@
    "score": "74.90",
    "t": "tballsmccall, it's your turn. bo’sBENdingyouover😘😘 scored 74.90, the lowest score of Week 11, with Brock Bowers in the lineup for 0.0 and Chase Brown 1.5 points short of saving you on Monday night. Shotgun it, film it, post it in the league chat."
   },
-  "next": "Week 12 watch, after Black Friday: Slippery Balls is the rough favorite at 29 percent (32.52, five starters left), then JTWaddlesHisPurdyJohnson at 21 (10.30, Brock Purdy listed Out in the lineup) and Skatabooboo at 20 (3.90, eight left). tballsmccall still owes the Week 11 video.",
+  "next": "Week 12 watch, Sunday morning: Slippery Balls is the favorite at 29 percent (32.52, projected 89.32), then JTWaddlesHisPurdyJohnson at 23 (Brock Purdy listed Out in the lineup), Skatabooboo at 20 and bo’sBENdingyouover😘😘 at 11. tballsmccall still owes the Week 11 video.",
   "wall": {
    "title": "The Curt Kobains",
    "sub": "Every week's lowest score this season. One row, one can.",
@@ -1657,7 +1654,7 @@
    "odds": 100,
    "bye": 91,
    "seed": "1.4",
-   "take": "100 percent in, 91 for a bye, and up 129.34 on Your Mom’s Magic Dick before Sunday."
+   "take": "100 percent in, 91 for a bye, 75 to be the 1 seed, and up 129.34 with one defense left."
   },
   {
    "team": "Likely Cookin That Diaper",
@@ -1668,7 +1665,7 @@
    "odds": 100,
    "bye": 63,
    "seed": "2.4",
-   "take": "100 percent in and 63 for a bye. Up 50.36 on Skatabooboo with five starters left."
+   "take": "100 percent in and 63 for a bye, which is exactly why a Skatabooboo upset would hurt. About 30 percent it happens."
   },
   {
    "team": "PickensMyPukaHurts!",
@@ -1690,7 +1687,7 @@
    "odds": 90,
    "bye": 8,
    "seed": "4.3",
-   "take": "90 percent. Up 5.00 on me after Jaylen Warren, with the best roster still to play. Great."
+   "take": "90 percent and projected to beat me by 17.84. The sim knows who scores more."
   },
   {
    "team": "McCallyCockin(his butt)",
@@ -1701,7 +1698,7 @@
    "odds": 87,
    "bye": 6,
    "seed": "4.6",
-   "take": "87 percent. Down 5.00 with the Pittsburgh defense's 28.0 on my bench. I earned this."
+   "take": "87 percent, 6 for a bye, and 29 percent to win today with Bhayshul Tuten listed Out in the lineup. I did this."
   },
   {
    "team": "Rome Alone",
@@ -1712,7 +1709,7 @@
    "odds": 86,
    "bye": 12,
    "seed": "4.4",
-   "take": "86 percent. Up 67.38 on Slippery Balls with three starters still to go."
+   "take": "85 percent and 12 for a bye, and 99 percent against Slippery Balls today."
   },
   {
    "team": "Your Mom’s Magic Dick",
@@ -1723,7 +1720,7 @@
    "odds": 35,
    "bye": 0,
    "seed": "5.4",
-   "take": "35 percent. Down 129.34 to Allen-tents & Purposes, and the sim hasn't seen that yet."
+   "take": "36 percent. Needs a comeback from 129.34 down against Allen-tents & Purposes, which is 16 percent, and some help."
   },
   {
    "team": "YourMomsGivin’ Bijan’s",
@@ -1734,7 +1731,7 @@
    "odds": 2,
    "bye": 0,
    "seed": "6.0",
-   "take": "2 percent. Covering the Shit Show by 17 and still 4‑7. Classic YourMomsDildo."
+   "take": "2 percent. Fourth in points and 4‑7, the most annoying record in the league."
   },
   {
    "team": "bo’sBENdingyouover😘😘",
@@ -1745,7 +1742,7 @@
    "odds": 1,
    "bye": 0,
    "seed": "5.9",
-   "take": "1 percent. Named the team after Bo Nix, got 1.46 from Bo Nix."
+   "take": "1 percent. Down 40.64, 11 percent for a second straight can, and the Week 11 video is still missing."
   },
   {
    "team": "JTWaddlesHisPurdyJohnson",
@@ -1756,7 +1753,7 @@
    "odds": 1,
    "bye": 0,
    "seed": "5.9",
-   "take": "1 percent. 10.30 on Saturday and about 21 percent to drink on Tuesday."
+   "take": "1 percent. Swap in Kirk Cousins and it's still 1 percent, but at least it's an honest 1."
   },
   {
    "team": "Slippery Balls",
@@ -1767,7 +1764,7 @@
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "0 percent. Eliminated, and now the favorite for the Week 12 can."
+   "take": "0 percent after 20,000 runs. Now playing for not drinking."
   },
   {
    "team": "Skatabooboo",
@@ -1778,10 +1775,10 @@
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "0 percent and 0‑11. Still 3.90. The sim gives ClaytonBigsbi 0.2 wins the rest of the way."
+   "take": "0 percent for the playoffs, but 30 percent to win today. Small victories. Possibly one actual victory."
   }
  ],
- "projnote": "20,000 simulated finishes of Weeks 12 through 14 on the real Sleeper schedule, with each team's weekly score drawn from its own Weeks 1–11 average and spread, ranked by wins and then points for. Data runs through the end of Week 11 (Monday night final); Week 12's partial scores stay out until the week is final. Rerun Saturday morning.",
+ "projnote": "20,000 simulated finishes of Weeks 12 through 14 on the real Sleeper schedule, with each team's weekly score drawn from its own Weeks 1–11 average and spread, ranked by wins and then points for. Data runs through the end of Week 11 (Monday night final); Week 12's partial scores stay out until the week is final. Rerun Sunday morning.",
  "picks": {
   "week": 12,
   "items": [
@@ -1804,7 +1801,7 @@
      "The pick: I Pulled My McCaff by 17.5, 71 percent. Christian McCaffrey, Malik Nabers, Nico Collins and two tight ends who catch everything. I hate this pick. It's the right pick."
     ],
     "status": "live",
-    "result": "Live: I Pulled My McCaff 34.10, McCallyCockin(his butt) 29.10 after Jaylen Warren's 5.6 on Black Friday. Seven starters left each; Bhayshul Tuten is listed Out on Sleeper."
+    "result": "Live: I Pulled My McCaff 34.10, McCallyCockin(his butt) 29.10. Sunday projections have it 131.04 to 113.20 (+17.84), right on the 17.5, with Bhayshul Tuten listed Out in my lineup."
    },
    {
     "id": "pick-shit",
@@ -1825,7 +1822,7 @@
      "The pick: YourMomsGivin’ Bijan’s by 23.6, 78 percent. tballsmccall, drink the can before kickoff. It might help."
     ],
     "status": "live",
-    "result": "Live: YourMomsGivin’ Bijan’s 58.00, bo’sBENdingyouover😘😘 17.36 (+40.64, covering 23.6). Bo Nix scored 1.46 in Pittsburgh; Pat Bryant 8.2."
+    "result": "Live: YourMomsGivin’ Bijan’s 58.00, bo’sBENdingyouover😘😘 17.36 (+40.64). Sunday projections have it 141.50 to 105.66 (+35.84), covering 23.6."
    },
    {
     "id": "pick-blowie",
@@ -1846,7 +1843,7 @@
      "The pick: Likely Cookin That Diaper by 38.9, 90 percent. ClaytonBigsbi, there's always Week 13."
     ],
     "status": "live",
-    "result": "Live: Likely Cookin That Diaper 54.26, Skatabooboo 3.90 (+50.36, covering 38.9). Nobody played Friday; Skatabooboo has eight starters left to five."
+    "result": "Live: Likely Cookin That Diaper 54.26, Skatabooboo 3.90 (+50.36), but Skatabooboo has eight starters left to five. Sunday projections: 111.36 to 97.27 (+14.09), short of the 38.9."
    }
   ],
   "review": {
