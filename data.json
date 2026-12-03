@@ -1,5 +1,5 @@
 {
- "updated": "Wednesday, Dec 2, 2026 · 7:00 AM ET",
+ "updated": "Thursday, Dec 3, 2026 · 7:00 AM ET",
  "week": 13,
  "ticker": [
   [
@@ -11,7 +11,7 @@
   [
    "YourMomsGivin’ Bijan’s",
    "177.30",
-   "bo’sBENdingyouover😘😘",
+   "1Monangai-NyourGooch",
    "101.66"
   ],
   [
@@ -41,39 +41,39 @@
  ],
  "wire": [
   {
-   "t": "Twelve starting spots on seven teams are dead as of Wednesday morning: bye-week players, an IR receiver or nobody at all. Slippery Balls has three (Braelon Allen, Garrett Wilson, Tre Tucker); Rome Alone (Ashton Jeanty plus an empty tight end spot), Likely Cookin That Diaper (Adonai Mitchell plus an empty receiver spot) and Skatabooboo (Tyler Warren, Malik Washington) have two each; McCallyCockin(his butt) (Breece Hall), JTWaddlesHisPurdyJohnson (Jonathan Taylor) and I Pulled My McCaff (Las Vegas defense) have one.",
+   "t": "The twelve dead starting spots from Wednesday morning are down to three after twelve transactions and a round of lineup fixes on Wednesday: Rome Alone's empty FLEX, 1Monangai-NyourGooch's empty defense slot and Breece Hall on bye for McCallyCockin(his butt). Slippery Balls, Skatabooboo, Likely Cookin That Diaper, JTWaddlesHisPurdyJohnson, I Pulled My McCaff and Allen-tents & Purposes all cleared their bye-week and IR starters.",
    "src": "Sleeper rosters",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/rosters"
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
   },
   {
-   "t": "YourMomsDildo picked up Jerry Jeudy and dropped DeMario Douglas on Wednesday morning, the only move of Week 13 so far. YourMomsGivin’ Bijan’s is 4 percent for the playoffs and a 6.1-point dog to I Pulled My McCaff.",
+   "t": "tballsmccall renamed bo’sBENdingyouover😘😘 to 1Monangai-NyourGooch, after Chicago running back Kyle Monangai, who starts for the team this week. It's the fifth team name of 2026, after BrentMayfieldsomepain, FrancisBowersdown2me, MarcusbetterLockNjigba and bo’sBENdingyouover😘😘.",
+   "src": "Sleeper users",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/users"
+  },
+  {
+   "t": "Two lines flipped overnight: Likely Cookin That Diaper is now a 1.4-point favorite over Rome Alone, and JTWaddlesHisPurdyJohnson is a 1.7-point favorite over 1Monangai-NyourGooch. Both flips come from empty starting slots, and both go against my Tuesday picks.",
+   "src": "Is This Just Foreplay lines",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
+  },
+  {
+   "t": "Shootyeah made four moves in nine minutes on Wednesday morning: dropped Wan'Dale Robinson (IR) and Michael Penix Jr., added Tre' Harris, and swapped J.K. Dobbins for Dylan Sampson. Garrett Wilson, Braelon Allen and Tre Tucker are now on the Slippery Balls bench for their byes.",
    "src": "Sleeper transactions",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/13"
   },
   {
-   "t": "Sleeper moved a batch of Week 13 names from Out to Questionable overnight: Dallas Goedert and Parker Washington (Allen-tents & Purposes), Bhayshul Tuten and Brenton Strange (McCallyCockin(his butt)), Josh Jacobs and Tee Higgins (Slippery Balls), Brock Purdy and Juwan Johnson (JTWaddlesHisPurdyJohnson) and Christian Watson (YourMomsGivin’ Bijan’s). Kenneth Walker III no longer has a designation.",
-   "src": "Sleeper players",
-   "url": "https://api.sleeper.app/v1/players/nfl"
+   "t": "ClaytonBigsbi added Treylon Burks for Malik Washington (IR) and AJ Barner for Zonovan Knight, and Barner starts at tight end with Tyler Warren on bye. Skatabooboo has no dead starters for the first time this week.",
+   "src": "Sleeper transactions",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/13"
   },
   {
-   "t": "Shootyeah owes the Week 12 shotgun after Slippery Balls finished with 72.52, the lowest score of the week. It's his fourth can of 2026 (Weeks 1, 2, 9 and 12), tying ClaytonBigsbi for the season lead.",
-   "src": "Sleeper",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
+   "t": "Hing1eMcCring13berry picked up the Green Bay defense and dropped Las Vegas', and Green Bay starts at New Orleans. tballsmccall added the Chargers' defense and dropped the Giants', but the Chargers aren't in the lineup and the defense slot is empty.",
+   "src": "Sleeper transactions",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/13"
   },
   {
-   "t": "Rome Alone's 186.40 is the fourth-highest score in league history, and its 113.88-point win over Slippery Balls is the second-biggest margin ever. Bucky Irving added 30.7 on Monday night on 144 rushing yards and two touchdowns.",
-   "src": "Sleeper",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/12"
-  },
-  {
-   "t": "Baltimore, Indianapolis, Las Vegas and the Jets are on bye in Week 13. That takes out Jonathan Taylor (JTWaddlesHisPurdyJohnson), Derrick Henry and Zay Flowers (PickensMyPukaHurts!), Ashton Jeanty (Rome Alone), Breece Hall (McCallyCockin(his butt)), Garrett Wilson (Slippery Balls) and Tyler Warren (Skatabooboo).",
+   "t": "Week 13 starts tonight with Kansas City at the Rams. Starting: Patrick Mahomes, Travis Kelce and Kyren Williams for Likely Cookin That Diaper; Kenneth Walker III and Blake Corum for I Pulled My McCaff; Rashee Rice for Skatabooboo; Emmett Johnson for Your Mom’s Magic Dick; and Josh Downs for PickensMyPukaHurts!.",
    "src": "Sleeper schedule",
    "url": "https://api.sleeper.com/schedule/nfl/regular/2026"
-  },
-  {
-   "t": "I Pulled My McCaff is still starting the Las Vegas defense, which is on bye, as of Wednesday morning. Its other rostered defense, the Jets, is also on bye; Hing1eMcCring13berry picked up both last week, dropping New Orleans and Dylan Sampson.",
-   "src": "Sleeper rosters",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/rosters"
   },
   {
    "t": "The Week 12 tight end payout still needs a ruling from the co-commissioners: Trey McBride, Tyler Warren and Harold Fannin Jr. finished tied at 6 catches. McBride had the most yards, 67, to Warren's 63 and Fannin's 52.",
@@ -83,15 +83,15 @@
  ],
  "stories": [
   {
-   "id": "wed13",
+   "id": "thu13",
    "kicker": "Lineup Watch",
-   "title": "Twelve dead starters on seven teams, and one of them is mine",
-   "dek": "Bye weeks in Baltimore, Indianapolis, Las Vegas and New York, two empty slots in the game that decides the 2 seed, and a 0‑12 team starting an IR receiver.",
+   "title": "Twelve dead starters became three overnight. One is mine, and the other two flipped my picks",
+   "dek": "Twelve transactions on Wednesday, a fifth team name for tballsmccall, nobody at FLEX for Rome Alone, no defense for 1Monangai-NyourGooch, and Kansas City at the Rams tonight.",
    "body": [
-    "It's Wednesday, so this is a public service and not a roast. Yet. As of this morning, twelve starting spots across seven teams belong to players on bye, a player on IR or nobody. Baltimore, Indianapolis, Las Vegas and the Jets are off this week. Thursday night is tomorrow.",
-    "Slippery Balls leads with three: Braelon Allen, Garrett Wilson and Tre Tucker are all in the lineup and all on bye. Shootyeah is holding the Week 12 can and is a 25-point dog to me, so I'd like him to leave them there. Skatabooboo has Tyler Warren on bye and Malik Washington on IR in the lineup, and it's a 58.6-point dog to Allen-tents & Purposes after Sleeper upgraded Dallas Goedert and Parker Washington to Questionable.",
-    "The one that matters is Rome Alone vs. Likely Cookin That Diaper, the Matchup of the Week. The sim gives the winner the inside track to the 2 seed, and both teams have an empty starting slot plus a bye-week starter: Ashton Jeanty and no tight end for Marco_Polo, Adonai Mitchell and no third receiver for DuvalTiliFall. I Pulled My McCaff is still starting the Las Vegas defense. JTWaddlesHisPurdyJohnson is still starting Jonathan Taylor.",
-    "And yes, McCallyCockin(his butt) is starting Breece Hall, who is on bye. I'm the co-commissioner. I'll fix it. The only move of the week so far is YourMomsDildo grabbing Jerry Jeudy for DeMario Douglas, which means the 5‑7 team at 4 percent is the most engaged manager in the league. Set your lineups."
+    "Credit where it's due: the league woke up. Twelve transactions went through on Wednesday, and the twelve dead starting spots I flagged yesterday morning are down to three. Shootyeah benched all three of his bye-week starters and added Tre' Harris and Dylan Sampson in a nine-minute burst. ClaytonBigsbi cut Malik Washington for Treylon Burks and grabbed AJ Barner to replace Tyler Warren. Hing1eMcCring13berry finally dropped the Las Vegas defense for Green Bay's. GeorigaGoocher benched Jonathan Taylor. DuvalTiliFall swapped Adonai Mitchell for Marvin Harrison Jr.",
+    "Two holes are left, and they're in the two games I picked on Tuesday. Marco_Polo benched Ashton Jeanty, picked up Sam Roush to start at tight end over Colston Loveland, who is Out, and then walked away from an empty FLEX with Jordan Mason, Corey Kiner and Jordan Addison sitting right there on the bench. Rome Alone is playing for the 2 seed. And tballsmccall found time to rename the team 1Monangai-NyourGooch, the fifth name of 2026, and to pick up the Chargers' defense, but not to put it in the lineup. The defense slot is empty.",
+    "So the lines moved. My Matchup of the Week pick was Rome Alone by 0.6; with the empty FLEX it's now Likely Cookin That Diaper by 1.4. My Shit Show pick was 1Monangai-NyourGooch by 3.8; with no defense it's now JTWaddlesHisPurdyJohnson by 1.7. The picks were set on Tuesday and they stay set. Two of them are now underdogs because of lineups that take one click to fix. Click it.",
+    "The third dead starter is mine. Breece Hall is still in the McCallyCockin(his butt) lineup on the Jets' bye, and the Tampa Bay defense that scored 0.0 last week is still starting over Pittsburgh's. My line against Slippery Balls dropped from 25.0 to 20.0 overnight, and the only thing that changed was everybody else setting their lineups. Kickoff tonight is Kansas City at the Rams: Patrick Mahomes, Travis Kelce and Kyren Williams for Likely Cookin That Diaper, Kenneth Walker III and Blake Corum for I Pulled My McCaff, and Corum is the only FLEX starter in the game, so the Week 13 FLEX payout starts with him."
    ]
   },
   {
@@ -102,28 +102,28 @@
    "body": [
     "Shootyeah, the can is yours, officially. Slippery Balls scored 72.52, the lowest score of Week 12, with a 6.7-point bench and Tre Tucker and Tucker Kraft at 3.4 each. That's the fourth can of the season for Shootyeah (Weeks 1, 2, 9 and 12), tying ClaytonBigsbi for the league lead. Shotgun it, film it, post it in the league chat.",
     "The team that put him there was Rome Alone, which finished at 186.40 after Bucky Irving ran for 144 yards and two touchdowns on Monday night (30.7). That's the fourth-highest score in league history and a 113.88-point margin, second only to Rome Alone's own 121.82 over Skatabooboo in Week 7. Marco_Polo drank the can in Week 10. Two weeks later he's 8‑4 and playing for a bye.",
-    "Monday night had two more stories. Chuba Hubbard ran for 198 yards and three touchdowns for 44.0, and YourMomsGivin’ Bijan’s finished at 177.30, beating bo’sBENdingyouover😘😘 by 75.64. YourMomsDildo is 5‑7 at 4 percent with the third-most points in the league. And Jalen Coker caught 6 for 162 and a touchdown for 28.2, 2.80 short of what ChuckJ10 needed, so JTWaddlesHisPurdyJohnson holds on 136.84 to 134.04.",
-    "My night: the Tampa Bay defense scored 0.0, McCallyCockin(his butt) lost 123.00 to 98.04, and that's exactly why my Matchup of the Week pick (I Pulled My McCaff by 17.5) covered. The picks went 2‑1; the Blowie missed again because Skatabooboo lost by only 21.64. Week 13's picks are up: Rome Alone by 0.6 over Likely Cookin That Diaper with a bye on the line, bo’sBENdingyouover😘😘 by 3.8 in the Shit Show, and Allen-tents & Purposes by 57.6."
+    "Monday night had two more stories. Chuba Hubbard ran for 198 yards and three touchdowns for 44.0, and YourMomsGivin’ Bijan’s finished at 177.30, beating 1Monangai-NyourGooch by 75.64. YourMomsDildo is 5‑7 at 4 percent with the third-most points in the league. And Jalen Coker caught 6 for 162 and a touchdown for 28.2, 2.80 short of what ChuckJ10 needed, so JTWaddlesHisPurdyJohnson holds on 136.84 to 134.04.",
+    "My night: the Tampa Bay defense scored 0.0, McCallyCockin(his butt) lost 123.00 to 98.04, and that's exactly why my Matchup of the Week pick (I Pulled My McCaff by 17.5) covered. The picks went 2‑1; the Blowie missed again because Skatabooboo lost by only 21.64. Week 13's picks are up: Rome Alone by 0.6 over Likely Cookin That Diaper with a bye on the line, 1Monangai-NyourGooch by 3.8 in the Shit Show, and Allen-tents & Purposes by 57.6."
    ]
   },
   {
    "id": "motw13",
    "kicker": "Week 13",
-   "title": "Rome Alone vs. Likely Cookin That Diaper is a playoff game for the last bye",
-   "dek": "The sim gives the winner the inside track to the 2 seed. The line is 0.6.",
+   "title": "Rome Alone vs. Likely Cookin That Diaper: the line flipped, because Rome Alone has nobody at FLEX",
+   "dek": "The winner takes the inside track to the 2 seed. As of Thursday morning, the favorite is the team with a full lineup.",
    "body": [
-    "Allen-tents & Purposes is 99 percent for one bye. The other one gets decided Sunday. Likely Cookin That Diaper is 9‑3 and goes to 100 percent for the bye with a win, 16 with a loss. Rome Alone is 8‑4 and goes to 68 with a win, zero with a loss.",
-    "Rome Alone scores 126.2 a game to 123.6, but Ashton Jeanty is on bye and Colston Loveland is Out on Sleeper. Likely Cookin That Diaper loses Adonai Mitchell to the bye. Rome Alone by 0.6, total 249.7, and it's the Matchup of the Week."
+    "Allen-tents & Purposes is 99 percent for one bye. The other one gets decided Sunday. Likely Cookin That Diaper is 9‑3 and goes to 100 percent for the bye with a win, 16 with a loss. Rome Alone is 8‑4 and goes to 67 with a win, zero with a loss.",
+    "Rome Alone scores 126.2 a game to 123.6, but Ashton Jeanty is on bye and the FLEX spot is empty as of Thursday morning. Likely Cookin That Diaper benched Adonai Mitchell for Marvin Harrison Jr. and has Harrison and Mike Evans Questionable. It's Likely Cookin That Diaper by 1.4 now, total 249.7. My pick is still Rome Alone by 0.6. Marco_Polo, please."
    ]
   },
   {
-   "id": "me12",
+   "id": "me13",
    "kicker": "Commish Desk",
-   "title": "My Tampa Bay defense scored 0.0. My pick hit. I'm 7‑5 and I hate everything",
-   "dek": "McCallyCockin(his butt) drops to 78 percent and gets Slippery Balls, which is the only good news in this headline.",
+   "title": "Everybody set their lineups on Wednesday except the co-commissioner",
+   "dek": "Breece Hall is on bye and in my lineup. McCallyCockin(his butt) is still a 20-point favorite, which says more about Slippery Balls than about me.",
    "body": [
-    "I'll say it before anybody else does. I started the Tampa Bay defense over Pittsburgh's, Pittsburgh scored 28.0 on my bench, and Tampa Bay gave up 198 rushing yards to Chuba Hubbard alone and scored 0.0. McCallyCockin(his butt) lost by 24.96. The silver lining is my own Matchup of the Week pick covered, which is the most co-commissioner thing that could have happened.",
-    "I'm 7‑5 and the sim dropped me from 84 to 78 percent. Beat Slippery Balls and it's 88; lose and it's 44. Breece Hall and Mark Andrews are on bye, and Drake Maye, Bhayshul Tuten and Brenton Strange are listed Out. I'm a 25-point favorite anyway. If I blow this, I'll drink Shootyeah's can for him."
+    "Yesterday I wrote, in public, that Breece Hall was on bye in my lineup and that I'd fix it. It's Thursday morning. He's still there. Shootyeah, who owes the Week 12 can, cleaned up three bye-week starters in nine minutes. I did nothing. My line dropped five points because the rest of the league did its job and I didn't.",
+    "I'm 7‑5 at 79 percent. Beat Slippery Balls and it's 88; lose and it's 42. Samaje Perine and Bhayshul Tuten are on my bench. One of them is going in. If I forget again, I'll drink Shootyeah's can for him, and I'll film it."
    ]
   }
  ],
@@ -210,7 +210,7 @@
    "W1"
   ],
   [
-   "bo’sBENdingyouover😘😘",
+   "1Monangai-NyourGooch",
    "tballsmccall",
    "5-7",
    "1266.18",
@@ -242,7 +242,7 @@
    "title": "Week 12: Rome Alone drops 186.40, Chuba Hubbard scores 44.0, Jalen Coker comes up 2.80 short, and Shootyeah owes the can",
    "body": [
     "Rome Alone beat Slippery Balls 186.40 to 72.52. That's the high score of the week, the fourth-highest score in league history and the second-biggest margin ever, 113.88. Rhamondre Stevenson had 42.0, Bucky Irving added 30.7 on Monday night, Rome Odunze 27.7 and Caleb Williams 26.3. Slippery Balls scored the low of the week with a 6.7-point bench, and Shootyeah owes his fourth can.",
-    "YourMomsGivin’ Bijan’s beat bo’sBENdingyouover😘😘 177.30 to 101.66. Chuba Hubbard ran 25 times for 198 yards and three touchdowns against Tampa Bay for 44.0, Javonte Williams had 33.3 and Bijan Robinson 26.3. Bo Nix scored 1.46 for tballsmccall with Sam Darnold's 16.04 on the bench.",
+    "YourMomsGivin’ Bijan’s beat 1Monangai-NyourGooch 177.30 to 101.66. Chuba Hubbard ran 25 times for 198 yards and three touchdowns against Tampa Bay for 44.0, Javonte Williams had 33.3 and Bijan Robinson 26.3. Bo Nix scored 1.46 for tballsmccall with Sam Darnold's 16.04 on the bench.",
     "JTWaddlesHisPurdyJohnson beat PickensMyPukaHurts! 136.84 to 134.04, the closest game of the week. Jalen Coker caught 6 passes for 162 yards and a touchdown on Monday night, 28.2 points, and ChuckJ10 needed 31.00. PickensMyPukaHurts! left 62.0 on the bench. Jonathan Taylor had 32.9 for GeorigaGoocher.",
     "Allen-tents & Purposes beat Your Mom’s Magic Dick 159.24 to 125.74 behind Jahmyr Gibbs (49.2) and DeVonta Smith (45.0) with Josh Allen at 3.54. I Pulled My McCaff beat McCallyCockin(his butt) 123.00 to 98.04; my Tampa Bay defense scored 0.0 with Pittsburgh's 28.0 on the bench. Likely Cookin That Diaper beat Skatabooboo 102.76 to 81.12, and Skatabooboo is 0‑12."
    ]
@@ -262,19 +262,19 @@
    },
    {
     "w": 3,
-    "blowout": "bo’sBENdingyouover😘😘 137.20 over Your Mom’s Magic Dick 102.48 (+34.72)",
+    "blowout": "1Monangai-NyourGooch 137.20 over Your Mom’s Magic Dick 102.48 (+34.72)",
     "beat": "Likely Cookin That Diaper loses 140.36 to 140.04. Its only loss of the season, by 0.32.",
     "bed": "McCallyCockin(his butt), 93.18, in a loss to Rome Alone."
    },
    {
     "w": 4,
-    "blowout": "bo’sBENdingyouover😘😘 132.26 over Skatabooboo 70.28 (+61.98)",
+    "blowout": "1Monangai-NyourGooch 132.26 over Skatabooboo 70.28 (+61.98)",
     "beat": "Rome Alone scores 126.18 and still loses to YourMomsGivin’ Bijan’s.",
     "bed": "Skatabooboo, 70.28. Fourth-lowest score in league history."
    },
    {
     "w": 5,
-    "blowout": "Allen-tents & Purposes 192.90 over bo’sBENdingyouover😘😘 109.72 (+83.18)",
+    "blowout": "Allen-tents & Purposes 192.90 over 1Monangai-NyourGooch 109.72 (+83.18)",
     "beat": "Slippery Balls loses by 1.04 to Your Mom’s Magic Dick.",
     "bed": "JTWaddlesHisPurdyJohnson, 69.56. The week after scoring 134.42."
    },
@@ -300,19 +300,19 @@
     "w": 9,
     "blowout": "YourMomsGivin’ Bijan’s 164.50 over Skatabooboo 79.18 (+85.32)",
     "beat": "Likely Cookin That Diaper scores 118.78 and still loses to I Pulled My McCaff, the highest losing score of the week. McCallyCockin(his butt) loses by 18.70 with 71.86 on the bench.",
-    "bed": "Slippery Balls, 69.60, in a loss to bo’sBENdingyouover😘😘."
+    "bed": "Slippery Balls, 69.60, in a loss to 1Monangai-NyourGooch."
    },
    {
     "w": 10,
     "blowout": "I Pulled My McCaff 159.96 over Slippery Balls 96.02 (+63.94)",
     "beat": "Likely Cookin That Diaper scores 142.22 and loses to Your Mom’s Magic Dick, the highest losing score of the week. Tony Pollard had 23.9 on the bench, and he'd have won it. McCallyCockin(his butt) loses by 17.20 after Drake Maye left in the first quarter.",
-    "bed": "Rome Alone, 71.60, in a loss to bo’sBENdingyouover😘😘. Two inactive receivers in the lineup."
+    "bed": "Rome Alone, 71.60, in a loss to 1Monangai-NyourGooch. Two inactive receivers in the lineup."
    },
    {
     "w": 11,
     "blowout": "Allen-tents & Purposes 141.66 over JTWaddlesHisPurdyJohnson 76.40 (+65.26)",
     "beat": "YourMomsGivin’ Bijan’s scores 130.62, the highest losing score of the week, and loses to PickensMyPukaHurts! by 1.28. Chig Okonkwo was 1.28 short on Monday night.",
-    "bed": "bo’sBENdingyouover😘😘, 74.90, in a loss to McCallyCockin(his butt). Brock Bowers scored 0.0 in the lineup."
+    "bed": "1Monangai-NyourGooch, 74.90, in a loss to McCallyCockin(his butt). Brock Bowers scored 0.0 in the lineup."
    },
    {
     "w": 12,
@@ -407,7 +407,7 @@
   {
    "rk": 10,
    "prev": 10,
-   "team": "bo’sBENdingyouover😘😘",
+   "team": "1Monangai-NyourGooch",
    "own": "tballsmccall",
    "rec": "5‑7",
    "ap": "43‑89",
@@ -446,10 +446,12 @@
     "LetLamarCook (2026, renamed in Week 10)",
     "JustinTimeForBeer (2025, 6-8)"
    ],
-   "w7": "vs. Rome Alone · Line: Rome Alone -0.6, total 249.7",
+   "w7": "vs. Rome Alone · Line: Likely Cookin That Diaper -1.4, total 249.7",
    "inj": [
-    "Lamar Jackson (IR)",
-    "Kyren Williams (Questionable on Sleeper)"
+    "Will Shipley (Questionable on Sleeper)",
+    "Marvin Harrison Jr. (Questionable on Sleeper)",
+    "Mike Evans (Questionable on Sleeper)",
+    "Lamar Jackson (IR)"
    ],
    "body": [
     "9‑3 through Week 12, 2nd in the standings, with 1,483.06 points and a 81‑51 all-play.",
@@ -470,10 +472,12 @@
     "Amber Heard (2025, runner-up)",
     "WILSON! (2024, 6-8)"
    ],
-   "w7": "vs. Skatabooboo · Line: Allen-tents & Purposes -58.6, total 227.0",
+   "w7": "vs. Skatabooboo · Line: Allen-tents & Purposes -57.6, total 227.0",
    "inj": [
+    "Ollie Gordon II (Questionable on Sleeper)",
+    "Matthew Golden (Questionable on Sleeper)",
     "Davante Adams (IR)",
-    "Dallas Goedert (Questionable on Sleeper)",
+    "Dallas Goedert (Doubtful on Sleeper)",
     "DeVonta Smith (Questionable on Sleeper)",
     "Parker Washington (Questionable on Sleeper)"
    ],
@@ -496,8 +500,10 @@
     "2 Gurleys 1 Kupp (2025, 4-10)",
     "Hingle McCringleberry (2024, 8-6)"
    ],
-   "w7": "vs. YourMomsGivin’ Bijan’s · Line: I Pulled My McCaff -6.1, total 269.4",
+   "w7": "vs. YourMomsGivin’ Bijan’s · Line: I Pulled My McCaff -6.6, total 269.4",
    "inj": [
+    "Malik Nabers (Questionable on Sleeper)",
+    "KC Concepcion Jr. (Questionable on Sleeper)",
     "Alec Pierce (IR)"
    ],
    "body": [
@@ -519,7 +525,7 @@
     "It was fun…..i guess (2025, 11-3, third place)",
     "Team balls (2024, 8-6)"
    ],
-   "w7": "vs. Your Mom’s Magic Dick · Line: Your Mom’s Magic Dick -1.6, total 244.2",
+   "w7": "vs. Your Mom’s Magic Dick · Line: Your Mom’s Magic Dick -1.1, total 244.2",
    "inj": [
     "Puka Nacua (IR)"
    ],
@@ -542,7 +548,7 @@
     "Let. Him. Cook. (2025, 8-6)",
     "Team Marcus! (2024, 6-8)"
    ],
-   "w7": "vs. Slippery Balls · Line: McCallyCockin(his butt) -25.0, total 217.2",
+   "w7": "vs. Slippery Balls · Line: McCallyCockin(his butt) -20.0, total 217.2",
    "inj": [
     "Drake Maye (Out on Sleeper)",
     "RJ Harvey (IR)",
@@ -552,7 +558,7 @@
    "body": [
     "7‑5 through Week 12, 6th in the standings, with 1,435.40 points and a 67‑65 all-play.",
     "Week 12: lost to I Pulled My McCaff 123.00 to 98.04. C.J. Stroud 24.54, Amon-Ra St. Brown 21.6, Justin Jefferson 15.4. Alvin Kamara and Breece Hall 2.3 each, Tampa Bay defense 0.0 on Monday night. Pittsburgh defense 28.0 on the bench.",
-    "Up next: Slippery Balls, then Rome Alone. 78 percent in: 88 with a win, 44 with a loss. Breece Hall and Mark Andrews are on bye."
+    "Up next: Slippery Balls, then Rome Alone. 78 percent in: 88 with a win, 44 with a loss. Breece Hall and Mark Andrews are on bye. As of Thursday morning Breece Hall is still starting on the Jets' bye. I know."
    ]
   },
   {
@@ -568,9 +574,8 @@
     "Always A McBridesmaid (2025, 5-9)",
     "Kamara Sutra (2024, runner-up)"
    ],
-   "w7": "vs. Likely Cookin That Diaper · Line: Rome Alone -0.6, total 249.7",
+   "w7": "vs. Likely Cookin That Diaper · Line: Likely Cookin That Diaper -1.4, total 249.7",
    "inj": [
-    "Caleb Williams (Questionable on Sleeper)",
     "Colston Loveland (Out on Sleeper)",
     "Mack Hollins (Questionable on Sleeper)",
     "Jordan Addison (Questionable on Sleeper)"
@@ -578,7 +583,7 @@
    "body": [
     "8‑4 through Week 12, 3rd in the standings, with 1,513.86 points and a 74‑58 all-play.",
     "Week 12: beat Slippery Balls 186.40 to 72.52 (+113.88), the high score of the week and the fourth-highest score in league history. Rhamondre Stevenson 42.0, Bucky Irving 30.7 on Monday night, Rome Odunze 27.7, Caleb Williams 26.3, CeeDee Lamb 20.4.",
-    "Up next: Likely Cookin That Diaper, then McCallyCockin(his butt). 99 percent in, 36 for a bye, 68 for a bye with a win."
+    "Up next: Likely Cookin That Diaper, then McCallyCockin(his butt). 99 percent in, 36 for a bye, 68 for a bye with a win. As of Thursday morning the FLEX spot is empty; Jordan Mason, Corey Kiner and Jordan Addison are on the bench."
    ]
   },
   {
@@ -594,14 +599,16 @@
     "The Brown & Bijan Shough (earlier in 2026)",
     "Concussion Protocol (2025, champion)"
    ],
-   "w7": "vs. I Pulled My McCaff · Line: I Pulled My McCaff -6.1, total 269.4",
+   "w7": "vs. I Pulled My McCaff · Line: I Pulled My McCaff -6.6, total 269.4",
    "inj": [
+    "Harold Fannin Jr. (Questionable on Sleeper)",
     "Deebo Samuel Sr. (Questionable on Sleeper)",
+    "Jerry Jeudy (Questionable on Sleeper)",
     "Christian Watson (Questionable on Sleeper)"
    ],
    "body": [
     "5‑7 through Week 12, 9th in the standings, with 1,579.52 points and a 81‑51 all-play.",
-    "Week 12: beat bo’sBENdingyouover😘😘 177.30 to 101.66 (+75.64), the second-highest score of the week. Chuba Hubbard ran for 198 yards and three touchdowns on Monday night for 44.0. Javonte Williams 33.3, Bijan Robinson 26.3, Deshaun Watson 17.4.",
+    "Week 12: beat 1Monangai-NyourGooch 177.30 to 101.66 (+75.64), the second-highest score of the week. Chuba Hubbard ran for 198 yards and three touchdowns on Monday night for 44.0. Javonte Williams 33.3, Bijan Robinson 26.3, Deshaun Watson 17.4.",
     "Up next: I Pulled My McCaff in the highest total of Week 13, then Slippery Balls. 4 percent, 9 with a win."
    ]
   },
@@ -619,9 +626,10 @@
     "JTT Dowdles my Chubb (2025, 11-3)",
     "Poo Poo Pachecoo (2024, 5-9)"
    ],
-   "w7": "vs. bo’sBENdingyouover😘😘 · Line: bo’sBENdingyouover😘😘 -2.8, total 213.3",
+   "w7": "vs. 1Monangai-NyourGooch · Line: JTWaddlesHisPurdyJohnson -1.7, total 213.3",
    "inj": [
     "Tyrone Tracy Jr. (IR)",
+    "Jakobi Meyers (Questionable on Sleeper)",
     "Juwan Johnson (Questionable on Sleeper)",
     "Rashod Bateman (Questionable on Sleeper)",
     "Brian Robinson Jr. (IR)",
@@ -630,12 +638,12 @@
    "body": [
     "6‑6 through Week 12, 8th in the standings, with 1,293.10 points and a 57‑75 all-play.",
     "Week 12: beat PickensMyPukaHurts! 136.84 to 134.04 and survived Jalen Coker's Monday night by 2.80. Jonathan Taylor 32.9, Chris Olave 19.9, Minnesota defense 19.0. Kirk Cousins started at quarterback and scored 9.24.",
-    "Up next: bo’sBENdingyouover😘😘 without Jonathan Taylor (bye), then I Pulled My McCaff. 4 percent."
+    "Up next: 1Monangai-NyourGooch without Jonathan Taylor (bye), then I Pulled My McCaff. 4 percent."
    ]
   },
   {
    "key": "brent",
-   "name": "bo’sBENdingyouover😘😘",
+   "name": "1Monangai-NyourGooch",
    "own": "tballsmccall",
    "rec": "5-7",
    "pf": "1266.18",
@@ -643,19 +651,21 @@
    "since": "2024",
    "titles": 0,
    "past": [
+    "bo’sBENdingyouover😘😘 (2026, renamed in Week 13)",
     "MarcusbetterLockNjigba (2026, renamed in Week 12)",
     "FrancisBowersdown2me (earlier in 2026)",
     "BrentMayfieldsomepain (earlier in 2026, 2-5)",
     "ABRACADABRAMOTHAFUCKA🪄 (2025, 2-12)"
    ],
-   "w7": "vs. JTWaddlesHisPurdyJohnson · Line: bo’sBENdingyouover😘😘 -2.8, total 213.3",
+   "w7": "vs. JTWaddlesHisPurdyJohnson · Line: JTWaddlesHisPurdyJohnson -1.7, total 213.3",
    "inj": [
-    "Brock Bowers (Out on Sleeper)"
+    "Brock Bowers (Out on Sleeper)",
+    "Drew Lock (IR)"
    ],
    "body": [
     "5‑7 through Week 12, 10th in the standings, with 1,266.18 points and a 43‑89 all-play.",
     "Week 12: lost to YourMomsGivin’ Bijan’s 177.30 to 101.66. Jaxon Smith-Njigba 27.8, Kyle Monangai 15.9, Justice Hill 14.5, Sam LaPorta 14.4. Bo Nix 1.46, with Sam Darnold's 16.04 on the bench.",
-    "Up next: JTWaddlesHisPurdyJohnson, then Your Mom’s Magic Dick. Eliminated in the sim."
+    "Up next: JTWaddlesHisPurdyJohnson, then Your Mom’s Magic Dick. Eliminated in the sim. As of Thursday morning there's no defense in the lineup; the Chargers' defense, added Wednesday, is on the bench."
    ]
   },
   {
@@ -670,16 +680,17 @@
    "past": [
     "Playing McConkey dick (2025, 6-8)"
    ],
-   "w7": "vs. PickensMyPukaHurts! · Line: Your Mom’s Magic Dick -1.6, total 244.2",
+   "w7": "vs. PickensMyPukaHurts! · Line: Your Mom’s Magic Dick -1.1, total 244.2",
    "inj": [
     "TreVeyon Henderson (IR)",
+    "Carnell Tate (Questionable on Sleeper)",
     "Denzel Boston (Questionable on Sleeper)",
     "Joe Burrow (Questionable on Sleeper)"
    ],
    "body": [
     "6‑6 through Week 12, 7th in the standings, with 1,438.90 points and a 70‑62 all-play.",
     "Week 12: lost to Allen-tents & Purposes 159.24 to 125.74. Carnell Tate 22.1, Omarion Hampton 19.9, Emmett Johnson 19.6, Joe Burrow 19.14, Trey McBride 18.7 on 6 catches. Ja'Marr Chase 2.5. Emeka Egbuka had 20.4 on the bench.",
-    "Up next: PickensMyPukaHurts!, then bo’sBENdingyouover😘😘. 25 percent: 50 with a win, 4 with a loss."
+    "Up next: PickensMyPukaHurts!, then 1Monangai-NyourGooch. 25 percent: 50 with a win, 4 with a loss."
    ]
   },
   {
@@ -696,14 +707,14 @@
     "Brock’s got a Purdy Mouth (2025, 10-4)",
     "Gibbs me a W tonight (2024, champion)"
    ],
-   "w7": "vs. McCallyCockin(his butt) · Line: McCallyCockin(his butt) -25.0, total 217.2",
+   "w7": "vs. McCallyCockin(his butt) · Line: McCallyCockin(his butt) -20.0, total 217.2",
    "inj": [
+    "Tre' Harris (Questionable on Sleeper)",
     "Omar Cooper Jr. (Out on Sleeper)",
     "Saquon Barkley (Questionable on Sleeper)",
     "Josh Jacobs (Questionable on Sleeper)",
     "Tee Higgins (Questionable on Sleeper)",
     "Romeo Doubs (IR)",
-    "Wan'Dale Robinson (IR)",
     "Dontayvion Wicks (IR)"
    ],
    "body": [
@@ -725,13 +736,13 @@
     "Dropped Balls (2025, 5-9)",
     "Clayton Bigsbys (2024, 6-8)"
    ],
-   "w7": "vs. Allen-tents & Purposes · Line: Allen-tents & Purposes -58.6, total 227.0",
+   "w7": "vs. Allen-tents & Purposes · Line: Allen-tents & Purposes -57.6, total 227.0",
    "inj": [
-    "Jonathon Brooks (IR)",
-    "Malik Washington (IR)",
     "Cam Skattebo (Questionable on Sleeper)",
+    "Chimere Dike (Questionable on Sleeper)",
     "Jeremiyah Love (IR)",
-    "Zonovan Knight (Doubtful on Sleeper)"
+    "David Montgomery (Questionable on Sleeper)",
+    "Treylon Burks (Questionable on Sleeper)"
    ],
    "body": [
     "0‑12 through Week 12, 12th in the standings, with 1,022.48 points and a 14‑118 all-play.",
@@ -763,7 +774,7 @@
   },
   {
    "src": "Per league sources",
-   "t": "Hing1eMcCring13berry is said to own two defenses on bye and is reportedly considering starting both of them in the same slot on the theory that zero plus zero is a matchup advantage."
+   "t": "tballsmccall is said to have spent more time on the name 1Monangai-NyourGooch than on the lineup, and has reportedly asked Sleeper whether a team name can play defense."
   },
   {
    "src": "Unconfirmed",
@@ -771,21 +782,21 @@
   },
   {
    "src": "Developing",
-   "t": "Hing1eMcCring13berry is believed to be holding out hope that the NFL schedules a surprise Las Vegas game on Sunday, which is the only explanation anyone can find for the Las Vegas defense still being in the lineup."
+   "t": "Marco_Polo is believed to be leaving the FLEX spot open as a tribute to Ashton Jeanty's bye week, and is said to have lit a small candle next to the empty slot."
   }
  ],
  "trades": [
   {
-   "a": "I Pulled My McCaff",
+   "a": "JTWaddlesHisPurdyJohnson",
    "aget": [
-    "Steelers D/ST"
+    "Bo Nix"
    ],
-   "b": "McCallyCockin(his butt)",
+   "b": "1Monangai-NyourGooch",
    "bget": [
-    "Jaylen Warren"
+    "Jakobi Meyers"
    ],
-   "why": "Hing1eMcCring13berry's two defenses, Las Vegas and the Jets, are both on bye. I have Pittsburgh's defense, which scored 28.0 on my bench last week, and Breece Hall on bye with Bhayshul Tuten Out. Pittsburgh for Pittsburgh.",
-   "tag": "Both sides win"
+   "why": "GeorigaGoocher is starting Kirk Cousins with Brock Purdy Questionable on the bench. tballsmccall has two quarterbacks and starts Sam Darnold. They play each other Sunday, which makes it petty, which makes it perfect.",
+   "tag": "Fair"
   },
   {
    "a": "PickensMyPukaHurts!",
@@ -796,7 +807,7 @@
    "bget": [
     "Tyler Allgeier"
    ],
-   "why": "Kyle Pitts Sr. scored 4.9 in a 2.80-point loss. T.J. Hockenson scored 18.3 on a bench behind George Kittle. I Pulled My McCaff has Kenneth Walker III Out and needs a running back; ChuckJ10 has too many.",
+   "why": "Kyle Pitts Sr. scored 4.9 in a 2.80-point loss. T.J. Hockenson scored 18.3 on a bench behind George Kittle. ChuckJ10 has too many running backs, and Hing1eMcCring13berry is starting Blake Corum at FLEX.",
    "tag": "Both sides win"
   },
   {
@@ -808,7 +819,7 @@
    "bget": [
     "Tony Pollard"
    ],
-   "why": "DuvalTiliFall has Tony Pollard on the bench and Adonai Mitchell on bye. GeorigaGoocher is at 4 percent and without Jonathan Taylor this week. A receiver for a bye push, a running back for a long shot.",
+   "why": "DuvalTiliFall has Mike Evans and Marvin Harrison Jr. both Questionable on Sleeper. GeorigaGoocher is at 3 percent and without Jonathan Taylor this week. A receiver for a bye push, a running back for a long shot.",
    "tag": "Fair"
   },
   {
@@ -820,7 +831,7 @@
    "bget": [
     "Jordan Mason"
    ],
-   "why": "Rome Alone has Ashton Jeanty on bye and Jordan Addison Out. YourMomsDildo scored 177.30 and is 4 percent. Deebo Samuel Sr. is Questionable on Sleeper, so Marco_Polo pays a little less.",
+   "why": "Rome Alone has Ashton Jeanty on bye and an empty FLEX. YourMomsDildo scored 177.30 and is 4 percent. Deebo Samuel Sr. is Questionable on Sleeper, so Marco_Polo pays a little less.",
    "tag": "Fair"
   },
   {
@@ -882,30 +893,30 @@
  "hotseat": {
   "trying": [
    [
-    "Slippery Balls",
-    "Four cans in 12 weeks. Slippery Balls scored 72.52 with a 6.7-point bench, lost by 113.88, and now loses Garrett Wilson, Braelon Allen and Tre Tucker to byes."
+    "Rome Alone",
+    "Nobody at FLEX in a game for the 2 seed. Marco_Polo benched Ashton Jeanty, added a tight end and forgot the FLEX, and the line flipped to Likely Cookin That Diaper by 1.4."
    ],
    [
-    "Skatabooboo",
-    "Zero and twelve, and a 57.6-point dog. The sim has Skatabooboo at 36 percent for another can with Tyler Warren on bye."
+    "1Monangai-NyourGooch",
+    "A new team name and no defense. tballsmccall renamed the team, picked up the Chargers' defense and left it on the bench with the defense slot empty."
    ],
    [
     "McCallyCockin(his butt)",
-    "I started Tampa Bay's defense and it scored 0.0. Pittsburgh scored 28.0 on my bench, I'm 7‑5, and a loss to Slippery Balls drops me to 44 percent."
+    "Breece Hall is still in my lineup on bye. I said I'd fix it Wednesday, and my line dropped from 25.0 to 20.0 because I didn't."
    ]
   ],
   "gfy": [
    [
-    "Rome Alone",
-    "186.40, the fourth-highest score in league history. Marco_Polo owed the can in Week 10 and now plays for a bye."
+    "Slippery Balls",
+    "Four moves in nine minutes. Shootyeah owes the can and still set a cleaner lineup than both co-commissioners' teams combined."
    ],
    [
-    "YourMomsGivin’ Bijan’s",
-    "Chuba Hubbard scored 44.0 and YourMomsGivin’ Bijan’s scored 177.30. Too late to matter, but it's third in points for."
+    "Skatabooboo",
+    "ClaytonBigsbi is 0‑12 and still working the wire. Treylon Burks and AJ Barner in, Malik Washington out, and no dead starters."
    ],
    [
-    "JTWaddlesHisPurdyJohnson",
-    "Survived Jalen Coker's Monday night by 2.80. Kirk Cousins started at quarterback and won anyway."
+    "I Pulled My McCaff",
+    "The Las Vegas defense is finally gone. Green Bay's starts at New Orleans, and Hing1eMcCring13berry is 100 percent in with a win."
    ]
   ]
  },
@@ -913,50 +924,50 @@
   {
    "fav": "Allen-tents & Purposes",
    "dog": "Skatabooboo",
-   "spread": "-58.6",
+   "spread": "-57.6",
    "total": "227.0",
    "prob": 97,
-   "note": "Season PPG gap is 56.6. Sleeper upgraded Dallas Goedert and Parker Washington from Out to Questionable overnight, so Allen-tents & Purposes now loses one point for three Questionable starters instead of two. Skatabooboo loses three: Tyler Warren is on bye and Malik Washington is on IR, and both are still in the starting lineup as of Wednesday. Skatabooboo is 0‑12."
+   "note": "Season PPG gap is 56.6. Allen-tents & Purposes benched Dallas Goedert, now Doubtful on Sleeper, for Hunter Henry, and starts Matthew Golden and DeVonta Smith, both Questionable (minus 1). Skatabooboo cleaned up on Wednesday: Tyler Warren is benched for the bye and Malik Washington was cut for Treylon Burks, with AJ Barner added to start at tight end. It still starts four Questionable players, David Montgomery, Cam Skattebo, Treylon Burks and Chimere Dike (minus 2). Skatabooboo is 0‑12."
   },
   {
-   "fav": "Rome Alone",
-   "dog": "Likely Cookin That Diaper",
-   "spread": "-0.6",
+   "fav": "Likely Cookin That Diaper",
+   "dog": "Rome Alone",
+   "spread": "-1.4",
    "total": "249.7",
-   "prob": 51,
-   "note": "Rome Alone scores 126.2 a game to 123.6, but Ashton Jeanty is on bye, Colston Loveland is Out and Caleb Williams is Questionable on Sleeper (minus 4). Likely Cookin That Diaper loses Adonai Mitchell to the bye, has Kyren Williams Questionable and Antonio Williams now Doubtful (minus 2). Both teams also have an empty starting slot as of Wednesday morning. Winner is the favorite for the 2 seed."
+   "prob": 52,
+   "note": "Rome Alone scores 126.2 a game to 123.6, but its FLEX spot is empty as of Thursday morning: Marco_Polo benched Ashton Jeanty for the bye and added Sam Roush to start at tight end over Colston Loveland, who is Out, and never filled the FLEX (minus 5). Likely Cookin That Diaper benched Adonai Mitchell for Marvin Harrison Jr.; Harrison and Mike Evans are Questionable on Sleeper, and Kyren Williams no longer has a designation (minus 1). That flips the favorite. The winner is the favorite for the 2 seed."
   },
   {
    "fav": "I Pulled My McCaff",
    "dog": "YourMomsGivin’ Bijan’s",
-   "spread": "-6.1",
+   "spread": "-6.6",
    "total": "269.4",
    "prob": 58,
-   "note": "Highest total on the board. Kenneth Walker III no longer carries a designation on Sleeper, but he's on the bench, and the Las Vegas defense is still in I Pulled My McCaff's starting lineup on a bye week (minus 3). YourMomsGivin’ Bijan’s has Christian Watson upgraded to Questionable and both backup quarterbacks, Tyler Shough and Deshaun Watson, now Out or on IR (minus 3). The gap stays at the PPG difference."
+   "note": "Highest total on the board. Hing1eMcCring13berry swapped the Las Vegas defense for Green Bay's on Wednesday, so the bye-week hole is gone; Malik Nabers and KC Concepcion Jr. are Questionable on Sleeper (minus 1). YourMomsGivin’ Bijan’s starts three Questionable players, Christian Watson, Deebo Samuel Sr. and Harold Fannin Jr. (minus 1.5). Kenneth Walker III and Blake Corum play tonight in Kansas City at the Rams."
   },
   {
    "fav": "Your Mom’s Magic Dick",
    "dog": "PickensMyPukaHurts!",
-   "spread": "-1.6",
+   "spread": "-1.1",
    "total": "244.2",
-   "prob": 52,
-   "note": "PickensMyPukaHurts! averages 124.3 to 119.9, but Derrick Henry and Zay Flowers are both on bye with Baltimore (minus 7). Joe Burrow is Questionable on Sleeper for Your Mom’s Magic Dick (minus 1). That flips the favorite. Cavemanfsu is 50 percent to make the playoffs with a win and 4 without."
+   "prob": 51,
+   "note": "PickensMyPukaHurts! averages 124.3 to 119.9, but Derrick Henry and Zay Flowers are on bye with Baltimore, and ChuckJ10 has benched both for Jacory Croskey-Merritt and Makai Lemon (minus 7). Joe Burrow and Carnell Tate are Questionable on Sleeper for Your Mom’s Magic Dick (minus 1.5). Cavemanfsu is 50 percent to make the playoffs with a win and 4 without."
   },
   {
    "fav": "McCallyCockin(his butt)",
    "dog": "Slippery Balls",
-   "spread": "-25.0",
+   "spread": "-20.0",
    "total": "217.2",
-   "prob": 79,
-   "note": "McCallyCockin(his butt) loses Breece Hall and Mark Andrews to the bye; Drake Maye is still Out, but Bhayshul Tuten and Brenton Strange moved up to Questionable (minus 2). Slippery Balls has Garrett Wilson, Braelon Allen and Tre Tucker on bye and all three still in the lineup, with Josh Jacobs and Tee Higgins upgraded to Questionable (minus 5). Net unchanged. My playoff odds: 88 with a win, 43 without."
+   "prob": 74,
+   "note": "Season PPG gap is 22.0. Breece Hall is still in my starting lineup on the Jets' bye as of Thursday morning, Mark Andrews is off with Baltimore and Brenton Strange is Questionable at tight end (minus 6). Slippery Balls benched Garrett Wilson, Braelon Allen and Tre Tucker on Wednesday and added Tre' Harris and Dylan Sampson, but it starts four Questionable players: Josh Jacobs, Saquon Barkley, Tre' Harris and Tee Higgins (minus 4). My playoff odds: 88 with a win, 42 without."
   },
   {
-   "fav": "bo’sBENdingyouover😘😘",
-   "dog": "JTWaddlesHisPurdyJohnson",
-   "spread": "-2.8",
+   "fav": "JTWaddlesHisPurdyJohnson",
+   "dog": "1Monangai-NyourGooch",
+   "spread": "-1.7",
    "total": "213.3",
-   "prob": 54,
-   "note": "JTWaddlesHisPurdyJohnson averages 107.8 to 105.5, but Jonathan Taylor is on bye and still in the lineup, and Brock Purdy and Juwan Johnson are now Questionable on Sleeper instead of Out (minus 6, down from 7). bo’sBENdingyouover😘😘 loses Justice Hill to the bye, and Brock Bowers is still Out (minus 1). Lowest total of the week."
+   "prob": 52,
+   "note": "JTWaddlesHisPurdyJohnson averages 107.8 to 105.5. GeorigaGoocher benched Jonathan Taylor for the bye and started Rico Dowdle, but Kirk Cousins is still at quarterback with Brock Purdy Questionable on the bench, and Jakobi Meyers is Questionable (minus 5.5). 1Monangai-NyourGooch has no defense in the lineup as of Thursday morning: tballsmccall picked up the Chargers' defense, dropped the Giants', and left the slot empty. Brock Bowers is still Out and Justice Hill is on bye (minus 5). Lowest total of the week."
   }
  ],
  "sources": [
@@ -1033,32 +1044,32 @@
  ],
  "columns": [
   {
-   "id": "cc-mousewed13",
+   "id": "cc-mousethu13",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "The 2 seed is on the line and both teams forgot to fill a starting spot",
-   "dek": "Rome Alone and Likely Cookin That Diaper are playing for a bye. As of Wednesday, they're also playing a man down.",
+   "title": "A man renamed his team on Wednesday and left his defense on the bench",
+   "dek": "1Monangai-NyourGooch has a new name, the Chargers' defense and an empty defense slot. In that order of priority.",
    "body": [
-    "I've covered a lot of big games. I have never covered one where both teams left a hole in the lineup on the Wednesday before it.",
-    "Here are the stakes, from the sim. Likely Cookin That Diaper is 9‑3 and 56 percent for a bye; win Sunday and it's 100, lose and it's 16. Rome Alone is 8‑4 and 36 percent; win and it's 67, lose and it's zero. That's a playoff game in Week 13. The line is Rome Alone by 0.6.",
-    "Here's the preparation. Marco_Polo has Ashton Jeanty in the lineup with Las Vegas on bye and nobody at tight end, because Colston Loveland is Out. DuvalTiliFall has Adonai Mitchell in the lineup with the Jets on bye and nobody in a receiver spot. Two managers with a combined 17 wins, staring at the biggest game of their season, and the lineups look like they were set by a raccoon.",
-    "I'm hearing Drake London has started asking around the Likely Cookin That Diaper facility whether the empty receiver spot is a tribute to somebody. Sources say he likes DuvalTiliFall just fine, but he'd love some company on the outside, and he's floated the idea of a locker-room vibe that includes more than one healthy wide receiver.",
-    "Both teams have until Thursday night to fix it. One of them won't, and that's the one that loses the bye. I'll say it once, calmly: SET. YOUR. TIGHT END."
+    "Some managers spend Wednesday watching tape. Some spend it working the waiver wire. tballsmccall spent Wednesday on branding.",
+    "Here's the record. bo’sBENdingyouover😘😘 is now 1Monangai-NyourGooch, the fifth team name of 2026. Kyle Monangai, the namesake, starts at running back. At 9:11 that morning, tballsmccall picked up the Chargers' defense and dropped the Giants'. And then the Chargers went on the bench and the defense slot stayed empty. As of Thursday morning, the team starts eight players.",
+    "The cost is real. On Tuesday, 1Monangai-NyourGooch was a 3.8-point favorite over JTWaddlesHisPurdyJohnson and my Shit Show pick. This morning it's a 1.7-point underdog. Both teams have been eliminated or close to it, the total is 213.3, and the one thing anybody needed to do to make it watchable was click a defense into a slot.",
+    "I'm hearing Kyle Monangai has been told about the name, and sources say he's flattered but would trade the honor for a full lineup. Word is he's floated the idea that a running back can only carry a team so far without a defense behind him, and he'd like a locker room where the manager reads the whole roster page.",
+    "The name is creative. I'll give him that. But a name doesn't score points, and the defense slot doesn't fill itself. PUT THE CHARGERS IN."
    ],
    "rumor": true
   },
   {
-   "id": "cc-trewed13",
+   "id": "cc-trethu13",
    "by": "tre",
    "kicker": "Opinion",
-   "title": "Wednesday lineup tape: seven teams, twelve dead spots, graded",
-   "dek": "Nobody gets an A on a Wednesday. A few people get an F.",
+   "title": "Thursday tape: the Wednesday cleanup, graded",
+   "dek": "Twelve dead spots down to three. Some of you did your jobs. Three of you didn't.",
    "body": [
-    "Wednesday tape. Lineups as of this morning. Byes: Baltimore, Indianapolis, Las Vegas, the Jets. Grades are provisional. The F's are earned.",
-    "Slippery Balls. Braelon Allen, Garrett Wilson, Tre Tucker. Three starters, zero games. Grade: F. Skatabooboo. Tyler Warren on bye, Malik Washington on IR. 0‑12 and a 58.6-point dog. Grade: F. Rome Alone. Ashton Jeanty on bye, no tight end. Playing for a bye. Grade: D. Likely Cookin That Diaper. Adonai Mitchell on bye, empty receiver spot. Also playing for a bye. Grade: D.",
-    "I Pulled My McCaff. Las Vegas defense on bye. Backup defense is the Jets. Also on bye. Grade: C-minus, for the waiver wire homework it hasn't done. JTWaddlesHisPurdyJohnson. Jonathan Taylor on bye. Grade: C. McCallyCockin(his butt). Breece Hall on bye. The co-commissioner. Grade: D. Rank has no privileges on film.",
-    "Full lineups: Allen-tents & Purposes, PickensMyPukaHurts!, Your Mom’s Magic Dick, YourMomsGivin’ Bijan’s, bo’sBENdingyouover😘😘. Grade: Pass. YourMomsDildo also made the only move of the week, Jerry Jeudy in, DeMario Douglas out. Effort noted.",
-    "Word around the Skatabooboo facility is that Rashee Rice has asked ClaytonBigsbi for a seating chart that puts him next to someone who is actually playing on Sunday. I'm told he's fine with the manager. He'd just prefer a locker room where the tight end and the slot receiver show up."
+    "Thursday tape. Lineups as of this morning. Kickoff tonight. Kansas City at the Rams.",
+    "Slippery Balls: A. Three bye-week starters benched. Tre' Harris and Dylan Sampson in. Four moves in nine minutes. Still starts four Questionable players. Still the best effort on the board.",
+    "Skatabooboo: B. Treylon Burks for Malik Washington. AJ Barner for Tyler Warren. 0‑12 and still showing up to practice. Respect.",
+    "I Pulled My McCaff: B. Green Bay defense in, Las Vegas out. A day late. JTWaddlesHisPurdyJohnson: C. Jonathan Taylor benched. Kirk Cousins still starting. Rome Alone: F. Empty FLEX in a game for a bye. 1Monangai-NyourGooch: F. Empty defense slot. McCallyCockin(his butt): F. Breece Hall on bye. The guy who signs my checks. Still an F.",
+    "Word around the Rome Alone facility is that Jordan Mason has started sitting in the FLEX chair at team meetings to make a point. I'm told he likes Marco_Polo fine but wants a locker room where the open seat goes to whoever is actually healthy and playing Sunday. Fill it."
    ],
    "rumor": true
   },
@@ -1104,8 +1115,8 @@
   },
   {
    "p": "Bo Nix",
-   "team": "bo’sBENdingyouover😘😘",
-   "t": "The team's namesake scored 1.46 in a 75.64-point loss to YourMomsGivin’ Bijan’s. Sam Darnold had 16.04 on the bo’sBENdingyouover😘😘 bench."
+   "team": "1Monangai-NyourGooch",
+   "t": "Scored 1.46 at quarterback in a 75.64-point loss to YourMomsGivin’ Bijan’s, back when the team was named after him. Sam Darnold had 16.04 on the bench, starts this week, and the team is now named after Kyle Monangai."
   },
   {
    "p": "Josh Downs",
@@ -1515,7 +1526,7 @@
     "w": 10,
     "c": "Highest-Scoring Receiver",
     "win": "ChuckJ10",
-    "detail": "George Pickens, 43.5 for PickensMyPukaHurts!. Ja’Marr Chase (Your Mom’s Magic Dick) was next at 34.1 and Jaxon Smith-Njigba (bo’sBENdingyouover😘😘) at 32.1",
+    "detail": "George Pickens, 43.5 for PickensMyPukaHurts!. Ja’Marr Chase (Your Mom’s Magic Dick) was next at 34.1 and Jaxon Smith-Njigba (1Monangai-NyourGooch) at 32.1",
     "st": "paid"
    },
    {
@@ -1536,7 +1547,7 @@
     "w": 13,
     "c": "Feeling Flexy: Highest-scoring FLEX (combined)",
     "win": "",
-    "detail": "Live this week. Week 13 starts Thursday; the highest-scoring FLEX starter takes it. For reference, Week 12's best FLEX was Bucky Irving's 30.7 for Rome Alone",
+    "detail": "Live this week. It starts tonight with Kansas City at the Rams, where Blake Corum (I Pulled My McCaff) is the only FLEX starter. The highest-scoring FLEX starter takes it. For reference, Week 12's best FLEX was Bucky Irving's 30.7 for Rome Alone",
     "st": "live"
    },
    {
@@ -1580,7 +1591,7 @@
    "score": "72.52",
    "t": "Shootyeah, it's can number four. Slippery Balls scored 72.52, the lowest score of Week 12, with a 6.7-point bench and a 113.88-point loss to Rome Alone. Shotgun it, film it, and post the video in the league chat."
   },
-  "next": "Week 13 watch: Skatabooboo is the favorite at 39 percent in the sim, a 58.6-point dog with Tyler Warren on bye and Malik Washington on IR, both still starting. Slippery Balls is next at 17 with three bye-week starters in its lineup, then JTWaddlesHisPurdyJohnson at 12.",
+  "next": "Week 13 watch: Skatabooboo is the favorite at 36 percent in the sim even after filling its bye-week holes. Slippery Balls is next at 18, then JTWaddlesHisPurdyJohnson at 14 and 1Monangai-NyourGooch at 10 with no defense in the lineup.",
   "wall": {
    "title": "The Curt Kobains",
    "sub": "Every week's lowest score this season. One row, one can.",
@@ -1611,7 +1622,7 @@
      "ClaytonBigsbi",
      "Skatabooboo",
      "70.28",
-     "bo’sBENdingyouover😘😘"
+     "1Monangai-NyourGooch"
     ],
     [
      5,
@@ -1646,19 +1657,19 @@
      "Shootyeah",
      "Slippery Balls",
      "69.60",
-     "bo’sBENdingyouover😘😘"
+     "1Monangai-NyourGooch"
     ],
     [
      10,
      "Marco_Polo",
      "Rome Alone",
      "71.60",
-     "bo’sBENdingyouover😘😘"
+     "1Monangai-NyourGooch"
     ],
     [
      11,
      "tballsmccall",
-     "bo’sBENdingyouover😘😘",
+     "1Monangai-NyourGooch",
      "74.90",
      "McCallyCockin(his butt)"
     ],
@@ -1678,11 +1689,11 @@
    "own": "RedDevil904",
    "rec": "9‑3",
    "ppg": 141.8,
-   "wins": 10.6,
+   "wins": 10.7,
    "odds": 100,
    "bye": 99,
    "seed": "1.2",
-   "take": "100 percent in, 99 for a bye and 84 to be the 1 seed. Skatabooboo is next. Bring a mop."
+   "take": "100 percent in, 99 for a bye. Skatabooboo is next and it's starting four Questionable players. Bring a mop."
   },
   {
    "team": "Likely Cookin That Diaper",
@@ -1691,9 +1702,9 @@
    "ppg": 123.6,
    "wins": 9.8,
    "odds": 100,
-   "bye": 56,
-   "seed": "2.6",
-   "take": "Locked in at 100, 56 for a bye. Beat Rome Alone and it's 100; lose and it's 16."
+   "bye": 55,
+   "seed": "2.7",
+   "take": "Locked in at 100, 55 for a bye. Beat Rome Alone and it's 100; lose and it's 16. Now a 1.4-point favorite."
   },
   {
    "team": "Rome Alone",
@@ -1701,10 +1712,10 @@
    "rec": "8‑4",
    "ppg": 126.2,
    "wins": 9.1,
-   "odds": 98,
+   "odds": 99,
    "bye": 36,
    "seed": "3.4",
-   "take": "98 percent in and 36 for a bye. Win Sunday and it's 67; lose and the bye is gone. Set a tight end first."
+   "take": "99 percent in and 36 for a bye. Win Sunday and it's 67; lose and the bye is gone. Fill the FLEX."
   },
   {
    "team": "PickensMyPukaHurts!",
@@ -1712,10 +1723,10 @@
    "rec": "7‑5",
    "ppg": 124.3,
    "wins": 8.5,
-   "odds": 96,
+   "odds": 97,
    "bye": 2,
    "seed": "4.4",
-   "take": "96 percent despite losing by 2.80. Two games left, two very winnable ones."
+   "take": "97 percent. Henry and Flowers are on bye, and it's still 100 with a win."
   },
   {
    "team": "I Pulled My McCaff",
@@ -1725,8 +1736,8 @@
    "wins": 8.4,
    "odds": 95,
    "bye": 8,
-   "seed": "3.9",
-   "take": "95 percent in, 8 for a bye. Best all-play in the league after Allen-tents & Purposes, and the Las Vegas defense is still starting on its bye."
+   "seed": "3.8",
+   "take": "95 percent in, 8 for a bye. The Las Vegas defense is finally out of the lineup."
   },
   {
    "team": "McCallyCockin(his butt)",
@@ -1737,7 +1748,7 @@
    "odds": 79,
    "bye": 0,
    "seed": "5.2",
-   "take": "79 percent. 88 with a win over Slippery Balls, 43 with a loss. Breece Hall is on bye and in my lineup. I'm aware."
+   "take": "79 percent. 88 with a win over Slippery Balls, 42 with a loss. Breece Hall is still in my lineup. I'm aware. Again."
   },
   {
    "team": "Your Mom’s Magic Dick",
@@ -1748,18 +1759,7 @@
    "odds": 24,
    "bye": 0,
    "seed": "5.7",
-   "take": "24 percent. Beat PickensMyPukaHurts! and it's a coin flip at 51; lose and it's 4."
-  },
-  {
-   "team": "JTWaddlesHisPurdyJohnson",
-   "own": "GeorigaGoocher",
-   "rec": "6‑6",
-   "ppg": 107.8,
-   "wins": 6.7,
-   "odds": 4,
-   "bye": 0,
-   "seed": "5.9",
-   "take": "4 percent. Beat PickensMyPukaHurts! and moved up one point. That's the life."
+   "take": "24 percent. Beat PickensMyPukaHurts! and it's a coin flip at 50; lose and it's 4."
   },
   {
    "team": "YourMomsGivin’ Bijan’s",
@@ -1770,10 +1770,21 @@
    "odds": 4,
    "bye": 0,
    "seed": "6.0",
-   "take": "4 percent with the third-most points in the league. 177.30 bought exactly two percentage points."
+   "take": "4 percent with the third-most points in the league. Eight with a win, zero without."
   },
   {
-   "team": "bo’sBENdingyouover😘😘",
+   "team": "JTWaddlesHisPurdyJohnson",
+   "own": "GeorigaGoocher",
+   "rec": "6‑6",
+   "ppg": 107.8,
+   "wins": 6.7,
+   "odds": 3,
+   "bye": 0,
+   "seed": "5.9",
+   "take": "3 percent. A 1.7-point favorite now that the other team forgot its defense. Six with a win."
+  },
+  {
+   "team": "1Monangai-NyourGooch",
    "own": "tballsmccall",
    "rec": "5‑7",
    "ppg": 105.5,
@@ -1781,7 +1792,7 @@
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "Eliminated in all 20,000 runs. Five wins and a 43‑89 all-play."
+   "take": "Eliminated in all 20,000 runs. A new name didn't change the math."
   },
   {
    "team": "Slippery Balls",
@@ -1792,7 +1803,7 @@
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "Eliminated, and holding the Week 12 can."
+   "take": "Eliminated, holding the Week 12 can, and a 20-point dog."
   },
   {
    "team": "Skatabooboo",
@@ -1806,7 +1817,7 @@
    "take": "Eliminated. 0.1 projected wins. Still undefeated at losing."
   }
  ],
- "projnote": "20,000 simulated finishes of Weeks 13 and 14 on the real Sleeper schedule, with each team's weekly score drawn from its own Weeks 1–12 average and standard deviation and teams ranked by wins, then points for. Data runs through the Week 12 final; rerun Wednesday morning before any Week 13 games.",
+ "projnote": "20,000 simulated finishes of Weeks 13 and 14 on the real Sleeper schedule, with each team's weekly score drawn from its own Weeks 1–12 average and standard deviation and teams ranked by wins, then points for. Data runs through the Week 12 final; rerun Thursday morning before Kansas City at the Rams.",
  "picks": {
   "week": 13,
   "review": {
@@ -1856,19 +1867,19 @@
     "id": "pick-shit",
     "type": "shit",
     "label": "Shit Show of the Week",
-    "fav": "bo’sBENdingyouover😘😘",
+    "fav": "1Monangai-NyourGooch",
     "dog": "JTWaddlesHisPurdyJohnson",
     "spread": "-3.8",
     "total": "213.3",
     "prob": 55,
-    "pick": "bo’sBENdingyouover😘😘 by 3.8",
-    "title": "bo’sBENdingyouover😘😘 vs. JTWaddlesHisPurdyJohnson: the lowest total of Week 13, with no Jonathan Taylor and no Brock Purdy",
+    "pick": "1Monangai-NyourGooch by 3.8",
+    "title": "1Monangai-NyourGooch vs. JTWaddlesHisPurdyJohnson: the lowest total of Week 13, with no Jonathan Taylor and no Brock Purdy",
     "dek": "213.3 projected points between a 5‑7 team at 0 percent and a 6‑6 team at 4 percent. Lock in.",
     "body": [
-     "This is the ugliest game on the board, and it isn't close. JTWaddlesHisPurdyJohnson scores 107.8 a week with a 57‑75 all-play. bo’sBENdingyouover😘😘 scores 105.5 with a 43‑89 all-play, 10th in the league. Total: 213.3, 3.9 points under the next-lowest game.",
-     "Stakes, such as they are: bo’sBENdingyouover😘😘 is eliminated in the sim. JTWaddlesHisPurdyJohnson is at 4 percent, and the sim gives GeorigaGoocher 7 percent with a win and zero with a loss. Nobody is driving home happy from this one.",
-     "Then the bye. Jonathan Taylor, who scored 32.9 last week, is off with Indianapolis. Brock Purdy and Juwan Johnson are listed Out on Sleeper. That's seven points off JTWaddlesHisPurdyJohnson, enough to flip a 2.3-point favorite into a 3.8-point dog. bo’sBENdingyouover😘😘 loses Justice Hill to Baltimore's bye and still has Brock Bowers Out.",
-     "The pick: bo’sBENdingyouover😘😘 by 3.8, 55 percent. Jaxon Smith-Njigba against a lineup with Kirk Cousins at quarterback. Somebody has to win it. I'm sorry."
+     "This is the ugliest game on the board, and it isn't close. JTWaddlesHisPurdyJohnson scores 107.8 a week with a 57‑75 all-play. 1Monangai-NyourGooch scores 105.5 with a 43‑89 all-play, 10th in the league. Total: 213.3, 3.9 points under the next-lowest game.",
+     "Stakes, such as they are: 1Monangai-NyourGooch is eliminated in the sim. JTWaddlesHisPurdyJohnson is at 4 percent, and the sim gives GeorigaGoocher 7 percent with a win and zero with a loss. Nobody is driving home happy from this one.",
+     "Then the bye. Jonathan Taylor, who scored 32.9 last week, is off with Indianapolis. Brock Purdy and Juwan Johnson are listed Out on Sleeper. That's seven points off JTWaddlesHisPurdyJohnson, enough to flip a 2.3-point favorite into a 3.8-point dog. 1Monangai-NyourGooch loses Justice Hill to Baltimore's bye and still has Brock Bowers Out.",
+     "The pick: 1Monangai-NyourGooch by 3.8, 55 percent. Jaxon Smith-Njigba against a lineup with Kirk Cousins at quarterback. Somebody has to win it. I'm sorry."
     ],
     "status": "",
     "result": ""
