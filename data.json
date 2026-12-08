@@ -46,6 +46,11 @@
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
   },
   {
+   "t": "Three teams have clinched playoff spots: Allen-tents & Purposes, Rome Alone and Likely Cookin That Diaper, and Allen-tents & Purposes has a bye. McCallyCockin(his butt) clinches with a win in Week 14, and Your Mom’s Magic Dick and PickensMyPukaHurts! each clinch with a win and a loss by the other.",
+   "src": "Sleeper standings",
+   "url": "https://sleeper.com/leagues/1340145739841425408"
+  },
+  {
    "t": "Dallas and Arizona are on bye in Week 14, which takes CeeDee Lamb, Dak Prescott, George Pickens, Javonte Williams, Trey McBride and Tyler Allgeier out of lineups for the last regular-season week. Rome Alone, PickensMyPukaHurts!, YourMomsGivin’ Bijan’s and Your Mom’s Magic Dick all lose a regular starter.",
    "src": "2026 NFL schedule (Sleeper)",
    "url": "https://api.sleeper.com/schedule/nfl/regular/2026"
@@ -74,11 +79,6 @@
    "t": "Zach Charbonnet scored 26.5 on Monday night and JTWaddlesHisPurdyJohnson beat 1Monangai-NyourGooch 104.82 to 64.78. Sam Darnold scored 6.28 for tballsmccall, with Bo Nix's 22.42 on the bench for the second straight week.",
    "src": "Sleeper matchups",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
-  },
-  {
-   "t": "Allen-tents & Purposes has won six straight and leads the league in points by 202.66 over Rome Alone. RedDevil904 is the 1 seed in all 20,000 sims, whatever happens against Likely Cookin That Diaper.",
-   "src": "Sleeper rosters",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/rosters"
   }
  ],
  "stories": [
@@ -95,15 +95,15 @@
    ]
   },
   {
-   "id": "bye14",
-   "kicker": "Playoff Picture",
-   "title": "CeeDee Lamb's bye makes me the favorite against Rome Alone, and points for could decide the last three spots",
-   "dek": "McCallyCockin(his butt) by 6.1 with Dallas off. Win and I'm in. Lose and I'm 6.52 points behind Your Mom’s Magic Dick and 1.30 ahead of PickensMyPukaHurts! in a tiebreaker.",
+   "id": "clinch14",
+   "kicker": "Clinching Scenarios",
+   "title": "Every Week 14 clinching scenario: three teams are in, three are out, and six are fighting over three spots",
+   "dek": "Allen-tents & Purposes, Rome Alone and Likely Cookin That Diaper have clinched. McCallyCockin(his butt) clinches with a win. Your Mom’s Magic Dick and PickensMyPukaHurts! each clinch with a win and a loss by the other.",
    "body": [
-    "Three teams are in: Allen-tents & Purposes (10‑3, the 1 seed in all 20,000 sims), Rome Alone (9‑4) and Likely Cookin That Diaper (9‑4). The second bye is simple. Rome Alone gets it unless it loses to me and Likely Cookin That Diaper beats Allen-tents & Purposes. If both lose, Rome Alone wins the points-for tiebreaker by 63.56.",
-    "The last three spots go to McCallyCockin(his butt) at 8‑5 and four 7‑6 teams: I Pulled My McCaff, Your Mom’s Magic Dick, PickensMyPukaHurts! and JTWaddlesHisPurdyJohnson. I Pulled My McCaff plays JTWaddlesHisPurdyJohnson, so one of them gets to 8‑6. YourMomsGivin’ Bijan’s is 6‑7 and 2 percent.",
-    "Here's my problem if I lose. I'd be 8‑6, and so could Your Mom’s Magic Dick and PickensMyPukaHurts!. I have 1,561.12 points. Cavemanfsu has 1,567.64. ChuckJ10 has 1,559.82. That's 6.52 behind one and 1.30 ahead of the other with a week to play. The sim has me at 71 percent with a loss.",
-    "Here's my good news. Dallas is on bye, so Rome Alone loses CeeDee Lamb, who averages 22.7. On season averages Rome Alone is a 7.0-point favorite; with the bye it's McCallyCockin(his butt) by 6.1, 58 percent. Dallas also takes Dak Prescott, George Pickens and Tyler Allgeier from PickensMyPukaHurts!, and Arizona's bye takes Trey McBride from Your Mom’s Magic Dick."
+    "Clinched: Allen-tents & Purposes (10‑3), Rome Alone (9‑4) and Likely Cookin That Diaper (9‑4). Eliminated: 1Monangai-NyourGooch, Slippery Balls and Skatabooboo. That leaves six teams for seeds 4 through 6. I ran every one of the 64 ways Week 14 can go. Where records tie, the tiebreaker is points for, so the gaps below are the numbers to watch.",
+    "The byes: Allen-tents & Purposes has one locked and clinches the 1 seed with a win. Rome Alone clinches the second bye with a win and an Allen-tents & Purposes win, and loses it with a loss and a Likely Cookin That Diaper win. Likely Cookin That Diaper clinches the bye with a win and a Rome Alone loss. Anything else is a points-for tiebreaker that Rome Alone leads by 63.56.",
+    "Seeds 4 to 6: McCallyCockin(his butt) clinches with a win. I Pulled My McCaff is in with a win (outside a points-for tiebreaker it leads by 197.24). Your Mom’s Magic Dick clinches with a win and a PickensMyPukaHurts! loss, and PickensMyPukaHurts! clinches with a win and a Your Mom’s Magic Dick loss. If both of those teams win, it goes to points for: Your Mom’s Magic Dick is 6.52 ahead of me and I'm 1.30 ahead of PickensMyPukaHurts!. If JTWaddlesHisPurdyJohnson beats I Pulled My McCaff in that case, JTWaddlesHisPurdyJohnson is the team that comes up short, 161.90 behind.",
+    "Long shots: JTWaddlesHisPurdyJohnson needs a win plus a loss by Your Mom’s Magic Dick or PickensMyPukaHurts!. YourMomsGivin’ Bijan’s needs a win, losses by Your Mom’s Magic Dick and PickensMyPukaHurts!, and a I Pulled My McCaff win, and then it takes the 6 seed on points for. Each team's scenarios are on its Rankings file too. This is my own math from the Sleeper standings. The app's clinch tags may treat the points-for ties more strictly, since anything can technically happen in one week."
    ]
   },
   {
@@ -466,7 +466,8 @@
    "body": [
     "9‑4 through Week 13, 3rd in the standings, with 1,588.26 points and a 86‑57 all-play.",
     "Week 13: lost to Rome Alone 137.96 to 105.20. Keenan Allen 22.9, Drake London 22.8, Patrick Mahomes 13.2. Isaiah Likely had 18.7 on the bench.",
-    "Up next: Allen-tents & Purposes as a 20.5-point dog. Clinched; the bye needs a win and a Rome Alone loss."
+    "Up next: Allen-tents & Purposes as a 20.5-point dog. Clinched; the bye needs a win and a Rome Alone loss.",
+    "Clinching scenarios: Clinched a playoff spot. Clinches the bye with a win and a Rome Alone loss. With a win and a Rome Alone win, three teams are 10‑4 and Likely Cookin That Diaper trails Rome Alone by 63.56 in points for. A loss ends the bye chase unless Rome Alone also loses and Likely Cookin That Diaper makes up those 63.56 points."
    ]
   },
   {
@@ -496,7 +497,8 @@
    "body": [
     "10‑3 through Week 13, 1st in the standings, with 1,854.48 points and a 109‑34 all-play.",
     "Week 13: beat Skatabooboo 152.88 to 63.06. Matthew Golden 25.6, Jahmyr Gibbs 23.5, Josh Allen 22.68, Khalil Shakir 21.0, Seattle defense 13.0.",
-    "Up next: Likely Cookin That Diaper as a 20.5-point favorite. The 1 seed in all 20,000 sims either way."
+    "Up next: Likely Cookin That Diaper as a 20.5-point favorite. The 1 seed in all 20,000 sims either way.",
+    "Clinching scenarios: Clinched a playoff spot and a bye. Clinches the 1 seed with a win. With a loss it's a points-for tiebreaker, and Allen-tents & Purposes leads both teams that could tie it by at least 202.66."
    ]
   },
   {
@@ -521,7 +523,8 @@
    "body": [
     "7‑6 through Week 13, 5th in the standings, with 1,764.88 points and a 101‑42 all-play.",
     "Week 13: lost to YourMomsGivin’ Bijan’s 115.10 to 111.60. Christian McCaffrey 24.8, Kenneth Walker III 19.0, KC Concepcion Jr. 18.4. Jayden Daniels 0.4 before leaving with an ankle injury; Jordan Love 24.76 on the bench.",
-    "Up next: JTWaddlesHisPurdyJohnson as a 29.9-point favorite, the Blowie of the Week. In with a win, 2 percent with a loss."
+    "Up next: JTWaddlesHisPurdyJohnson as a 29.9-point favorite, the Blowie of the Week. In with a win, 2 percent with a loss.",
+    "Clinching scenarios: In with a win; the only exception is a points-for tiebreaker it leads by 197.24. With a loss, it needs Your Mom’s Magic Dick and PickensMyPukaHurts! both to lose, and then it takes the last spot on points for, 70.26 ahead of YourMomsGivin’ Bijan’s."
    ]
   },
   {
@@ -546,7 +549,8 @@
    "body": [
     "7‑6 through Week 13, 7th in the standings, with 1,559.82 points and a 80‑63 all-play.",
     "Week 13: lost to Your Mom’s Magic Dick 128.74 to 68.32. Josh Downs 16.6, Jacory Croskey-Merritt 11.9, Dak Prescott 8.82. Tyler Allgeier had 21.8 on the bench.",
-    "Up next: Skatabooboo as an 8.4-point favorite with Dak Prescott, George Pickens and Tyler Allgeier on bye and no other QB rostered. 72 percent with a win, out with a loss."
+    "Up next: Skatabooboo as an 8.4-point favorite with Dak Prescott, George Pickens and Tyler Allgeier on bye and no other QB rostered. 72 percent with a win, out with a loss.",
+    "Clinching scenarios: Clinches with a win and a Your Mom’s Magic Dick loss. With a win and a Your Mom’s Magic Dick win, it's points for and PickensMyPukaHurts! starts at the bottom: 1.30 behind McCallyCockin(his butt) and 7.82 behind Your Mom’s Magic Dick. It's safe in that case only if JTWaddlesHisPurdyJohnson beats I Pulled My McCaff and takes the low spot. With a loss, it needs Your Mom’s Magic Dick to lose, I Pulled My McCaff to win, and to pass Your Mom’s Magic Dick on points for."
    ]
   },
   {
@@ -570,7 +574,8 @@
    "body": [
     "8‑5 through Week 13, 4th in the standings, with 1,561.12 points and a 75‑68 all-play.",
     "Week 13: beat Slippery Balls 125.72 to 94.02. Justin Jefferson 41.9, RJ Harvey 17.6, Darren Waller 12.1, C.J. Stroud 11.82.",
-    "Up next: Rome Alone as a 6.1-point favorite with CeeDee Lamb on bye. In with a win; 71 percent with a loss."
+    "Up next: Rome Alone as a 6.1-point favorite with CeeDee Lamb on bye. In with a win; 71 percent with a loss.",
+    "Clinching scenarios: Clinches with a win. With a loss, still in unless Your Mom’s Magic Dick and PickensMyPukaHurts! both win. If they do and I Pulled My McCaff beats JTWaddlesHisPurdyJohnson, four teams finish 8‑6 for three spots and the lowest points for goes home: McCallyCockin(his butt) is 1.30 ahead of PickensMyPukaHurts! and 6.52 behind Your Mom’s Magic Dick. If JTWaddlesHisPurdyJohnson wins that game instead, it has the low points for (161.90 behind PickensMyPukaHurts!) and McCallyCockin(his butt) is in."
    ]
   },
   {
@@ -596,7 +601,8 @@
    "body": [
     "9‑4 through Week 13, 2nd in the standings, with 1,651.82 points and a 84‑59 all-play.",
     "Week 13: beat Likely Cookin That Diaper 137.96 to 105.20. Rome Odunze 31.9, Caleb Williams 23.16, CeeDee Lamb 21.9, Bucky Irving 20.8.",
-    "Up next: me, as a 6.1-point dog with CeeDee Lamb on bye. Clinched; the bye is Marco_Polo's with a win."
+    "Up next: me, as a 6.1-point dog with CeeDee Lamb on bye. Clinched; the bye is Marco_Polo's with a win.",
+    "Clinching scenarios: Clinched a playoff spot. Clinches the bye with a win and an Allen-tents & Purposes win. Loses the bye with a loss and a Likely Cookin That Diaper win. Every other combination is a points-for tiebreaker with Likely Cookin That Diaper, and Rome Alone leads it by 63.56."
    ]
   },
   {
@@ -619,7 +625,8 @@
    "body": [
     "6‑7 through Week 13, 9th in the standings, with 1,694.62 points and a 88‑55 all-play.",
     "Week 13: beat I Pulled My McCaff 115.10 to 111.60. Cam Ward 27.1, Christian Watson 21.3, Bijan Robinson 15.2. Pat Bryant (31.5) and Tetairoa McMillan (22.4) on a 72.50-point bench.",
-    "Up next: Slippery Balls as a 24.5-point favorite without Javonte Williams (bye). 2 percent for the playoffs."
+    "Up next: Slippery Balls as a 24.5-point favorite without Javonte Williams (bye). 2 percent for the playoffs.",
+    "Clinching scenarios: Needs a win, losses by Your Mom’s Magic Dick and PickensMyPukaHurts!, and a I Pulled My McCaff win over JTWaddlesHisPurdyJohnson; then YourMomsGivin’ Bijan’s takes the 6 seed on points for, 126.98 ahead of the next 7‑7 team. If JTWaddlesHisPurdyJohnson wins that game instead, it would need to make up 70.26 on I Pulled My McCaff. A loss eliminates it."
    ]
   },
   {
@@ -646,7 +653,8 @@
    "body": [
     "7‑6 through Week 13, 8th in the standings, with 1,397.92 points and a 61‑82 all-play.",
     "Week 13: beat 1Monangai-NyourGooch 104.82 to 64.78. Brock Purdy 29.32, Zach Charbonnet 26.5, Jakobi Meyers 17.3. Kirk Cousins had 22.68 on the bench.",
-    "Up next: I Pulled My McCaff as a 29.9-point dog. 35 percent with a win, out with a loss."
+    "Up next: I Pulled My McCaff as a 29.9-point dog. 35 percent with a win, out with a loss.",
+    "Clinching scenarios: Needs a win plus a loss by Your Mom’s Magic Dick or PickensMyPukaHurts!. If both of them win, JTWaddlesHisPurdyJohnson loses the points-for tiebreaker it trails by 161.90. A loss eliminates it in practice; it would need a 161.90-point points-for swing."
    ]
   },
   {
@@ -673,7 +681,8 @@
    "body": [
     "5‑8 through Week 13, 10th in the standings, with 1,330.96 points and a 44‑99 all-play.",
     "Week 13: lost to JTWaddlesHisPurdyJohnson 104.82 to 64.78. Ladd McConkey 17.2, Chase Brown 10.3, Sam Darnold 6.28. Bo Nix had 22.42 on the bench.",
-    "Up next: Your Mom’s Magic Dick as a 10.8-point dog. Eliminated; playing spoiler."
+    "Up next: Your Mom’s Magic Dick as a 10.8-point dog. Eliminated; playing spoiler.",
+    "Clinching scenarios: Eliminated. Losers bracket."
    ]
   },
   {
@@ -696,7 +705,8 @@
    "body": [
     "7‑6 through Week 13, 6th in the standings, with 1,567.64 points and a 79‑64 all-play.",
     "Week 13: beat PickensMyPukaHurts! 128.74 to 68.32. Carnell Tate 31.7 (the FLEX payout), Ja'Marr Chase 29.2, Aaron Jones Sr. 16.8.",
-    "Up next: 1Monangai-NyourGooch as a 10.8-point favorite with Trey McBride on bye. 85 percent with a win, 1 with a loss."
+    "Up next: 1Monangai-NyourGooch as a 10.8-point favorite with Trey McBride on bye. 85 percent with a win, 1 with a loss.",
+    "Clinching scenarios: Clinches with a win and a PickensMyPukaHurts! loss. With a win and a PickensMyPukaHurts! win, it goes to points for: Your Mom’s Magic Dick is 6.52 ahead of McCallyCockin(his butt) and 7.82 ahead of PickensMyPukaHurts!, and if JTWaddlesHisPurdyJohnson beats I Pulled My McCaff, JTWaddlesHisPurdyJohnson is the team that comes up short. With a loss, it needs PickensMyPukaHurts! to lose, I Pulled My McCaff to beat JTWaddlesHisPurdyJohnson, and to finish ahead of PickensMyPukaHurts! and YourMomsGivin’ Bijan’s on points for (the YourMomsGivin’ Bijan’s side leads by 126.98 if it wins)."
    ]
   },
   {
@@ -723,7 +733,8 @@
    "body": [
     "3‑10 through Week 13, 11th in the standings, with 1,264.96 points and a 37‑106 all-play.",
     "Week 13: lost to McCallyCockin(his butt) 125.72 to 94.02. Saquon Barkley 24.8, Jared Goff 15.32, DeMario Douglas 12.6.",
-    "Up next: YourMomsGivin’ Bijan’s as a 24.5-point dog. Eliminated."
+    "Up next: YourMomsGivin’ Bijan’s as a 24.5-point dog. Eliminated.",
+    "Clinching scenarios: Eliminated. Losers bracket."
    ]
   },
   {
@@ -749,7 +760,8 @@
    "body": [
     "0‑13 through Week 13, 12th in the standings, with 1,085.54 points and a 14‑129 all-play.",
     "Week 13: lost to Allen-tents & Purposes 152.88 to 63.06, the low score of the week. AJ Barner 16.6, Trevor Lawrence 10.56, Treylon Burks 9.6.",
-    "Up next: PickensMyPukaHurts! as an 8.4-point dog. Last chance at a win in 2026."
+    "Up next: PickensMyPukaHurts! as an 8.4-point dog. Last chance at a win in 2026.",
+    "Clinching scenarios: Eliminated. Losers bracket."
    ]
   }
  ],
@@ -1704,7 +1716,7 @@
    "odds": 100,
    "bye": 100,
    "seed": "1.0",
-   "take": "The 1 seed in every sim. RedDevil904 can lose Week 14 and it doesn't matter."
+   "take": "Clinched a bye. A win clinches the 1 seed; a loss leaves it to points for, where it leads by 202.66."
   },
   {
    "team": "Rome Alone",
@@ -1715,7 +1727,7 @@
    "odds": 100,
    "bye": 86,
    "seed": "2.1",
-   "take": "In. 86 for the bye: 100 with a win, 68 with a loss, and it only loses the bye if Likely Cookin That Diaper also wins."
+   "take": "Clinched. Clinches the bye with a win and an Allen-tents & Purposes win; loses it with a loss and a Likely Cookin That Diaper win. 86 percent."
   },
   {
    "team": "Likely Cookin That Diaper",
@@ -1726,7 +1738,7 @@
    "odds": 100,
    "bye": 14,
    "seed": "3.0",
-   "take": "In. 42 for the bye with a win over Allen-tents & Purposes, 2 without."
+   "take": "Clinched. Clinches the bye with a win and a Rome Alone loss. 14 percent."
   },
   {
    "team": "McCallyCockin(his butt)",
@@ -1737,7 +1749,7 @@
    "odds": 84,
    "bye": 0,
    "seed": "4.6",
-   "take": "84 percent. In with a win over Rome Alone, 71 with a loss. That's me, and I'm favored for once."
+   "take": "Clinches with a win. With a loss, it's in unless Your Mom’s Magic Dick and PickensMyPukaHurts! both win. 84 percent, and that's me."
   },
   {
    "team": "I Pulled My McCaff",
@@ -1748,7 +1760,7 @@
    "odds": 81,
    "bye": 0,
    "seed": "4.4",
-   "take": "81 percent. In with a win, 2 with a loss. Best points-for of the bubble by almost 200."
+   "take": "In with a win. With a loss, needs Your Mom’s Magic Dick and PickensMyPukaHurts! to both lose. 81 percent."
   },
   {
    "team": "PickensMyPukaHurts!",
@@ -1759,7 +1771,7 @@
    "odds": 65,
    "bye": 0,
    "seed": "5.5",
-   "take": "65 in the sim, which doesn't know Dallas is on bye. 72 with a win, 0 with a loss, and no quarterback yet."
+   "take": "Clinches with a win and a Your Mom’s Magic Dick loss. 65 in the sim, which doesn't know Dallas is on bye, and there's no QB yet."
   },
   {
    "team": "Your Mom’s Magic Dick",
@@ -1770,7 +1782,7 @@
    "odds": 62,
    "bye": 0,
    "seed": "5.4",
-   "take": "62 percent. 85 with a win, 1 with a loss. 6.52 points ahead of me if it comes to points for."
+   "take": "Clinches with a win and a PickensMyPukaHurts! loss. Otherwise it's points for, where it's 6.52 ahead of me. 62 percent."
   },
   {
    "team": "JTWaddlesHisPurdyJohnson",
@@ -1781,7 +1793,7 @@
    "odds": 7,
    "bye": 0,
    "seed": "5.9",
-   "take": "7 percent. Needs to beat I Pulled My McCaff, a 29.9-point favorite, and then it's 35."
+   "take": "Needs a win over I Pulled My McCaff and a loss by Your Mom’s Magic Dick or PickensMyPukaHurts!. 7 percent."
   },
   {
    "team": "YourMomsGivin’ Bijan’s",
@@ -1792,7 +1804,7 @@
    "odds": 2,
    "bye": 0,
    "seed": "6.0",
-   "take": "2 percent. Needs a win and about four other things. The bench would get it there faster."
+   "take": "Needs a win, losses by Your Mom’s Magic Dick and PickensMyPukaHurts!, and a I Pulled My McCaff win. 2 percent."
   },
   {
    "team": "1Monangai-NyourGooch",
