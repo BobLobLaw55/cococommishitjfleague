@@ -1,133 +1,133 @@
 {
- "updated": "Monday, Dec 7, 2026 · 7:00 AM ET",
- "week": 13,
+ "updated": "Tuesday, Dec 8, 2026 · 7:00 AM ET",
+ "week": 14,
  "ticker": [
   [
+   "Allen-tents & Purposes",
+   "152.88",
+   "Skatabooboo",
+   "63.06"
+  ],
+  [
    "Rome Alone",
-   "186.40",
+   "137.96",
+   "Likely Cookin That Diaper",
+   "105.20"
+  ],
+  [
+   "Your Mom’s Magic Dick",
+   "128.74",
+   "PickensMyPukaHurts!",
+   "68.32"
+  ],
+  [
+   "McCallyCockin(his butt)",
+   "125.72",
    "Slippery Balls",
-   "72.52"
+   "94.02"
   ],
   [
    "YourMomsGivin’ Bijan’s",
-   "177.30",
-   "1Monangai-NyourGooch",
-   "101.66"
-  ],
-  [
-   "Allen-tents & Purposes",
-   "159.24",
-   "Your Mom’s Magic Dick",
-   "125.74"
+   "115.10",
+   "I Pulled My McCaff",
+   "111.60"
   ],
   [
    "JTWaddlesHisPurdyJohnson",
-   "136.84",
-   "PickensMyPukaHurts!",
-   "134.04"
-  ],
-  [
-   "I Pulled My McCaff",
-   "123.00",
-   "McCallyCockin(his butt)",
-   "98.04"
-  ],
-  [
-   "Likely Cookin That Diaper",
-   "102.76",
-   "Skatabooboo",
-   "81.12"
+   "104.82",
+   "1Monangai-NyourGooch",
+   "64.78"
   ]
  ],
  "wire": [
   {
-   "t": "McCallyCockin(his butt) beat Slippery Balls 125.72 to 94.02 after Bill_Buttlicker finally fixed the lineup at 11:24 Sunday morning. He dropped Drake Maye, added Darren Waller, and started RJ Harvey (17.6) and Waller (12.1) in the two dead spots.",
-   "src": "Sleeper transactions",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/13"
+   "t": "Skatabooboo finished Week 13 at 63.06, the low score of the week and the third-lowest in league history. AJ Barner scored 16.6 on Monday night, so ClaytonBigsbi missed the all-time low of 54.70 by 8.36 and settled for can number five.",
+   "src": "Sleeper matchups",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
   },
   {
-   "t": "Justin Jefferson caught 13 passes for 219 yards and a touchdown, 41.9 points, the best starter score of Week 13 so far. Minnesota's Kirk Cousins threw for 382 yards and sat on the JTWaddlesHisPurdyJohnson bench for 22.68.",
+   "t": "Dallas and Arizona are on bye in Week 14, which takes CeeDee Lamb, Dak Prescott, George Pickens, Javonte Williams, Trey McBride and Tyler Allgeier out of lineups for the last regular-season week. Rome Alone, PickensMyPukaHurts!, YourMomsGivin’ Bijan’s and Your Mom’s Magic Dick all lose a regular starter.",
+   "src": "2026 NFL schedule (Sleeper)",
+   "url": "https://api.sleeper.com/schedule/nfl/regular/2026"
+  },
+  {
+   "t": "PickensMyPukaHurts! has no quarterback for Week 14: Dak Prescott is the only one on the roster and Dallas is off. ChuckJ10 needs a waiver pickup to start anyone at QB against Skatabooboo.",
+   "src": "Sleeper rosters",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/rosters"
+  },
+  {
+   "t": "Jayden Daniels is listed Out on Sleeper after leaving Week 13 with a left ankle injury; his X-rays were normal and more scans were scheduled. Jordan Love, who scored 24.76 on the I Pulled My McCaff bench in Week 13, is Hing1eMcCring13berry's other quarterback.",
+   "src": "The Fantasy Footballers",
+   "url": "https://www.thefantasyfootballers.com/news/651796/jayden-daniels-awaits-injury-timeline/"
+  },
+  {
+   "t": "YourMomsGivin’ Bijan’s beat I Pulled My McCaff 115.10 to 111.60 when Javonte Williams scored 7.6 on Monday night, 3.49 more than it needed. YourMomsDildo left 72.50 on the bench, the most in the league, led by Pat Bryant at 31.5.",
+   "src": "Sleeper matchups",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
+  },
+  {
+   "t": "Carnell Tate's 31.7 wins the Week 13 FLEX payout for Cavemanfsu. Bucky Irving was next at 20.8; Jaxon Smith-Njigba (5.2) and George Pickens (5.3) didn't threaten it on Monday night.",
    "src": "Sleeper stats",
    "url": "https://api.sleeper.com/stats/nfl/2026/13?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   },
   {
-   "t": "Skatabooboo is at 46.46 with AJ Barner left on Monday night, and anything under 8.24 from Barner is the lowest score in league history. The record is ClaytonBigsbi's own 54.70 from Week 7; the sim makes it a coin flip.",
+   "t": "Zach Charbonnet scored 26.5 on Monday night and JTWaddlesHisPurdyJohnson beat 1Monangai-NyourGooch 104.82 to 64.78. Sam Darnold scored 6.28 for tballsmccall, with Bo Nix's 22.42 on the bench for the second straight week.",
    "src": "Sleeper matchups",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
   },
   {
-   "t": "Rome Alone beat Likely Cookin That Diaper at least 116.06 to 105.20, with CeeDee Lamb still to play. Rome Odunze had 5 catches for 129 yards and two touchdowns, 31.9 points, and Marco_Polo's Saturday pickup Devin Singletary scored 11.2.",
-   "src": "Sleeper matchups",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
-  },
-  {
-   "t": "YourMomsGivin’ Bijan’s needs 4.11 points from Javonte Williams on Monday night to beat I Pulled My McCaff, which leads 111.60 to 107.50. YourMomsDildo had 31.5 from Pat Bryant and 22.4 from Tetairoa McMillan on the bench.",
-   "src": "Sleeper matchups",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
-  },
-  {
-   "t": "Carnell Tate leads the Week 13 FLEX payout with 31.7 for Your Mom’s Magic Dick on 6 catches for 187 yards and a touchdown. Jaxon Smith-Njigba (1Monangai-NyourGooch) and George Pickens (PickensMyPukaHurts!) are the only FLEX starters left, and each needs 31.8.",
-   "src": "Sleeper stats",
-   "url": "https://api.sleeper.com/stats/nfl/2026/13?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
-  },
-  {
-   "t": "PickensMyPukaHurts! is at 54.20 and needs 74.54 from Dak Prescott and George Pickens to catch Your Mom’s Magic Dick. Tyler Allgeier ran 29 times for 141 yards and a score on ChuckJ10's bench, 21.8 points.",
-   "src": "Sleeper matchups",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
-  },
-  {
-   "t": "1Monangai-NyourGooch trails JTWaddlesHisPurdyJohnson 78.32 to 51.10 with Sam Darnold, Cooper Kupp and Jaxon Smith-Njigba left against Zach Charbonnet. Brock Purdy threw for 308 yards and four touchdowns, 29.32 points, after GeorigaGoocher moved him into the lineup over Kirk Cousins.",
-   "src": "Sleeper stats",
-   "url": "https://api.sleeper.com/stats/nfl/2026/13?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
+   "t": "Allen-tents & Purposes has won six straight and leads the league in points by 202.66 over Rome Alone. RedDevil904 is the 1 seed in all 20,000 sims, whatever happens against Likely Cookin That Diaper.",
+   "src": "Sleeper rosters",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/rosters"
   }
  ],
  "stories": [
   {
-   "id": "mon13",
-   "kicker": "Monday Morning",
-   "title": "I fixed it at 11:24. Justin Jefferson did the rest, and McCallyCockin(his butt) is 8‑5",
-   "dek": "125.72 to 94.02 over Slippery Balls. RJ Harvey and Darren Waller filled the two holes I'd been writing about for three days. Now it's Rome Alone for a playoff spot.",
+   "id": "tue13",
+   "kicker": "Week 13 Recap",
+   "title": "Skatabooboo scores 63.06 and ClaytonBigsbi owes can number five; Allen-tents & Purposes wins its sixth straight",
+   "dek": "AJ Barner's 16.6 kept the record at 54.70. Rome Alone clinched, YourMomsGivin’ Bijan’s stole one on Monday night, and McCallyCockin(his butt) is 8‑5 going into the last week.",
    "body": [
-    "For three straight mornings this website told you I was starting two Out players. At 11:22 Sunday I dropped Drake Maye, at 11:24 I added Darren Waller, and then I did the thing I'd been yelling at myself to do: RJ Harvey into the running back spot, Waller in at tight end. Harvey scored 17.6, Waller caught a touchdown for 12.1, and McCallyCockin(his butt) beat Slippery Balls 125.72 to 94.02.",
-    "Justin Jefferson did the heavy lifting: 13 catches, 219 yards and a touchdown, 41.9 points. That's the best starter score of the week so far and more than Slippery Balls got from its top two scorers combined. C.J. Stroud scored 11.82, and I'll take it, because nobody is grading the quarterback today.",
-    "Here's what it bought. The sim had me at 61 percent Sunday morning. I'm at 78 now, 8‑5 once Monday night is done, and the math for Week 14 is simple: beat Rome Alone and I'm in, 100 percent. Lose and it's 61. Rome Alone is a 6.5-point favorite on season averages, so I'm a dog to the guy who just found a running back.",
-    "Monday night still matters for everybody else. YourMomsGivin’ Bijan’s needs 4.11 from Javonte Williams to beat I Pulled My McCaff. 1Monangai-NyourGooch needs Sam Darnold and Jaxon Smith-Njigba to outscore Zach Charbonnet by 27.2. And AJ Barner is the only thing standing between Skatabooboo and the lowest score in league history. Lamb, Prescott, Pickens and the Seattle defense round out the slate."
+    "Allen-tents & Purposes beat Skatabooboo 152.88 to 63.06, the blowout of the week by 89.82. Matthew Golden had 25.6, Jahmyr Gibbs 23.5, Josh Allen 22.68 and Khalil Shakir 21.0, and RedDevil904 has won six in a row. Skatabooboo is 0‑13 and scored the low of the week for the fifth time. AJ Barner needed 8.24 on Monday night to keep ClaytonBigsbi out of the record book and scored 16.6, so 63.06 goes down as the third-lowest score in league history instead of the lowest. ClaytonBigsbi, shotgun it and post the video in the league chat.",
+    "Rome Alone beat Likely Cookin That Diaper 137.96 to 105.20. Rome Odunze had 31.9, Caleb Williams 23.16, CeeDee Lamb 21.9 on Monday night and Bucky Irving 20.8. Marco_Polo is in and plays for the bye in Week 14.",
+    "YourMomsGivin’ Bijan’s beat I Pulled My McCaff 115.10 to 111.60 when Javonte Williams scored 7.6 on Monday night, 3.49 more than it needed. YourMomsDildo did it with 72.50 on the bench. Jayden Daniels scored 0.4 for Hing1eMcCring13berry before leaving with an ankle injury, and Jordan Love had 24.76 on the bench.",
+    "Your Mom’s Magic Dick beat PickensMyPukaHurts! 128.74 to 68.32 behind Carnell Tate (31.7, and the FLEX payout) and Ja'Marr Chase (29.2). JTWaddlesHisPurdyJohnson beat 1Monangai-NyourGooch 104.82 to 64.78 with Brock Purdy at 29.32 and Zach Charbonnet at 26.5. And I beat Slippery Balls 125.72 to 94.02 on Justin Jefferson's 41.9. Picks went 2‑1; the Shit Show missed by 43.84."
    ]
   },
   {
-   "id": "low13",
-   "kicker": "Record Watch",
-   "title": "AJ Barner needs 8.24 to keep Skatabooboo out of the record book",
-   "dek": "46.46 through Sunday. The lowest score in league history is 54.70, and ClaytonBigsbi already owns it.",
+   "id": "bye14",
+   "kicker": "Playoff Picture",
+   "title": "CeeDee Lamb's bye makes me the favorite against Rome Alone, and points for could decide the last three spots",
+   "dek": "McCallyCockin(his butt) by 6.1 with Dallas off. Win and I'm in. Lose and I'm 6.52 points behind Your Mom’s Magic Dick and 1.30 ahead of PickensMyPukaHurts! in a tiebreaker.",
    "body": [
-    "Skatabooboo scored 46.46 on Sunday. The league's all-time low is 54.70, set by the same team in Week 7 in a 121.82-point loss to Rome Alone. The only player left is AJ Barner, Seattle's tight end, against Dallas on Monday night, projected for 8.2. Under 8.24 is a new record. Exactly 8.24 is a tie.",
-    "To be fair to ClaytonBigsbi, he did fix the lineup this time. Cam Skattebo and Chimere Dike went to the bench. It didn't help: Trevor Lawrence threw three interceptions for 10.56, David Montgomery scored 7.9 and Jonathon Brooks 2.8. Xavier Worthy had 8.5 on the bench, which would have covered it.",
-    "The can is already spoken for. Skatabooboo is 99 percent to post the low score of the week in the sim; the only other teams below 60 are PickensMyPukaHurts! at 54.20 and 1Monangai-NyourGooch at 51.10, and both have quarterbacks still to play. That would be can number five for ClaytonBigsbi, one more than Shootyeah.",
-    "Meanwhile Allen-tents & Purposes leads the game 139.88 to 46.46, and the Blowie of the Week (Allen-tents & Purposes by 57.6) is covered by 93.42 with one Seahawk a side left. Skatabooboo is 0‑13 the minute the game ends, with PickensMyPukaHurts! left to play in Week 14."
+    "Three teams are in: Allen-tents & Purposes (10‑3, the 1 seed in all 20,000 sims), Rome Alone (9‑4) and Likely Cookin That Diaper (9‑4). The second bye is simple. Rome Alone gets it unless it loses to me and Likely Cookin That Diaper beats Allen-tents & Purposes. If both lose, Rome Alone wins the points-for tiebreaker by 63.56.",
+    "The last three spots go to McCallyCockin(his butt) at 8‑5 and four 7‑6 teams: I Pulled My McCaff, Your Mom’s Magic Dick, PickensMyPukaHurts! and JTWaddlesHisPurdyJohnson. I Pulled My McCaff plays JTWaddlesHisPurdyJohnson, so one of them gets to 8‑6. YourMomsGivin’ Bijan’s is 6‑7 and 2 percent.",
+    "Here's my problem if I lose. I'd be 8‑6, and so could Your Mom’s Magic Dick and PickensMyPukaHurts!. I have 1,561.12 points. Cavemanfsu has 1,567.64. ChuckJ10 has 1,559.82. That's 6.52 behind one and 1.30 ahead of the other with a week to play. The sim has me at 71 percent with a loss.",
+    "Here's my good news. Dallas is on bye, so Rome Alone loses CeeDee Lamb, who averages 22.7. On season averages Rome Alone is a 7.0-point favorite; with the bye it's McCallyCockin(his butt) by 6.1, 58 percent. Dallas also takes Dak Prescott, George Pickens and Tyler Allgeier from PickensMyPukaHurts!, and Arizona's bye takes Trey McBride from Your Mom’s Magic Dick."
    ]
   },
   {
-   "id": "motw13",
-   "kicker": "Matchup of the Week",
-   "title": "Rome Alone wins the bye fight with Likely Cookin That Diaper, and my 0.6-point pick is safe",
-   "dek": "116.06 to 105.20 with CeeDee Lamb still to play. Win in Week 14 and Marco_Polo has a bye. Lose and it's 57 percent.",
+   "id": "qb14",
+   "kicker": "Waiver Watch",
+   "title": "PickensMyPukaHurts! has no quarterback for the most important week of its season",
+   "dek": "Dak Prescott is the only QB on the roster and Dallas is off. ChuckJ10 is 72 percent with a win and 0 with a loss.",
    "body": [
-    "Likely Cookin That Diaper is done at 105.20. Rome Alone has 116.06 and CeeDee Lamb on Monday night, so it's a win, and my Tuesday pick of Rome Alone by 0.6 is a hit the moment the game goes final.",
-    "Rome Odunze had 5 catches for 129 yards and two touchdowns, 31.9 points. Caleb Williams threw three touchdowns for 23.16, Bucky Irving ran 30 times and caught a score for 20.8, and Devin Singletary, the guy Marco_Polo picked up at 12:49 Saturday, scored a touchdown and 11.2.",
-    "DuvalTiliFall got 22.9 from Keenan Allen and 22.8 from Drake London, and then the bill came: Kyren Williams 2.5, Travis Kelce 6.4 with Isaiah Likely's 18.7 on the bench, and the Jacksonville defense 2.0. Patrick Mahomes threw for 315 yards with two interceptions, 13.2 points.",
-    "Both teams are 9‑4 after Monday and both are in. The bye isn't settled. Rome Alone plays me in Week 14: win and it's 100 percent for the bye, lose and it's 57. Likely Cookin That Diaper plays Allen-tents & Purposes: 43 percent for the bye with a win, 4 with a loss. Points for favors Marco_Polo by more than 40."
+    "PickensMyPukaHurts! is 7‑6 and plays 0‑13 Skatabooboo in Week 14. It also has one quarterback, Dak Prescott, and Dallas is on bye. Without a pickup, ChuckJ10 starts nobody at QB against a team that just scored 63.06.",
+    "It gets worse. George Pickens is on the same bye, and Tyler Allgeier, who scored 21.8 on the bench in Week 13, plays for Arizona, which is also off. That's three of the team's top scorers. On Sleeper projections the best available lineup is 91.1 points, with no quarterback in it.",
+    "It's still the favorite. Skatabooboo projects for 87.6 and has scored under 64 in two of its last seven games. I have PickensMyPukaHurts! by 8.4 on the board, 61 percent, and that's before ChuckJ10 adds a quarterback, which I assume will happen, because ChuckJ10 has the best all-time record in this league.",
+    "The sim doesn't know about byes, so it has ChuckJ10 at 65 percent overall. The math is simple anyway: win and it's 72 percent, lose and it's zero. Points for is 1,559.82, 1.30 behind me and 7.82 behind Your Mom’s Magic Dick."
    ]
   },
   {
-   "id": "wk14",
-   "kicker": "Week 14 Preview",
-   "title": "Last week of the regular season: McCallyCockin(his butt) vs. Rome Alone for a playoff spot and a bye",
-   "dek": "Season-average lines are up. The picks come out Tuesday, after Monday night is final.",
+   "id": "picks14",
+   "kicker": "The Picks",
+   "title": "Week 13 picks go 2‑1; Week 14 is McCallyCockin(his butt) vs. Rome Alone, YourMomsGivin’ Bijan’s vs. Slippery Balls and I Pulled My McCaff by 29.9",
+   "dek": "Rome Alone and Allen-tents & Purposes both covered big. 1Monangai-NyourGooch lost the Shit Show by 40.04.",
    "body": [
-    "Six games, one week left. The biggest one is mine: Rome Alone by 6.5 on season averages, 58 percent. I'm in with a win and 61 percent with a loss. Marco_Polo gets the bye with a win.",
-    "Allen-tents & Purposes vs. Likely Cookin That Diaper: Allen-tents & Purposes by 18.2, total 265.4, the highest of the week. RedDevil904 is the 1 seed in all 20,000 sims. DuvalTiliFall needs a win and help to get a bye.",
-    "Your Mom’s Magic Dick vs. 1Monangai-NyourGooch: Your Mom’s Magic Dick by 14.4. Cavemanfsu is 72 percent with a win and 1 percent with a loss. PickensMyPukaHurts! plays Skatabooboo as a 39.1-point favorite, and ChuckJ10 is 86 percent with a win and 4 with a loss.",
-    "I Pulled My McCaff vs. JTWaddlesHisPurdyJohnson: I Pulled My McCaff by 30.0, and Hing1eMcCring13berry is in with a win. YourMomsGivin’ Bijan’s vs. Slippery Balls is YourMomsGivin’ Bijan’s by 34.0. Picks for all three slots go up Tuesday morning once these lines are reset with Week 13 included."
+    "Week 13: Rome Alone by 0.6 won by 32.76. Allen-tents & Purposes by 57.6 won by 89.82, after Skatabooboo had kept the Blowie inside the number twice in three weeks. 1Monangai-NyourGooch by 3.8 lost by 40.04 when Sam Darnold scored 6.28 and Jaxon Smith-Njigba 5.2 on Monday night. 2‑1.",
+    "Matchup of the Week: McCallyCockin(his butt) vs. Rome Alone. A playoff spot for me, the bye for Marco_Polo. The pick is McCallyCockin(his butt) by 6.1, and yes, I'm picking myself, and yes, the math agrees for once.",
+    "Shit Show of the Week: YourMomsGivin’ Bijan’s vs. Slippery Balls, the only game with nothing riding on it. YourMomsGivin’ Bijan’s by 24.5, even without Javonte Williams.",
+    "Blowie of the Week: I Pulled My McCaff over JTWaddlesHisPurdyJohnson by 29.9, the biggest spread on the board, with Jordan Love at quarterback. Full write-ups are on the cards above."
    ]
   }
  ],
@@ -135,120 +135,120 @@
   [
    "Allen-tents & Purposes",
    "RedDevil904",
-   "9-3",
-   "1701.60",
-   "1363.00",
-   "98-34",
-   "W5"
-  ],
-  [
-   "Likely Cookin That Diaper",
-   "DuvalTiliFall",
-   "9-3",
-   "1483.06",
-   "1320.38",
-   "81-51",
-   "W2"
+   "10-3",
+   "1854.48",
+   "1426.06",
+   "109-34",
+   "W6"
   ],
   [
    "Rome Alone",
    "Marco_Polo",
-   "8-4",
-   "1513.86",
-   "1197.84",
-   "74-58",
-   "W2"
+   "9-4",
+   "1651.82",
+   "1303.04",
+   "84-59",
+   "W3"
   ],
   [
-   "I Pulled My McCaff",
-   "Hing1eMcCring13berry",
-   "7-5",
-   "1653.28",
-   "1466.08",
-   "95-37",
-   "W1"
-  ],
-  [
-   "PickensMyPukaHurts!",
-   "ChuckJ10",
-   "7-5",
-   "1491.50",
-   "1474.72",
-   "78-54",
+   "Likely Cookin That Diaper",
+   "DuvalTiliFall",
+   "9-4",
+   "1588.26",
+   "1458.34",
+   "86-57",
    "L1"
   ],
   [
    "McCallyCockin(his butt)",
    "Bill_Buttlicker",
-   "7-5",
-   "1435.40",
-   "1298.16",
-   "67-65",
+   "8-5",
+   "1561.12",
+   "1392.18",
+   "75-68",
+   "W1"
+  ],
+  [
+   "I Pulled My McCaff",
+   "Hing1eMcCring13berry",
+   "7-6",
+   "1764.88",
+   "1581.18",
+   "101-42",
    "L1"
   ],
   [
    "Your Mom’s Magic Dick",
    "Cavemanfsu",
-   "6-6",
-   "1438.90",
-   "1542.86",
-   "70-62",
-   "L1"
+   "7-6",
+   "1567.64",
+   "1611.18",
+   "79-64",
+   "W1"
+  ],
+  [
+   "PickensMyPukaHurts!",
+   "ChuckJ10",
+   "7-6",
+   "1559.82",
+   "1603.46",
+   "80-63",
+   "L2"
   ],
   [
    "JTWaddlesHisPurdyJohnson",
    "GeorigaGoocher",
-   "6-6",
-   "1293.10",
-   "1457.54",
-   "57-75",
-   "W1"
+   "7-6",
+   "1397.92",
+   "1522.32",
+   "61-82",
+   "W2"
   ],
   [
    "YourMomsGivin’ Bijan’s",
    "YourMomsDildo",
-   "5-7",
-   "1579.52",
-   "1418.04",
-   "81-51",
-   "W1"
+   "6-7",
+   "1694.62",
+   "1529.64",
+   "88-55",
+   "W2"
   ],
   [
    "1Monangai-NyourGooch",
    "tballsmccall",
-   "5-7",
-   "1266.18",
-   "1421.18",
-   "43-89",
-   "L2"
+   "5-8",
+   "1330.96",
+   "1526.00",
+   "44-99",
+   "L3"
   ],
   [
    "Slippery Balls",
    "Shootyeah",
-   "3-9",
-   "1170.94",
-   "1482.62",
-   "34-98",
-   "L4"
+   "3-10",
+   "1264.96",
+   "1608.34",
+   "37-106",
+   "L5"
   ],
   [
    "Skatabooboo",
    "ClaytonBigsbi",
-   "0-12",
-   "1022.48",
-   "1607.40",
-   "14-118",
-   "L12"
+   "0-13",
+   "1085.54",
+   "1760.28",
+   "14-129",
+   "L13"
   ]
  ],
  "recap": {
   "feature": {
-   "title": "Week 12: Rome Alone drops 186.40, Chuba Hubbard scores 44.0, Jalen Coker comes up 2.80 short, and Shootyeah owes the can",
+   "title": "Week 13: Skatabooboo scores 63.06 and dodges the record, Allen-tents & Purposes wins its sixth straight, and ClaytonBigsbi owes can number five",
    "body": [
-    "Rome Alone beat Slippery Balls 186.40 to 72.52. That's the high score of the week, the fourth-highest score in league history and the second-biggest margin ever, 113.88. Rhamondre Stevenson had 42.0, Bucky Irving added 30.7 on Monday night, Rome Odunze 27.7 and Caleb Williams 26.3. Slippery Balls scored the low of the week with a 6.7-point bench, and Shootyeah owes his fourth can.",
-    "YourMomsGivin’ Bijan’s beat 1Monangai-NyourGooch 177.30 to 101.66. Chuba Hubbard ran 25 times for 198 yards and three touchdowns against Tampa Bay for 44.0, Javonte Williams had 33.3 and Bijan Robinson 26.3. Bo Nix scored 1.46 for tballsmccall with Sam Darnold's 16.04 on the bench.",
-    "JTWaddlesHisPurdyJohnson beat PickensMyPukaHurts! 136.84 to 134.04, the closest game of the week. Jalen Coker caught 6 passes for 162 yards and a touchdown on Monday night, 28.2 points, and ChuckJ10 needed 31.00. PickensMyPukaHurts! left 62.0 on the bench. Jonathan Taylor had 32.9 for GeorigaGoocher.",
-    "Allen-tents & Purposes beat Your Mom’s Magic Dick 159.24 to 125.74 behind Jahmyr Gibbs (49.2) and DeVonta Smith (45.0) with Josh Allen at 3.54. I Pulled My McCaff beat McCallyCockin(his butt) 123.00 to 98.04; my Tampa Bay defense scored 0.0 with Pittsburgh's 28.0 on the bench. Likely Cookin That Diaper beat Skatabooboo 102.76 to 81.12, and Skatabooboo is 0‑12."
+    "Allen-tents & Purposes beat Skatabooboo 152.88 to 63.06, the blowout of the week by 89.82. Matthew Golden had 25.6, Jahmyr Gibbs 23.5, Josh Allen 22.68 and Khalil Shakir 21.0, and RedDevil904 has won six in a row. Skatabooboo is 0‑13 and scored the low of the week for the fifth time. AJ Barner needed 8.24 on Monday night to keep ClaytonBigsbi out of the record book and scored 16.6, so 63.06 goes down as the third-lowest score in league history instead of the lowest. ClaytonBigsbi, shotgun it and post the video in the league chat.",
+    "Rome Alone beat Likely Cookin That Diaper 137.96 to 105.20. Rome Odunze had 31.9, Caleb Williams 23.16, CeeDee Lamb 21.9 on Monday night and Bucky Irving 20.8. Marco_Polo is in and plays for the bye in Week 14.",
+    "YourMomsGivin’ Bijan’s beat I Pulled My McCaff 115.10 to 111.60 when Javonte Williams scored 7.6 on Monday night, 3.49 more than it needed. YourMomsDildo did it with 72.50 on the bench. Jayden Daniels scored 0.4 for Hing1eMcCring13berry before leaving with an ankle injury, and Jordan Love had 24.76 on the bench.",
+    "Your Mom’s Magic Dick beat PickensMyPukaHurts! 128.74 to 68.32 behind Carnell Tate (31.7, and the FLEX payout) and Ja'Marr Chase (29.2). JTWaddlesHisPurdyJohnson beat 1Monangai-NyourGooch 104.82 to 64.78 with Brock Purdy at 29.32 and Zach Charbonnet at 26.5. And I beat Slippery Balls 125.72 to 94.02 on Justin Jefferson's 41.9. Picks went 2‑1; the Shit Show missed by 43.84."
    ]
   },
   "weeks": [
@@ -323,6 +323,12 @@
     "blowout": "Rome Alone 186.40 over Slippery Balls 72.52 (+113.88), the second-biggest margin in league history",
     "beat": "PickensMyPukaHurts! scores 134.04, the highest losing score of the week, and loses to JTWaddlesHisPurdyJohnson by 2.80. Jalen Coker scored 28.2 on Monday night and needed 31.00.",
     "bed": "Slippery Balls, 72.52, in a loss to Rome Alone. Shootyeah's fourth can of the season."
+   },
+   {
+    "w": 13,
+    "blowout": "Allen-tents & Purposes 152.88 over Skatabooboo 63.06 (+89.82)",
+    "beat": "I Pulled My McCaff scores 111.60, the highest losing score of the week, and loses to YourMomsGivin’ Bijan’s by 3.50, the closest game of the week. Javonte Williams needed 4.11 on Monday night and scored 7.6.",
+    "bed": "Skatabooboo, 63.06, in a loss to Allen-tents & Purposes. Third-lowest score in league history and ClaytonBigsbi's fifth can."
    }
   ]
  },
@@ -332,108 +338,108 @@
    "prev": 1,
    "team": "Allen-tents & Purposes",
    "own": "RedDevil904",
-   "rec": "9‑3",
-   "ap": "98‑34",
-   "take": "Up 93.42 on the 0‑12 team. 100 percent for the 1 seed in the sim; Matthew Golden had 25.6 and Khalil Shakir 21.0."
+   "rec": "10‑3",
+   "ap": "109‑34",
+   "take": "152.88 and six straight wins. The 1 seed is RedDevil904's in every sim; Week 14 is a tune-up."
   },
   {
    "rk": 2,
    "prev": 2,
    "team": "Rome Alone",
    "own": "Marco_Polo",
-   "rec": "8‑4",
-   "ap": "74‑58",
-   "take": "Beat the other bye contender with CeeDee Lamb still to play. Win in Week 14 and the bye is Marco_Polo’s."
+   "rec": "9‑4",
+   "ap": "84‑59",
+   "take": "Clinched. 137.96 with Rome Odunze at 31.9. Beat me and the bye is Marco_Polo's, but CeeDee Lamb is on bye."
   },
   {
    "rk": 3,
-   "prev": 4,
+   "prev": 3,
    "team": "Likely Cookin That Diaper",
    "own": "DuvalTiliFall",
-   "rec": "9‑3",
-   "ap": "81‑51",
-   "take": "Keenan Allen and Drake London scored 45.7; the other seven scored 59.5. In, and 16 percent for the bye."
+   "rec": "9‑4",
+   "ap": "86‑57",
+   "take": "Clinched, after a 32.76-point loss. 42 percent for the bye with a win over Allen-tents & Purposes, 2 without."
   },
   {
    "rk": 4,
-   "prev": 3,
+   "prev": 4,
    "team": "I Pulled My McCaff",
    "own": "Hing1eMcCring13berry",
-   "rec": "7‑5",
-   "ap": "95‑37",
-   "take": "Finished at 111.60 and needs Javonte Williams to score under 4.11. 87 percent, and in with a Week 14 win."
+   "rec": "7‑6",
+   "ap": "101‑42",
+   "take": "Best all-play in the league outside the 1 seed, 101‑42, and lost by 3.50. In with a win; Jordan Love starts."
   },
   {
    "rk": 5,
-   "prev": 7,
+   "prev": 5,
    "team": "McCallyCockin(his butt)",
    "own": "Bill_Buttlicker",
-   "rec": "7‑5",
-   "ap": "67‑65",
-   "take": "RJ Harvey and Darren Waller in, Justin Jefferson 41.9, a 31.70-point win. Beat Rome Alone and it’s in."
+   "rec": "8‑5",
+   "ap": "75‑68",
+   "take": "Justin Jefferson 41.9 and a 31.70-point win. A 6.1-point favorite over Rome Alone with a playoff spot on it."
   },
   {
    "rk": 6,
-   "prev": 8,
+   "prev": 6,
    "team": "Your Mom’s Magic Dick",
    "own": "Cavemanfsu",
-   "rec": "6‑6",
-   "ap": "70‑62",
-   "take": "128.74 and a win in the biggest game of the year. 72 percent with a Week 14 win, 1 without."
+   "rec": "7‑6",
+   "ap": "79‑64",
+   "take": "Carnell Tate 31.7 and a 60.42-point win. 85 percent with a win, 1 without, and Trey McBride is on bye."
   },
   {
    "rk": 7,
-   "prev": 5,
-   "team": "PickensMyPukaHurts!",
-   "own": "ChuckJ10",
-   "rec": "7‑5",
-   "ap": "78‑54",
-   "take": "54.20 with two Cowboys left and 21.8 on the bench from Tyler Allgeier. 82 percent because Skatabooboo is next."
+   "prev": 8,
+   "team": "YourMomsGivin’ Bijan’s",
+   "own": "YourMomsDildo",
+   "rec": "6‑7",
+   "ap": "88‑55",
+   "take": "Beat I Pulled My McCaff with 72.50 on the bench. 2 percent, and it needs a lot of help."
   },
   {
    "rk": 8,
-   "prev": 6,
-   "team": "YourMomsGivin’ Bijan’s",
-   "own": "YourMomsDildo",
-   "rec": "5‑7",
-   "ap": "81‑51",
-   "take": "Pat Bryant 31.5 and Tetairoa McMillan 22.4 on the bench, and still a 90 percent favorite on Monday night. 2 percent for the playoffs."
+   "prev": 7,
+   "team": "PickensMyPukaHurts!",
+   "own": "ChuckJ10",
+   "rec": "7‑6",
+   "ap": "80‑63",
+   "take": "68.32 against Your Mom’s Magic Dick and no quarterback for Week 14. Still a favorite over Skatabooboo."
   },
   {
    "rk": 9,
    "prev": 9,
    "team": "JTWaddlesHisPurdyJohnson",
    "own": "GeorigaGoocher",
-   "rec": "6‑6",
-   "ap": "57‑75",
-   "take": "Brock Purdy threw four touchdowns. Up 27.22 with Zach Charbonnet left, 2 percent."
+   "rec": "7‑6",
+   "ap": "61‑82",
+   "take": "Brock Purdy 29.32, Zach Charbonnet 26.5, a 40.04-point win. 35 percent with an upset of I Pulled My McCaff."
   },
   {
    "rk": 10,
    "prev": 10,
    "team": "1Monangai-NyourGooch",
    "own": "tballsmccall",
-   "rec": "5‑7",
-   "ap": "43‑89",
-   "take": "Bo Nix scored 22.42 on the bench again. Needs three Seahawks to cover the Shit Show."
+   "rec": "5‑8",
+   "ap": "44‑99",
+   "take": "64.78 with Bo Nix's 22.42 on the bench again. Eliminated, and in the losers bracket."
   },
   {
    "rk": 11,
    "prev": 11,
    "team": "Slippery Balls",
    "own": "Shootyeah",
-   "rec": "3‑9",
-   "ap": "34‑98",
-   "take": "94.02 and a loss to the commissioner’s repaired lineup. 3‑10 after Monday."
+   "rec": "3‑10",
+   "ap": "37‑106",
+   "take": "94.02 and a loss to me. 3‑10, eliminated, and Tee Higgins is listed Out for Week 14."
   },
   {
    "rk": 12,
    "prev": 12,
    "team": "Skatabooboo",
    "own": "ClaytonBigsbi",
-   "rec": "0‑12",
-   "ap": "14‑118",
-   "take": "46.46 and AJ Barner. 0‑13 after Monday and maybe the record book."
+   "rec": "0‑13",
+   "ap": "14‑129",
+   "take": "63.06, 0‑13 and a fifth can. AJ Barner saved the record. Nobody saved the season."
   }
  ],
  "teams": [
@@ -441,41 +447,42 @@
    "key": "lamar",
    "name": "Likely Cookin That Diaper",
    "own": "DuvalTiliFall",
-   "rec": "9-3",
-   "pf": "1483.06",
-   "ap": "81-51",
+   "rec": "9-4",
+   "pf": "1588.26",
+   "ap": "86-57",
    "since": "2025",
    "titles": 0,
    "past": [
     "LetLamarCook (2026, renamed in Week 10)",
     "JustinTimeForBeer (2025, 6-8)"
    ],
-   "w7": "vs. Rome Alone · Live: Rome Alone 116.06, Likely Cookin That Diaper 105.20 (final)",
+   "w7": "vs. Allen-tents & Purposes · Allen-tents & Purposes by 20.5, total 264.8, 75 percent",
    "inj": [
     "Keenan Allen (Questionable on Sleeper)",
     "Lamar Jackson (IR)",
-    "Drake London (Questionable on Sleeper)"
+    "Drake London (Questionable on Sleeper)",
+    "Kyren Williams (Questionable on Sleeper)"
    ],
    "body": [
-    "9‑3 through Week 12, 2nd in the standings, with 1,483.06 points and a 81‑51 all-play.",
-    "Week 13: lost to Rome Alone, 105.20 to at least 116.06. Keenan Allen 22.9, Drake London 22.8, Patrick Mahomes 13.2, Kyren Williams 2.5, Travis Kelce 6.4. Isaiah Likely had 18.7 on the bench.",
-    "Up next: Allen-tents & Purposes as an 18.2-point dog. In; 43 percent for the bye with a win, 4 with a loss."
+    "9‑4 through Week 13, 3rd in the standings, with 1,588.26 points and a 86‑57 all-play.",
+    "Week 13: lost to Rome Alone 137.96 to 105.20. Keenan Allen 22.9, Drake London 22.8, Patrick Mahomes 13.2. Isaiah Likely had 18.7 on the bench.",
+    "Up next: Allen-tents & Purposes as a 20.5-point dog. Clinched; the bye needs a win and a Rome Alone loss."
    ]
   },
   {
    "key": "allen",
    "name": "Allen-tents & Purposes",
    "own": "RedDevil904",
-   "rec": "9-3",
-   "pf": "1701.60",
-   "ap": "98-34",
+   "rec": "10-3",
+   "pf": "1854.48",
+   "ap": "109-34",
    "since": "2024",
    "titles": 0,
    "past": [
     "Amber Heard (2025, runner-up)",
     "WILSON! (2024, 6-8)"
    ],
-   "w7": "vs. Skatabooboo · Live: Allen-tents & Purposes 139.88, Skatabooboo 46.46",
+   "w7": "vs. Likely Cookin That Diaper · Allen-tents & Purposes by 20.5, total 264.8, 75 percent",
    "inj": [
     "Ollie Gordon II (Questionable on Sleeper)",
     "Matthew Golden (Questionable on Sleeper)",
@@ -487,140 +494,141 @@
     "Tank Dell (Questionable on Sleeper)"
    ],
    "body": [
-    "9‑3 through Week 12, 1st in the standings, with 1,701.60 points and a 98‑34 all-play.",
-    "Week 13: leads Skatabooboo 139.88 to 46.46 with the Seattle defense left. Matthew Golden 25.6, Jahmyr Gibbs 23.5, Josh Allen 22.68, Khalil Shakir 21.0. The Chicago defense scored 15.0 on the bench.",
-    "Up next: Likely Cookin That Diaper in Week 14 as an 18.2-point favorite on season averages. 1 seed in all 20,000 sims."
+    "10‑3 through Week 13, 1st in the standings, with 1,854.48 points and a 109‑34 all-play.",
+    "Week 13: beat Skatabooboo 152.88 to 63.06. Matthew Golden 25.6, Jahmyr Gibbs 23.5, Josh Allen 22.68, Khalil Shakir 21.0, Seattle defense 13.0.",
+    "Up next: Likely Cookin That Diaper as a 20.5-point favorite. The 1 seed in all 20,000 sims either way."
    ]
   },
   {
    "key": "mccaff",
    "name": "I Pulled My McCaff",
    "own": "Hing1eMcCring13berry",
-   "rec": "7-5",
-   "pf": "1653.28",
-   "ap": "95-37",
+   "rec": "7-6",
+   "pf": "1764.88",
+   "ap": "101-42",
    "since": "2024",
    "titles": 0,
    "past": [
     "2 Gurleys 1 Kupp (2025, 4-10)",
     "Hingle McCringleberry (2024, 8-6)"
    ],
-   "w7": "vs. YourMomsGivin’ Bijan’s · Live: I Pulled My McCaff 111.60 (final), YourMomsGivin’ Bijan’s 107.50",
+   "w7": "vs. JTWaddlesHisPurdyJohnson · I Pulled My McCaff by 29.9, total 243.3, 83 percent",
    "inj": [
     "Jayden Daniels (Out on Sleeper)",
     "Keon Coleman (Out on Sleeper)",
     "Alec Pierce (IR)"
    ],
    "body": [
-    "7‑5 through Week 12, 4th in the standings, with 1,653.28 points and a 95‑37 all-play.",
-    "Week 13: finished at 111.60 and leads YourMomsGivin’ Bijan’s by 4.10 with Javonte Williams left. Christian McCaffrey 24.8, Kenneth Walker III 19.0, KC Concepcion Jr. 18.4. Jordan Love had 24.76 on the bench.",
-    "Up next: JTWaddlesHisPurdyJohnson as a 30.0-point favorite. 87 percent; in with a Week 14 win."
+    "7‑6 through Week 13, 5th in the standings, with 1,764.88 points and a 101‑42 all-play.",
+    "Week 13: lost to YourMomsGivin’ Bijan’s 115.10 to 111.60. Christian McCaffrey 24.8, Kenneth Walker III 19.0, KC Concepcion Jr. 18.4. Jayden Daniels 0.4 before leaving with an ankle injury; Jordan Love 24.76 on the bench.",
+    "Up next: JTWaddlesHisPurdyJohnson as a 29.9-point favorite, the Blowie of the Week. In with a win, 2 percent with a loss."
    ]
   },
   {
    "key": "pickens",
    "name": "PickensMyPukaHurts!",
    "own": "ChuckJ10",
-   "rec": "7-5",
-   "pf": "1491.50",
-   "ap": "78-54",
+   "rec": "7-6",
+   "pf": "1559.82",
+   "ap": "80-63",
    "since": "2024",
    "titles": 0,
    "past": [
     "It was fun…..i guess (2025, 11-3, third place)",
     "Team balls (2024, 8-6)"
    ],
-   "w7": "vs. Your Mom’s Magic Dick · Live: Your Mom’s Magic Dick 128.74 (final), PickensMyPukaHurts! 54.20",
+   "w7": "vs. Skatabooboo · PickensMyPukaHurts! by 8.4, total 203.5, 61 percent",
    "inj": [
     "Quinshon Judkins (Questionable on Sleeper)",
     "Jadarian Price (Out on Sleeper)",
     "Puka Nacua (IR)"
    ],
    "body": [
-    "7‑5 through Week 12, 5th in the standings, with 1,491.50 points and a 78‑54 all-play.",
-    "Week 13: trails Your Mom’s Magic Dick 128.74 to 54.20 with Dak Prescott and George Pickens left. Josh Downs 16.6. Tyler Allgeier had 21.8 on the bench.",
-    "Up next: Skatabooboo as a 39.1-point favorite. 82 percent: 86 with a win, 4 with a loss."
+    "7‑6 through Week 13, 7th in the standings, with 1,559.82 points and a 80‑63 all-play.",
+    "Week 13: lost to Your Mom’s Magic Dick 128.74 to 68.32. Josh Downs 16.6, Jacory Croskey-Merritt 11.9, Dak Prescott 8.82. Tyler Allgeier had 21.8 on the bench.",
+    "Up next: Skatabooboo as an 8.4-point favorite with Dak Prescott, George Pickens and Tyler Allgeier on bye and no other QB rostered. 72 percent with a win, out with a loss."
    ]
   },
   {
    "key": "mccally",
    "name": "McCallyCockin(his butt)",
    "own": "Bill_Buttlicker",
-   "rec": "7-5",
-   "pf": "1435.40",
-   "ap": "67-65",
+   "rec": "8-5",
+   "pf": "1561.12",
+   "ap": "75-68",
    "since": "2024",
    "titles": 0,
    "past": [
     "Let. Him. Cook. (2025, 8-6)",
     "Team Marcus! (2024, 6-8)"
    ],
-   "w7": "vs. Slippery Balls · Final: McCallyCockin(his butt) 125.72, Slippery Balls 94.02",
+   "w7": "vs. Rome Alone · McCallyCockin(his butt) by 6.1, total 247.1, 58 percent",
    "inj": [
     "Bhayshul Tuten (Out on Sleeper)",
     "Brenton Strange (Out on Sleeper)"
    ],
    "body": [
-    "7‑5 through Week 12, 6th in the standings, with 1,435.40 points and a 67‑65 all-play.",
-    "Week 13: beat Slippery Balls 125.72 to 94.02. Justin Jefferson 41.9 (13 catches, 219 yards), RJ Harvey 17.6, Darren Waller 12.1 after a Sunday-morning pickup, C.J. Stroud 11.82.",
-    "Up next: Rome Alone as a 6.5-point dog. 78 percent: in with a win, 61 with a loss."
+    "8‑5 through Week 13, 4th in the standings, with 1,561.12 points and a 75‑68 all-play.",
+    "Week 13: beat Slippery Balls 125.72 to 94.02. Justin Jefferson 41.9, RJ Harvey 17.6, Darren Waller 12.1, C.J. Stroud 11.82.",
+    "Up next: Rome Alone as a 6.1-point favorite with CeeDee Lamb on bye. In with a win; 71 percent with a loss."
    ]
   },
   {
    "key": "rome",
    "name": "Rome Alone",
    "own": "Marco_Polo",
-   "rec": "8-4",
-   "pf": "1513.86",
-   "ap": "74-58",
+   "rec": "9-4",
+   "pf": "1651.82",
+   "ap": "84-59",
    "since": "2024",
    "titles": 0,
    "past": [
     "Always A McBridesmaid (2025, 5-9)",
     "Kamara Sutra (2024, runner-up)"
    ],
-   "w7": "vs. Likely Cookin That Diaper · Live: Rome Alone 116.06, Likely Cookin That Diaper 105.20 (final)",
+   "w7": "vs. McCallyCockin(his butt) · McCallyCockin(his butt) by 6.1, total 247.1, 58 percent",
    "inj": [
     "Caleb Williams (Questionable on Sleeper)",
     "Colston Loveland (Out on Sleeper)",
-    "Jameson Williams (Questionable on Sleeper)"
+    "Jameson Williams (Questionable on Sleeper)",
+    "Jordan Addison (Questionable on Sleeper)"
    ],
    "body": [
-    "8‑4 through Week 12, 3rd in the standings, with 1,513.86 points and a 74‑58 all-play.",
-    "Week 13: beat Likely Cookin That Diaper 116.06 to 105.20 and counting, with CeeDee Lamb left. Rome Odunze 31.9, Caleb Williams 23.16, Bucky Irving 20.8, Devin Singletary 11.2.",
-    "Up next: McCallyCockin(his butt), a 6.5-point favorite. 100 percent for the bye with a win, 57 with a loss."
+    "9‑4 through Week 13, 2nd in the standings, with 1,651.82 points and a 84‑59 all-play.",
+    "Week 13: beat Likely Cookin That Diaper 137.96 to 105.20. Rome Odunze 31.9, Caleb Williams 23.16, CeeDee Lamb 21.9, Bucky Irving 20.8.",
+    "Up next: me, as a 6.1-point dog with CeeDee Lamb on bye. Clinched; the bye is Marco_Polo's with a win."
    ]
   },
   {
    "key": "brown",
    "name": "YourMomsGivin’ Bijan’s",
    "own": "YourMomsDildo",
-   "rec": "5-7",
-   "pf": "1579.52",
-   "ap": "81-51",
+   "rec": "6-7",
+   "pf": "1694.62",
+   "ap": "88-55",
    "since": "2025",
    "titles": 1,
    "past": [
     "The Brown & Bijan Shough (earlier in 2026)",
     "Concussion Protocol (2025, champion)"
    ],
-   "w7": "vs. I Pulled My McCaff · Live: I Pulled My McCaff 111.60 (final), YourMomsGivin’ Bijan’s 107.50",
+   "w7": "vs. Slippery Balls · YourMomsGivin’ Bijan’s by 24.5, total 227.7, 79 percent",
    "inj": [
     "Deebo Samuel Sr. (Out on Sleeper)"
    ],
    "body": [
-    "5‑7 through Week 12, 9th in the standings, with 1,579.52 points and a 81‑51 all-play.",
-    "Week 13: trails I Pulled My McCaff 111.60 to 107.50 with Javonte Williams left. Cam Ward 27.1, Christian Watson 21.3, Bijan Robinson 15.2. Pat Bryant (31.5) and Tetairoa McMillan (22.4) were on the bench.",
-    "Up next: Slippery Balls as a 34.0-point favorite. 2 percent."
+    "6‑7 through Week 13, 9th in the standings, with 1,694.62 points and a 88‑55 all-play.",
+    "Week 13: beat I Pulled My McCaff 115.10 to 111.60. Cam Ward 27.1, Christian Watson 21.3, Bijan Robinson 15.2. Pat Bryant (31.5) and Tetairoa McMillan (22.4) on a 72.50-point bench.",
+    "Up next: Slippery Balls as a 24.5-point favorite without Javonte Williams (bye). 2 percent for the playoffs."
    ]
   },
   {
    "key": "nailin",
    "name": "JTWaddlesHisPurdyJohnson",
    "own": "GeorigaGoocher",
-   "rec": "6-6",
-   "pf": "1293.10",
-   "ap": "57-75",
+   "rec": "7-6",
+   "pf": "1397.92",
+   "ap": "61-82",
    "since": "2024",
    "titles": 0,
    "past": [
@@ -628,7 +636,7 @@
     "JTT Dowdles my Chubb (2025, 11-3)",
     "Poo Poo Pachecoo (2024, 5-9)"
    ],
-   "w7": "vs. 1Monangai-NyourGooch · Live: JTWaddlesHisPurdyJohnson 78.32, 1Monangai-NyourGooch 51.10",
+   "w7": "vs. I Pulled My McCaff · I Pulled My McCaff by 29.9, total 243.3, 83 percent",
    "inj": [
     "Tyrone Tracy Jr. (IR)",
     "Rico Dowdle (Out on Sleeper)",
@@ -636,18 +644,18 @@
     "Brian Robinson Jr. (IR)"
    ],
    "body": [
-    "6‑6 through Week 12, 8th in the standings, with 1,293.10 points and a 57‑75 all-play.",
-    "Week 13: leads 1Monangai-NyourGooch 78.32 to 51.10 with Zach Charbonnet left. Brock Purdy 29.32 (308 yards, four touchdowns), Jakobi Meyers 17.3. Kirk Cousins had 22.68 on the bench.",
-    "Up next: I Pulled My McCaff as a 30.0-point dog. 2 percent."
+    "7‑6 through Week 13, 8th in the standings, with 1,397.92 points and a 61‑82 all-play.",
+    "Week 13: beat 1Monangai-NyourGooch 104.82 to 64.78. Brock Purdy 29.32, Zach Charbonnet 26.5, Jakobi Meyers 17.3. Kirk Cousins had 22.68 on the bench.",
+    "Up next: I Pulled My McCaff as a 29.9-point dog. 35 percent with a win, out with a loss."
    ]
   },
   {
    "key": "brent",
    "name": "1Monangai-NyourGooch",
    "own": "tballsmccall",
-   "rec": "5-7",
-   "pf": "1266.18",
-   "ap": "43-89",
+   "rec": "5-8",
+   "pf": "1330.96",
+   "ap": "44-99",
    "since": "2024",
    "titles": 0,
    "past": [
@@ -657,47 +665,47 @@
     "BrentMayfieldsomepain (earlier in 2026, 2-5)",
     "ABRACADABRAMOTHAFUCKA🪄 (2025, 2-12)"
    ],
-   "w7": "vs. JTWaddlesHisPurdyJohnson · Live: JTWaddlesHisPurdyJohnson 78.32, 1Monangai-NyourGooch 51.10",
+   "w7": "vs. Your Mom’s Magic Dick · Your Mom’s Magic Dick by 10.8, total 223.0, 64 percent",
    "inj": [
     "Brock Bowers (Out on Sleeper)",
     "Drew Lock (IR)"
    ],
    "body": [
-    "5‑7 through Week 12, 10th in the standings, with 1,266.18 points and a 43‑89 all-play.",
-    "Week 13: trails JTWaddlesHisPurdyJohnson 78.32 to 51.10 with Sam Darnold, Cooper Kupp and Jaxon Smith-Njigba left. Ladd McConkey 17.2 (112 yards). Bo Nix had 22.42 on the bench.",
-    "Up next: Your Mom’s Magic Dick as a 14.4-point dog. Eliminated."
+    "5‑8 through Week 13, 10th in the standings, with 1,330.96 points and a 44‑99 all-play.",
+    "Week 13: lost to JTWaddlesHisPurdyJohnson 104.82 to 64.78. Ladd McConkey 17.2, Chase Brown 10.3, Sam Darnold 6.28. Bo Nix had 22.42 on the bench.",
+    "Up next: Your Mom’s Magic Dick as a 10.8-point dog. Eliminated; playing spoiler."
    ]
   },
   {
    "key": "magic",
    "name": "Your Mom’s Magic Dick",
    "own": "Cavemanfsu",
-   "rec": "6-6",
-   "pf": "1438.90",
-   "ap": "70-62",
+   "rec": "7-6",
+   "pf": "1567.64",
+   "ap": "79-64",
    "since": "2025",
    "titles": 0,
    "past": [
     "Playing McConkey dick (2025, 6-8)"
    ],
-   "w7": "vs. PickensMyPukaHurts! · Live: Your Mom’s Magic Dick 128.74 (final), PickensMyPukaHurts! 54.20",
+   "w7": "vs. 1Monangai-NyourGooch · Your Mom’s Magic Dick by 10.8, total 223.0, 64 percent",
    "inj": [
     "TreVeyon Henderson (IR)",
     "Matthew Stafford (Questionable on Sleeper)"
    ],
    "body": [
-    "6‑6 through Week 12, 7th in the standings, with 1,438.90 points and a 70‑62 all-play.",
-    "Week 13: beat PickensMyPukaHurts! 128.74 to 54.20 and counting. Carnell Tate 31.7 (187 yards), Ja'Marr Chase 29.2 (12 catches, 172 yards), Aaron Jones Sr. 16.8.",
-    "Up next: 1Monangai-NyourGooch as a 14.4-point favorite. 50 percent: 72 with a win, 1 with a loss."
+    "7‑6 through Week 13, 6th in the standings, with 1,567.64 points and a 79‑64 all-play.",
+    "Week 13: beat PickensMyPukaHurts! 128.74 to 68.32. Carnell Tate 31.7 (the FLEX payout), Ja'Marr Chase 29.2, Aaron Jones Sr. 16.8.",
+    "Up next: 1Monangai-NyourGooch as a 10.8-point favorite with Trey McBride on bye. 85 percent with a win, 1 with a loss."
    ]
   },
   {
    "key": "penix",
    "name": "Slippery Balls",
    "own": "Shootyeah",
-   "rec": "3-9",
-   "pf": "1170.94",
-   "ap": "34-98",
+   "rec": "3-10",
+   "pf": "1264.96",
+   "ap": "37-106",
    "since": "2024",
    "titles": 1,
    "past": [
@@ -705,32 +713,33 @@
     "Brock’s got a Purdy Mouth (2025, 10-4)",
     "Gibbs me a W tonight (2024, champion)"
    ],
-   "w7": "vs. McCallyCockin(his butt) · Final: McCallyCockin(his butt) 125.72, Slippery Balls 94.02",
+   "w7": "vs. YourMomsGivin’ Bijan’s · YourMomsGivin’ Bijan’s by 24.5, total 227.7, 79 percent",
    "inj": [
     "Omar Cooper Jr. (Out on Sleeper)",
     "Tee Higgins (Out on Sleeper)",
-    "Dontayvion Wicks (IR)"
+    "Dontayvion Wicks (IR)",
+    "DeMario Douglas (Questionable on Sleeper)"
    ],
    "body": [
-    "3‑9 through Week 12, 11th in the standings, with 1,170.94 points and a 34‑98 all-play.",
-    "Week 13: lost to McCallyCockin(his butt) 125.72 to 94.02. Saquon Barkley 24.8 (100 yards, two touchdowns), Jared Goff 15.32, DeMario Douglas 12.6.",
-    "Up next: YourMomsGivin’ Bijan’s as a 34.0-point dog. Eliminated."
+    "3‑10 through Week 13, 11th in the standings, with 1,264.96 points and a 37‑106 all-play.",
+    "Week 13: lost to McCallyCockin(his butt) 125.72 to 94.02. Saquon Barkley 24.8, Jared Goff 15.32, DeMario Douglas 12.6.",
+    "Up next: YourMomsGivin’ Bijan’s as a 24.5-point dog. Eliminated."
    ]
   },
   {
    "key": "skata",
    "name": "Skatabooboo",
    "own": "ClaytonBigsbi",
-   "rec": "0-12",
-   "pf": "1022.48",
-   "ap": "14-118",
+   "rec": "0-13",
+   "pf": "1085.54",
+   "ap": "14-129",
    "since": "2024",
    "titles": 0,
    "past": [
     "Dropped Balls (2025, 5-9)",
     "Clayton Bigsbys (2024, 6-8)"
    ],
-   "w7": "vs. Allen-tents & Purposes · Live: Allen-tents & Purposes 139.88, Skatabooboo 46.46",
+   "w7": "vs. PickensMyPukaHurts! · PickensMyPukaHurts! by 8.4, total 203.5, 61 percent",
    "inj": [
     "Cam Skattebo (Out on Sleeper)",
     "Chimere Dike (IR)",
@@ -738,145 +747,144 @@
     "Chris Godwin Jr. (Questionable on Sleeper)"
    ],
    "body": [
-    "0‑12 through Week 12, 12th in the standings, with 1,022.48 points and a 14‑118 all-play.",
-    "Week 13: trails Allen-tents & Purposes 139.88 to 46.46 with AJ Barner left. Trevor Lawrence 10.56 with three interceptions, Treylon Burks 9.6, Rashee Rice 9.2. Under 8.24 from Barner is a league record low.",
-    "Up next: PickensMyPukaHurts! as a 39.1-point dog. 99 percent to owe this week’s can."
+    "0‑13 through Week 13, 12th in the standings, with 1,085.54 points and a 14‑129 all-play.",
+    "Week 13: lost to Allen-tents & Purposes 152.88 to 63.06, the low score of the week. AJ Barner 16.6, Trevor Lawrence 10.56, Treylon Burks 9.6.",
+    "Up next: PickensMyPukaHurts! as an 8.4-point dog. Last chance at a win in 2026."
    ]
   }
  ],
  "rumors": [
   {
    "src": "Developing",
-   "t": "Bill_Buttlicker reportedly set three alarms for 11:20 Sunday morning, labeled 'TIGHT END', 'RUNNING BACK' and 'YOU WRITE A WEBSITE ABOUT THIS', and is said to have slept through the first two."
+   "t": "ClaytonBigsbi has reportedly sent AJ Barner a fruit basket with a card that reads 'thanks, I guess,' and has asked the league office whether third-lowest ever comes with a plaque."
   },
   {
    "src": "Per league sources",
-   "t": "ClaytonBigsbi has reportedly asked the league office whether a record low counts if you already hold the record, and was told it counts twice."
+   "t": "ChuckJ10 is said to be interviewing quarterbacks in the waiver wire's lobby and has asked each of them to bring a résumé and a Week 14 game."
   },
   {
    "src": "Sources say",
-   "t": "ChuckJ10 is believed to have printed Tyler Allgeier's 21.8 and taped it to the bench, so the bench knows what it did."
+   "t": "Marco_Polo has reportedly asked the NFL to move Dallas's bye to Week 15, and was told the schedule was set in May and also that Marco_Polo isn't in the NFL."
   },
   {
    "src": "I'm told",
-   "t": "DuvalTiliFall has reportedly moved Isaiah Likely's bench spot closer to the starting lineup 'so he can see it,' which is being described as a step."
+   "t": "Cavemanfsu has started a calculator-only group chat with Bill_Buttlicker and ChuckJ10 to discuss points for, and nobody has typed anything except '6.52.'"
   },
   {
    "src": "Word around the league",
-   "t": "Marco_Polo is said to have offered Devin Singletary a permanent folding chair after one touchdown, and Corey Kiner has reportedly asked for his back."
+   "t": "YourMomsDildo has reportedly installed a second, smaller lineup on the bench so the bench can play its own game, and the bench is favored."
   },
   {
    "src": "Developing",
-   "t": "YourMomsDildo is reportedly drafting a formal apology to Pat Bryant and Tetairoa McMillan, to be delivered by Malachi Fields, in person."
+   "t": "tballsmccall is believed to have filed paperwork making Bo Nix's bench spot a historic landmark, which would legally prevent anyone from starting him."
   },
   {
    "src": "Per league sources",
-   "t": "tballsmccall has reportedly renamed Bo Nix's bench spot 'the Bo Nix Suite' and is now charging him rent."
+   "t": "RedDevil904 has reportedly stopped checking scores on Sunday and now just asks the trophy how it's feeling."
   },
   {
    "src": "Sources say",
-   "t": "GeorigaGoocher is said to be holding a quarterback summit with Brock Purdy and Kirk Cousins to discuss why both of them scored over 22 and only one of them counted."
+   "t": "Bill_Buttlicker has reportedly set the Week 14 lineup 11 times since Monday night and has started referring to RJ Harvey as the franchise."
   }
  ],
  "trades": [
   {
-   "a": "Likely Cookin That Diaper",
+   "a": "PickensMyPukaHurts!",
    "aget": [
-    "T.J. Hockenson"
+    "Bo Nix"
    ],
-   "b": "I Pulled My McCaff",
+   "b": "1Monangai-NyourGooch",
    "bget": [
-    "Isaiah Likely"
+    "Caleb Douglas"
    ],
-   "why": "Isaiah Likely scored 18.7 on DuvalTiliFall's bench. Hockenson scored 10.8 on Hing1eMcCring13berry's. Two backup tight ends, two benches, one swap that probably helps neither.",
+   "why": "ChuckJ10 has no quarterback for Week 14 and tballsmccall has one stuck on the bench. Bo Nix scored 22.42 on a bench last week. Let him do it on a roster that needs him.",
    "tag": "Fair"
   },
   {
    "a": "Rome Alone",
    "aget": [
-    "Jaylen Warren"
+    "Tetairoa McMillan"
    ],
-   "b": "I Pulled My McCaff",
+   "b": "YourMomsGivin’ Bijan’s",
    "bget": [
     "Jordan Mason"
    ],
-   "why": "Depth for depth before the playoffs. Rome Alone's bench running back scored 11.5; I Pulled My McCaff's scored 11.7.",
+   "why": "CeeDee Lamb is on bye and Marco_Polo is playing for a bye. YourMomsDildo keeps benching McMillan anyway.",
+   "tag": "Fair"
+  },
+  {
+   "a": "Your Mom’s Magic Dick",
+   "aget": [
+    "Tucker Kraft"
+   ],
+   "b": "Slippery Balls",
+   "bget": [
+    "Konata Mumpfield"
+   ],
+   "why": "Trey McBride is on bye and Cavemanfsu's playoff odds swing 84 points on one game. Shootyeah is eliminated and can take a receiver flyer.",
    "tag": "Fair"
   },
   {
    "a": "McCallyCockin(his butt)",
    "aget": [
-    "Dalton Kincaid"
+    "Jaylen Warren"
    ],
-   "b": "Your Mom’s Magic Dick",
+   "b": "I Pulled My McCaff",
    "bget": [
-    "DJ Moore"
+    "Samaje Perine"
    ],
-   "why": "Darren Waller saved my Sunday, but I'd like a tight end I didn't pick up at 11:24. Cavemanfsu has Trey McBride starting and Kincaid's 14.1 sitting on the bench.",
+   "why": "Bhayshul Tuten is listed Out and I started Samaje Perine for 5.7. Hing1eMcCring13berry has a backup back scoring 11.7 on the bench.",
    "tag": "Fair"
   },
   {
-   "a": "PickensMyPukaHurts!",
+   "a": "JTWaddlesHisPurdyJohnson",
    "aget": [
-    "Woody Marks"
+    "Isaiah Likely"
    ],
-   "b": "Slippery Balls",
-   "bget": [
-    "Quinshon Judkins"
-   ],
-   "why": "Slippery Balls is eliminated and can take a flyer on Judkins for next year's grudge. ChuckJ10 gets a back for the playoff run.",
-   "tag": "Fair"
-  },
-  {
-   "a": "YourMomsGivin’ Bijan’s",
-   "aget": [
-    "Elic Ayomanor"
-   ],
-   "b": "JTWaddlesHisPurdyJohnson",
+   "b": "Likely Cookin That Diaper",
    "bget": [
     "Juwan Johnson"
    ],
-   "why": "YourMomsDildo needs a tight end behind Harold Fannin Jr.; GeorigaGoocher needs a receiver who isn't Chris Olave this week. Small and sensible.",
+   "why": "Dalton Schultz scored 1.5. DuvalTiliFall has Isaiah Likely and Travis Kelce and starts the wrong one about half the time.",
    "tag": "Fair"
   },
   {
    "a": "Skatabooboo",
    "aget": [
-    "Justin Jefferson"
+    "Josh Allen"
    ],
-   "b": "McCallyCockin(his butt)",
+   "b": "Allen-tents & Purposes",
    "bget": [
-    "Tutu Atwell"
+    "Trevor Lawrence"
    ],
-   "why": "ClaytonBigsbi will ask. I will laugh for longer than RedDevil904 did.",
+   "why": "ClaytonBigsbi would like to win one game. RedDevil904 would like to stop being asked.",
    "tag": "Absolutely not",
    "bad": true
   },
   {
-   "a": "1Monangai-NyourGooch",
+   "a": "PickensMyPukaHurts!",
    "aget": [
-    "Christian McCaffrey",
-    "Kenneth Walker III"
+    "Justin Jefferson",
+    "C.J. Stroud"
    ],
-   "b": "I Pulled My McCaff",
+   "b": "McCallyCockin(his butt)",
    "bget": [
-    "Bo Nix"
+    "Dak Prescott"
    ],
-   "why": "tballsmccall's pitch is that Bo Nix scores 22 every week on the bench, which is technically true and completely useless.",
+   "why": "ChuckJ10's pitch is that Dak Prescott scores zero this week either way, so it shouldn't matter who has him.",
    "tag": "Absolutely not",
    "bad": true
   },
   {
    "a": "Slippery Balls",
    "aget": [
-    "Rome Odunze",
-    "Bucky Irving"
+    "Rome Odunze"
    ],
    "b": "Rome Alone",
    "bget": [
     "Tre' Harris"
    ],
-   "why": "Shootyeah would like Marco_Polo to know Tre' Harris has upside. He scored 2.9.",
+   "why": "Shootyeah is trying this one again. Tre' Harris scored 2.9 in Week 13 too.",
    "tag": "Absolutely not",
    "bad": true
   }
@@ -884,81 +892,81 @@
  "hotseat": {
   "trying": [
    [
-    "Skatabooboo",
-    "Under 8.24 from AJ Barner and it's the lowest score in league history, again. ClaytonBigsbi benched both Out players this week and scored 46.46 anyway."
-   ],
-   [
     "PickensMyPukaHurts!",
-    "Tyler Allgeier scored 21.8 on the bench while the starting running backs scored 15.1. ChuckJ10 needs 74.54 from two Cowboys on Monday night."
+    "ChuckJ10 has no quarterback for a must-win game. Dak Prescott, George Pickens and Tyler Allgeier are all on bye, and the team scored 68.32 with them last week."
    ],
    [
-    "Likely Cookin That Diaper",
-    "Isaiah Likely scored 18.7 on the bench while Travis Kelce scored 6.4. DuvalTiliFall lost the bye fight by 10.86 and counting."
+    "Skatabooboo",
+    "Five cans and counting. Skatabooboo scored 63.06, its second score under 64 this year, and is 0‑13 with one week to avoid 0‑14."
+   ],
+   [
+    "1Monangai-NyourGooch",
+    "Bo Nix scored 22.42 on the bench for the second straight week. Sam Darnold scored 6.28 in the lineup and tballsmccall finished at 64.78, eliminated."
    ]
   ],
   "gfy": [
    [
-    "McCallyCockin(his butt)",
-    "I fixed my lineup, and Justin Jefferson scored 41.9. McCallyCockin(his butt) won by 31.70 and controls its own playoff spot."
-   ],
-   [
-    "Rome Alone",
-    "Rome Odunze scored 31.9 and the Saturday pickup scored a touchdown. Marco_Polo is one win from a bye."
+    "Allen-tents & Purposes",
+    "Six straight wins and a 202.66-point lead in points for. RedDevil904 is the 1 seed in all 20,000 sims."
    ],
    [
     "Your Mom’s Magic Dick",
-    "Carnell Tate's 187 yards put Cavemanfsu in front for the FLEX payout. Your Mom’s Magic Dick won by at least 44 and is a coin flip for the playoffs."
+    "Carnell Tate's 31.7 won the FLEX payout and a 60.42-point rout. Cavemanfsu controls its own spot, 6.52 points ahead of me in a tiebreaker."
+   ],
+   [
+    "McCallyCockin(his butt)",
+    "I'm a favorite in the biggest game of my season. Thank Dallas's bye, not me."
    ]
   ]
  },
  "lines": [
   {
    "fav": "Allen-tents & Purposes",
-   "dog": "Skatabooboo",
-   "spread": "-91.9",
-   "total": "201.2",
-   "prob": 99,
-   "note": "Live. Allen-tents & Purposes leads 139.88 to 46.46. The Seattle defense (6.7 projected) is left for RedDevil904 and AJ Barner (8.2) for ClaytonBigsbi. Line is the current score plus Sleeper projections for the players still to play; locked games are capped at 99."
-  },
-  {
-   "fav": "Rome Alone",
    "dog": "Likely Cookin That Diaper",
-   "spread": "-28.5",
-   "total": "238.9",
-   "prob": 99,
-   "note": "Decided. Likely Cookin That Diaper is finished at 105.20. Rome Alone has 116.06 and CeeDee Lamb (17.6 projected) on Monday night."
+   "spread": "-20.5",
+   "total": "264.8",
+   "prob": 75,
+   "note": "Season averages: 142.7 to 122.2. Neither side loses a starter to the Dallas/Arizona byes, so no nudge. Allen-tents & Purposes is locked into the 1 seed; Likely Cookin That Diaper needs this one and a Rome Alone loss to get the bye."
   },
   {
    "fav": "McCallyCockin(his butt)",
-   "dog": "Slippery Balls",
-   "spread": "-31.7",
-   "total": "219.7",
-   "prob": 99,
-   "note": "Final: McCallyCockin(his butt) 125.72, Slippery Balls 94.02. RJ Harvey and Darren Waller replaced the two Out starters on Sunday morning, and Justin Jefferson scored 41.9."
+   "dog": "Rome Alone",
+   "spread": "-6.1",
+   "total": "247.1",
+   "prob": 58,
+   "note": "Rome Alone averages 127.1 to my 120.1, a 7.0-point edge, but CeeDee Lamb (22.7 a game) is on bye and the next receiver up projects 13.1 points worse. That flips it: McCallyCockin(his butt) by 6.1. Win and I'm in; Rome Alone gets the bye with a win."
+  },
+  {
+   "fav": "I Pulled My McCaff",
+   "dog": "JTWaddlesHisPurdyJohnson",
+   "spread": "-29.9",
+   "total": "243.3",
+   "prob": 83,
+   "note": "Season averages: 135.8 to 107.5. JTWaddlesHisPurdyJohnson loses 1.7 with Ryan Flournoy on the Dallas bye. Jayden Daniels is Out on Sleeper, but Jordan Love projects for 18.3, so I Pulled My McCaff loses nothing. In with a win."
   },
   {
    "fav": "Your Mom’s Magic Dick",
-   "dog": "PickensMyPukaHurts!",
-   "spread": "-44.5",
-   "total": "212.9",
-   "prob": 99,
-   "note": "Your Mom’s Magic Dick is finished at 128.74. PickensMyPukaHurts! has 54.20 with Dak Prescott (16.6 projected) and George Pickens (13.5) left and needs 74.54."
+   "dog": "1Monangai-NyourGooch",
+   "spread": "-10.8",
+   "total": "223.0",
+   "prob": 64,
+   "note": "Your Mom’s Magic Dick averages 120.6 to 102.4. Trey McBride is on the Arizona bye and Dalton Kincaid projects 7.4 points lower, so the 18.2-point edge drops to 10.8. Cavemanfsu is 85 percent with a win and 1 percent with a loss."
   },
   {
    "fav": "YourMomsGivin’ Bijan’s",
-   "dog": "I Pulled My McCaff",
-   "spread": "-10.1",
-   "total": "233.3",
-   "prob": 90,
-   "note": "Flipped. I Pulled My McCaff is finished at 111.60. YourMomsGivin’ Bijan’s has 107.50 and Javonte Williams (14.2 projected) left, so it needs 4.11. Probability comes from simulating the Monday night players."
+   "dog": "Slippery Balls",
+   "spread": "-24.5",
+   "total": "227.7",
+   "prob": 79,
+   "note": "YourMomsGivin’ Bijan’s averages 130.4 to 97.3, but Javonte Williams (17.9 a game) is on the Dallas bye, an 8.6-point nudge. Slippery Balls is eliminated and YourMomsGivin’ Bijan’s is 2 percent to sneak in."
   },
   {
-   "fav": "1Monangai-NyourGooch",
-   "dog": "JTWaddlesHisPurdyJohnson",
-   "spread": "-10.2",
-   "total": "199.4",
-   "prob": 69,
-   "note": "JTWaddlesHisPurdyJohnson leads 78.32 to 51.10 with Zach Charbonnet (16.3 projected) left. 1Monangai-NyourGooch has Sam Darnold (19.0), Cooper Kupp (8.1) and Jaxon Smith-Njigba (26.6) and needs 27.22 more than Charbonnet scores."
+   "fav": "PickensMyPukaHurts!",
+   "dog": "Skatabooboo",
+   "spread": "-8.4",
+   "total": "203.5",
+   "prob": 61,
+   "note": "PickensMyPukaHurts! averages 120.0 to 83.5, but Dak Prescott, George Pickens and Tyler Allgeier are all on bye and there's no other quarterback on the roster. That's a 28.1-point nudge until ChuckJ10 adds one. Still the favorite against an 0‑13 team."
   }
  ],
  "sources": [
@@ -967,7 +975,7 @@
    "https://sleeper.com/leagues/1340145739841425408"
   ],
   [
-   "Week 13 matchups and live scores (Sleeper API)",
+   "Week 13 final matchups (Sleeper API)",
    "https://api.sleeper.app/v1/league/1340145739841425408/matchups/13"
   ],
   [
@@ -979,20 +987,20 @@
    "https://api.sleeper.com/stats/nfl/2026/13?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF&order_by=pts_ppr"
   ],
   [
-   "Week 13 player projections (Sleeper)",
-   "https://api.sleeper.com/projections/nfl/2026/13?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF"
-  ],
-  [
-   "Week 14 schedule (Sleeper API)",
+   "Week 14 matchups (Sleeper API)",
    "https://api.sleeper.app/v1/league/1340145739841425408/matchups/14"
   ],
   [
-   "2026 NFL schedule (Sleeper)",
+   "Week 14 player projections (Sleeper)",
+   "https://api.sleeper.com/projections/nfl/2026/14?season_type=regular&position[]=QB&position[]=RB&position[]=WR&position[]=TE&position[]=DEF"
+  ],
+  [
+   "2026 NFL schedule and Week 14 byes (Sleeper)",
    "https://api.sleeper.com/schedule/nfl/regular/2026"
   ],
   [
-   "Devin Singletary headed for big workload (Fantasy Footballers)",
-   "https://www.thefantasyfootballers.com/news/651413/devin-singletary-headed-for-big-workload/"
+   "Jayden Daniels awaits injury timeline (Fantasy Footballers)",
+   "https://www.thefantasyfootballers.com/news/651796/jayden-daniels-awaits-injury-timeline/"
   ],
   [
    "Player injury statuses (Sleeper)",
@@ -1031,97 +1039,98 @@
  ],
  "columns": [
   {
-   "id": "cc-mousemon13",
+   "id": "cc-mousetue14",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "The commissioner fixed his lineup. I'd like to withdraw my complaint and file a new one",
-   "dek": "Three days of warnings, one waiver claim at 11:24 and a 31.70-point win. Bill_Buttlicker is going to be insufferable.",
+   "title": "Thirteen weeks, five cans, and one tight end who refused to let ClaytonBigsbi make history",
+   "dek": "Skatabooboo scored 63.06 and still couldn't break its own record. I've never seen a man lose this many ways in one night.",
    "body": [
-    "On Saturday I wrote that you can't commish your way out of an empty tight end spot. On Sunday Bill_Buttlicker picked up Darren Waller with 96 minutes to spare, Waller caught a touchdown, and McCallyCockin(his butt) beat Slippery Balls 125.72 to 94.02. I stand by the column. I'd just like it noted that the column worked.",
-    "Here's what bothers me. The fix was obvious on Friday. RJ Harvey was on the bench all weekend and scored 17.6. The man who runs this league, writes this website and prints the injury report every morning needed until 11:24 Sunday to read it.",
-    "And then Justin Jefferson caught 13 balls for 219 yards and made the whole thing look like a plan. 41.9 points. That's not a lineup decision. That's a hostage rescue.",
-    "I'm hearing Justin Jefferson has softened on the front office now that it answers the phone before kickoff, though he'd still like the tight end room to stop changing every Sunday morning. Word is he's asked to at least be told who Darren Waller is.",
-    "Now it's Rome Alone for a playoff spot, as a 6.5-point dog, and I'll say this as politely as I can: SET THE LINEUP ON FRIDAY THIS TIME!"
+    "I want to be precise about what happened to Skatabooboo on Monday night. ClaytonBigsbi needed AJ Barner to score fewer than 8.24 points to set the lowest score in league history. Barner scored 16.6. For the first time all season, a Skatabooboo player exceeded expectations, and it ruined the only thing the team had left to play for.",
+    "Instead ClaytonBigsbi gets 63.06, the third-lowest score this league has ever seen, a fifth can, and an 89.82-point loss to Allen-tents & Purposes. Trevor Lawrence scored 10.56. Jonathon Brooks scored 2.8. The Washington defense scored 1.0. ClaytonBigsbi fixed the lineup this week, and it still showed up like it was serving jury duty.",
+    "Meanwhile RedDevil904 has won six straight and is the 1 seed in every one of 20,000 simulations. Allen-tents & Purposes leads the league in points by 202.66. That isn't a lead. That's a different zip code.",
+    "I'm hearing AJ Barner has grown fond of the Skatabooboo locker room and wants a bigger role in Week 14, mostly because he's the only one in there anybody has thanked. Word is he'd still take a trade to a team that has won a game.",
+    "One week left. Skatabooboo plays a PickensMyPukaHurts! team that may not have a quarterback. If ClaytonBigsbi can't win THAT one, THE CAN SHOULD JUST MOVE IN!"
    ],
    "rumor": true
   },
   {
-   "id": "cc-tremon13",
+   "id": "cc-tretue14",
    "by": "tre",
    "kicker": "Opinion",
-   "title": "Sunday film review: four benches that cost real points",
-   "dek": "Tyler Allgeier, Isaiah Likely, Pat Bryant and Tetairoa McMillan. I graded every one.",
+   "title": "Week 13 film: I graded every Monday night lineup",
+   "dek": "Seattle and Dallas decided four games. Here's who prepared and who didn't.",
    "body": [
-    "PickensMyPukaHurts!. Tyler Allgeier, 29 carries, 141 yards, a touchdown. 21.8 on the bench. Starting backs: 15.1 combined. Grade: D. The film doesn't lie, ChuckJ10.",
-    "Likely Cookin That Diaper. Travis Kelce went Thursday, 6.4. Isaiah Likely went Sunday, 18.7, on the bench. Different days, same tight end slot. Grade: C-minus. You can't start Sunday's guy on Thursday. I get it. I still don't like it.",
-    "YourMomsGivin’ Bijan’s. Malachi Fields, 4.4. Tetairoa McMillan, 22.4, bench. Pat Bryant, 31.5, bench. 53.9 points watching. Grade: F. And it might still win on Monday night, which is worse.",
-    "Sources say Tetairoa McMillan has asked YourMomsDildo for a meeting about his role and would like it on the calendar before Sunday. He's reportedly fine with Malachi Fields personally. He just wants the starting job back.",
-    "McCallyCockin(his butt). Two holes filled at 11:24. Both fills scored. Grade: B. Points off for the three days."
+    "YourMomsGivin’ Bijan’s. Needed 4.11 from Javonte Williams. Got 7.6. Won by 3.50. The bench scored 72.50: Pat Bryant 31.5, Tetairoa McMillan 22.4. Grade: C. You won. The film says you shouldn't have needed Monday.",
+    "I Pulled My McCaff. Jayden Daniels 0.4 before the ankle. Not on you. Malik Nabers 4.7 and Nico Collins 4.5 are on you. Lost by 3.50. Grade: C-minus.",
+    "1Monangai-NyourGooch. Sam Darnold 6.28 started. Bo Nix 22.42 sat. Second straight week. Grade: F. That's not bad luck, tballsmccall. That's a habit.",
+    "Sources say Bo Nix has asked tballsmccall to either start him or trade him somewhere that will, and he's said to have no hard feelings about it. He just wants the reps.",
+    "PickensMyPukaHurts!. 68.32. Tyler Allgeier 21.8 on the bench for the second week. Grade: D. Next week Allgeier, Prescott and Pickens are all on bye. Find a quarterback, ChuckJ10. That's the whole game plan."
    ],
    "rumor": true
   },
   {
-   "id": "cc-dalemon13",
+   "id": "cc-daletue14",
    "by": "dale",
    "kicker": "Strategy",
-   "title": "Five Week 14 moves for teams fighting for their lives, ranked",
-   "dek": "One week left. I've studied it. Here is the plan.",
+   "title": "Seven Week 14 moves for the bye week from hell, ranked",
+   "dek": "Dallas and Arizona are off. I have answers. I have not checked them.",
    "body": [
-    "1. McCallyCockin(his butt): you need to beat Rome Alone, a 6.5-point favorite. Simple fix. Start Justin Jefferson twice. I've checked the rules and they don't say you can't, mainly because I haven't read them.",
-    "2. Your Mom’s Magic Dick: you're 72 percent with a win and 1 percent without. My advice is to win. People overcomplicate this.",
-    "3. PickensMyPukaHurts!: you play Skatabooboo, which is 0‑13. Bench everyone and start the waiver wire. You'll still be a favorite, and you'll learn something about yourself.",
-    "4. I Pulled My McCaff: you're in with a win against JTWaddlesHisPurdyJohnson. I recommend sitting Christian McCaffrey to keep him fresh for the playoffs, which start the week after the week you need him.",
-    "I have it on good authority that Christian McCaffrey loves the I Pulled My McCaff locker room and has asked Hing1eMcCring13berry for a team name with fewer of his own body parts in it. He's said to be flexible on the wording.",
-    "5. Likely Cookin That Diaper: start Isaiah Likely. He's in your team name. I've been saying this for weeks, and by weeks I mean just now."
+    "1. PickensMyPukaHurts!: you have no quarterback. Start Derrick Henry there. He's large and has held a football. The rules may not allow it, but the rules have never won a fantasy title.",
+    "2. Rome Alone: CeeDee Lamb is on bye. Start him anyway, as a statement. A 0.0 that you believe in is worth more than a 13 you don't.",
+    "3. Your Mom’s Magic Dick: Trey McBride is off. Dalton Kincaid scored 14.1 on your bench last week. I'd start Kincaid. I'd also start McBride, out of respect.",
+    "4. YourMomsGivin’ Bijan’s: your bench scored 72.50 last week. My advice is to start the bench and bench the starters. Then do the opposite. One of those is right.",
+    "I'm told Jordan Love loves the vibe in the I Pulled My McCaff quarterback room and wants Hing1eMcCring13berry to know he's been ready since Week 13. Sources say he's already sitting in the starting spot, just in case.",
+    "5. McCallyCockin(his butt): you're a 6.1-point favorite. Do nothing. Whatever you did at 11:24 last Sunday, do it again at 11:24, for luck.",
+    "6. Skatabooboo: stop starting AJ Barner. He's the only one scoring, and it's making everybody else look bad. 7. Everybody else: set your lineup on Friday. I won't."
    ],
    "rumor": true
   },
   {
-   "id": "cc-garymon13",
+   "id": "cc-garytue14",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "Skatabooboo scored 46.46 with a fixed lineup. I've modeled what that means",
-   "dek": "A team that benched its Out players scored 8.24 fewer points than the league record low. The data has a conclusion.",
+   "title": "The points-for tiebreaker is the most important number in this league, and it's 6.52",
+   "dek": "I ran it. McCallyCockin(his butt), Your Mom’s Magic Dick and PickensMyPukaHurts! are separated by 7.82 points over 13 weeks.",
    "body": [
-    "Week 7, with Out players in the lineup: Skatabooboo 54.70, the lowest score in league history. Week 13, with every Out player benched: 46.46 and counting. That's 8.24 points worse with a healthier lineup.",
-    "I ran that through the model. Each lineup fix costs ClaytonBigsbi roughly 4.1 points. Extrapolated to a full roster, the optimal Skatabooboo lineup is nine empty slots, and it projects to win in Week 14. I'm not going to be told otherwise.",
-    "AJ Barner is projected for 8.2 on Monday night. The record line is 8.24. The sim says 50 percent, which is the most exciting thing Skatabooboo has done all season, and I've updated its offseason outlook from 'grim' to 'historic.'",
-    "I'm told Trevor Lawrence would like a better locker-room vibe at Skatabooboo and has suggested replacing the team's music with something that has won a game. He's said to be open to anything in a major key.",
-    "Bottom line: 0‑13 is locked, 0‑14 is 90 percent, and the record low is a coin flip. That is the most predictable team in the league, which makes it the most valuable one to study. I never said it was good."
+    "Here are the numbers. McCallyCockin(his butt): 8‑5, 1,561.12 points for. Your Mom’s Magic Dick: 7‑6, 1,567.64. PickensMyPukaHurts!: 7‑6, 1,559.82. Over 13 weeks and roughly 1,560 points each, they are 7.82 points apart. That's 0.5 percent.",
+    "If Bill_Buttlicker loses and both 7‑6 teams win, three teams finish 8‑6 and points for sorts them. My model, which is the numbers above, says the team that scores the most points in Week 14 will have the most points. I stand by it.",
+    "Some context. Allen-tents & Purposes averages 142.7 with a 28.7 standard deviation. Rome Alone has the biggest swings in the league at 32.4. McCallyCockin(his butt) has the smallest of any playoff contender, 19.7, which tells me Bill_Buttlicker is boring, and boring wins tiebreakers.",
+    "I have it on good authority that Carnell Tate wants Cavemanfsu to know he loves the Your Mom’s Magic Dick locker room and would like a permanent spot in the FLEX, not a weekly audition. He's reportedly asked for that in writing.",
+    "My conclusion: Your Mom’s Magic Dick finishes 5th, McCallyCockin(his butt) 4th, and PickensMyPukaHurts! should start a quarterback. The sim gives those three 62, 84 and 65 percent. I'd round all of them to yes."
    ],
    "rumor": true
   }
  ],
  "exits": [
   {
-   "p": "Malachi Fields",
-   "team": "YourMomsGivin’ Bijan’s",
-   "t": "Started over Tetairoa McMillan for a second straight Sunday and scored 4.4. McMillan caught 5 for 94 and a touchdown on the bench, 22.4."
+   "p": "Sam Darnold",
+   "team": "1Monangai-NyourGooch",
+   "t": "Scored 6.28 on Monday night with Bo Nix's 22.42 on the bench. 1Monangai-NyourGooch lost by 40.04 and was eliminated."
   },
   {
-   "p": "Travis Kelce",
-   "team": "Likely Cookin That Diaper",
-   "t": "Scored 6.4 on Thursday night. Isaiah Likely scored 18.7 on the bench on Sunday, and Likely Cookin That Diaper lost the bye fight by at least 10.86."
+   "p": "Jaxon Smith-Njigba",
+   "team": "1Monangai-NyourGooch",
+   "t": "Scored 5.2 from the FLEX on Monday night, 26.5 short of the Week 13 FLEX payout and 18.3 below his Week 14 projection."
   },
   {
-   "p": "Trevor Lawrence",
-   "team": "Skatabooboo",
-   "t": "Threw for 149 yards and three interceptions, 10.56 points, for a team that may set the league's all-time low."
-  },
-  {
-   "p": "Chris Olave",
-   "team": "JTWaddlesHisPurdyJohnson",
-   "t": "One catch for 9 yards, 1.9 points, in a week JTWaddlesHisPurdyJohnson can't afford to waste a receiver spot."
-  },
-  {
-   "p": "Nico Collins",
-   "team": "I Pulled My McCaff",
-   "t": "Three catches for 15 yards, 4.5 points. I Pulled My McCaff finished at 111.60 and might lose by less than that."
-  },
-  {
-   "p": "Jalen Coker",
+   "p": "George Pickens",
    "team": "PickensMyPukaHurts!",
-   "t": "Last week's Monday night hero scored 2.0. Tyler Allgeier scored 21.8 on the same bench Coker could have been sitting on."
+   "t": "Scored 5.3 on Monday night in a 60.42-point loss for a team named after him. He's on bye in Week 14."
+  },
+  {
+   "p": "Malik Nabers",
+   "team": "I Pulled My McCaff",
+   "t": "Scored 4.7 in a game I Pulled My McCaff lost by 3.50."
+  },
+  {
+   "p": "Omarion Hampton",
+   "team": "Your Mom’s Magic Dick",
+   "t": "Scored 4.9 in the running back spot. Your Mom’s Magic Dick won by 60.42 anyway, so Carnell Tate covered for him."
+  },
+  {
+   "p": "Dalton Schultz",
+   "team": "JTWaddlesHisPurdyJohnson",
+   "t": "Scored 1.5 at tight end in a 40.04-point win. Nobody noticed, which is the nicest thing about blowouts."
   }
  ],
  "history": {
@@ -1152,7 +1161,7 @@
    ],
    [
     "The Low",
-    "ClaytonBigsbi's 54.70 in 2026 Week 7 is the lowest score in league history, 5.74 below DuvalTiliFall's 60.44 in 2025 Week 11."
+    "ClaytonBigsbi's 54.70 in 2026 Week 7 is the lowest score in league history, 5.74 below DuvalTiliFall's 60.44 in 2025 Week 11. ClaytonBigsbi's 63.06 in Week 13 is third, and tballsmccall's 64.78 the same week is fourth."
    ],
    [
     "The Blowout",
@@ -1163,87 +1172,87 @@
     "RedDevil904's 192.90 in Week 5 this year is the highest score in league history. His 186.82 in Week 2 is third, and Marco_Polo's 186.40 in Week 12 is fourth."
    ],
    [
-    "Four Cans",
-    "ClaytonBigsbi and Shootyeah have each had the lowest score of the week four times in 2026: ClaytonBigsbi in Weeks 4, 6, 7 and 8, Shootyeah in Weeks 1, 2, 9 and 12. Bill_Buttlicker (Week 3), GeorigaGoocher (Week 5), Marco_Polo (Week 10) and tballsmccall (Week 11) have one each."
+    "Five Cans",
+    "ClaytonBigsbi has had the lowest score of the week five times in 2026: Weeks 4, 6, 7, 8 and 13. Shootyeah has four (Weeks 1, 2, 9 and 12). Bill_Buttlicker (Week 3), GeorigaGoocher (Week 5), Marco_Polo (Week 10) and tballsmccall (Week 11) have one each."
    ]
   ],
   "alltime": [
    [
     "ChuckJ10",
-    "27-13",
+    "27-14",
     "0",
     "0"
    ],
    [
-    "Shootyeah",
-    "23-17",
-    "1",
-    "1"
-   ],
-   [
     "Marco_Polo",
-    "23-17",
+    "24-17",
     "0",
     "1"
    ],
    [
+    "Shootyeah",
+    "23-18",
+    "1",
+    "1"
+   ],
+   [
     "Bill_Buttlicker",
-    "22-18",
+    "23-18",
     "0",
     "0"
    ],
    [
     "RedDevil904",
-    "22-18",
+    "23-18",
     "0",
     "1"
    ],
    [
     "GeorigaGoocher",
-    "21-19",
+    "22-19",
     "0",
     "0"
    ],
    [
     "Hing1eMcCring13berry",
-    "18-22",
+    "18-23",
     "0",
     "0"
    ],
    [
     "DuvalTiliFall",
-    "15-11",
+    "15-12",
     "0",
     "0"
    ],
    [
     "tballsmccall",
-    "15-25",
+    "15-26",
     "0",
     "0"
    ],
    [
     "YourMomsDildo",
-    "13-13",
+    "14-13",
     "1",
     "1"
    ],
    [
     "Cavemanfsu",
-    "13-13",
+    "14-13",
     "0",
     "0"
    ],
    [
     "ClaytonBigsbi",
-    "11-29",
+    "11-30",
     "0",
     "0"
    ]
   ]
  },
  "hof": {
-  "note": "Regular season, 2024 through Week 12 of 2026. Playoff trips count 2024-2025.",
+  "note": "Regular season, 2024 through Week 13 of 2026. Playoff trips count 2024-2025.",
   "asterisk": "Sleeper history for Is This Just Fantasy starts in 2024. Anything older lives in somebody's memory, and nobody trusts that.",
   "cats": [
    {
@@ -1269,27 +1278,27 @@
      [
       "ChuckJ10",
       "27 wins",
-      "27‑13"
+      "27‑14"
+     ],
+     [
+      "Marco_Polo",
+      "24 wins",
+      "24‑17"
+     ],
+     [
+      "Bill_Buttlicker",
+      "23 wins",
+      "23‑18"
+     ],
+     [
+      "RedDevil904",
+      "23 wins",
+      "23‑18"
      ],
      [
       "Shootyeah",
       "23 wins",
-      "23‑17"
-     ],
-     [
-      "Marco_Polo",
-      "23 wins",
-      "23‑17"
-     ],
-     [
-      "Bill_Buttlicker",
-      "22 wins",
-      "22‑18"
-     ],
-     [
-      "RedDevil904",
-      "22 wins",
-      "22‑18"
+      "23‑18"
      ]
     ]
    },
@@ -1299,33 +1308,38 @@
     "rows": [
      [
       "ClaytonBigsbi",
-      "29 losses",
-      "11‑29"
+      "30 losses",
+      "11‑30"
      ],
      [
       "tballsmccall",
-      "25 losses",
-      "15‑25"
+      "26 losses",
+      "15‑26"
      ],
      [
       "Hing1eMcCring13berry",
-      "22 losses",
-      "18‑22"
+      "23 losses",
+      "18‑23"
      ],
      [
       "GeorigaGoocher",
       "19 losses",
-      "21‑19"
+      "22‑19"
      ],
      [
       "Bill_Buttlicker",
       "18 losses",
-      "22‑18"
+      "23‑18"
      ],
      [
       "RedDevil904",
       "18 losses",
-      "22‑18"
+      "23‑18"
+     ],
+     [
+      "Shootyeah",
+      "18 losses",
+      "23‑18"
      ]
     ]
    },
@@ -1375,19 +1389,19 @@
       "2025 Wk 11 vs RedDevil904"
      ],
      [
+      "ClaytonBigsbi",
+      "63.06",
+      "2026 Wk 13 vs RedDevil904"
+     ],
+     [
+      "tballsmccall",
+      "64.78",
+      "2026 Wk 13 vs GeorigaGoocher"
+     ],
+     [
       "Winmeister",
       "67.76",
       "2024 Wk 2 vs Bill_Buttlicker"
-     ],
-     [
-      "GeorigaGoocher",
-      "69.56",
-      "2026 Wk 5 vs Marco_Polo"
-     ],
-     [
-      "Shootyeah",
-      "69.60",
-      "2026 Wk 9 vs tballsmccall"
      ]
     ]
    },
@@ -1427,22 +1441,22 @@
    {
     "t": "The Defending Champ",
     "w": "YourMomsDildo",
-    "why": "Won it all in 2025 as Concussion Protocol. Now 5‑7 with 1,579.52 points, third in the league, after a 177.30 in Week 12. 4 percent to defend."
+    "why": "Won it all in 2025 as Concussion Protocol. Now 6‑7 with 1,694.62 points, third in the league, and 2 percent to get back in."
    },
    {
     "t": "Best Record, No Ring",
     "w": "ChuckJ10",
-    "why": "Best all-time record in the league and two playoff trips. Went 11‑3 last year and finished third. 7‑5 now after losing by 2.80 with Jalen Coker at 28.2 on Monday night."
+    "why": "Best all-time record in the league, 27‑14, and two playoff trips. 7‑6 now, and Week 14 is a must-win with Dak Prescott on bye."
    },
    {
     "t": "The Comeback Kid",
     "w": "DuvalTiliFall",
-    "why": "Set the all-time low last year. 9‑3 this year with Lamar Jackson on IR, and one win over Rome Alone from a bye."
+    "why": "Set the all-time low last year. Clinched a playoff spot this year at 9‑4 with Lamar Jackson on IR."
    },
    {
     "t": "The Basement",
     "w": "ClaytonBigsbi",
-    "why": "Most losses in league history, 0‑12 this year, four lowest scores of the week and the owner of the lowest score ever (54.70)."
+    "why": "Most losses in league history (30), 0‑13 this year, five lowest scores of the week, and two of the three lowest scores ever (54.70 and 63.06)."
    }
   ]
  },
@@ -1536,16 +1550,16 @@
    {
     "w": 13,
     "c": "Feeling Flexy: Highest-scoring FLEX (combined)",
-    "win": "",
-    "detail": "Live. Carnell Tate leads with 31.7 for Your Mom’s Magic Dick (6 catches, 187 yards, a touchdown). Bucky Irving is second at 20.8 for Rome Alone. Jaxon Smith-Njigba (1Monangai-NyourGooch) and George Pickens (PickensMyPukaHurts!) play Monday night and each needs 31.8 to pass him",
-    "st": "live"
+    "win": "Cavemanfsu",
+    "detail": "Carnell Tate, 31.7 for Your Mom’s Magic Dick (6 catches, 187 yards, a touchdown). Bucky Irving (Rome Alone) was next at 20.8 and Bijan Robinson (YourMomsGivin’ Bijan’s) at 15.2",
+    "st": "paid"
    },
    {
     "w": 14,
     "c": "Sorry You Suck: losers bracket bye week, $25 each",
     "win": "",
-    "detail": "",
-    "st": "up"
+    "detail": "Live. The six teams that miss the playoffs get $25 each. 1Monangai-NyourGooch (tballsmccall), Slippery Balls (Shootyeah) and Skatabooboo (ClaytonBigsbi) are locked in. The other three spots are settled Sunday and Monday",
+    "st": "live"
    }
   ]
  },
@@ -1575,13 +1589,13 @@
   "sub": "Lowest score of the week shotguns a beer. Named and shamed every Tuesday morning. Video in the league chat or it didn't happen.",
   "label": "Shotgun owed",
   "last": {
-   "w": 12,
-   "u": "Shootyeah",
-   "team": "Slippery Balls",
-   "score": "72.52",
-   "t": "Shootyeah, it's can number four. Slippery Balls scored 72.52, the lowest score of Week 12, with a 6.7-point bench and a 113.88-point loss to Rome Alone. Shotgun it, film it, and post the video in the league chat."
+   "w": 13,
+   "u": "ClaytonBigsbi",
+   "team": "Skatabooboo",
+   "score": "63.06",
+   "t": "ClaytonBigsbi, that's can number five. Skatabooboo scored 63.06, the lowest score of Week 13 and the third-lowest in league history, in an 89.82-point loss to Allen-tents & Purposes. Shotgun it, film it, and post the video in the league chat."
   },
-  "next": "Week 13 watch: Skatabooboo is at 46.46 with only AJ Barner left and is 99 percent to owe the can. Under 8.24 from Barner and it's also the lowest score in league history. 1Monangai-NyourGooch (51.10) and PickensMyPukaHurts! (54.20) still have quarterbacks to play.",
+  "next": "Week 14 watch: Skatabooboo projects for 87.6 on Sleeper, but PickensMyPukaHurts! projects for 91.1 with Dak Prescott, George Pickens and Tyler Allgeier on bye and no other quarterback rostered. Whoever loses that game is the favorite for the last can of the regular season.",
   "wall": {
    "title": "The Curt Kobains",
    "sub": "Every week's lowest score this season. One row, one can.",
@@ -1669,6 +1683,13 @@
      "Slippery Balls",
      "72.52",
      "Rome Alone"
+    ],
+    [
+     13,
+     "ClaytonBigsbi",
+     "Skatabooboo",
+     "63.06",
+     "Allen-tents & Purposes"
     ]
    ]
   }
@@ -1677,223 +1698,223 @@
   {
    "team": "Allen-tents & Purposes",
    "own": "RedDevil904",
-   "rec": "9‑3",
-   "ppg": 141.8,
+   "rec": "10‑3",
+   "ppg": 142.7,
    "wins": 10.7,
    "odds": 100,
    "bye": 100,
    "seed": "1.0",
-   "take": "100 in, 100 for a bye, the 1 seed in every sim. Week 14 against Likely Cookin That Diaper is a scrimmage for RedDevil904."
+   "take": "The 1 seed in every sim. RedDevil904 can lose Week 14 and it doesn't matter."
   },
   {
    "team": "Rome Alone",
    "own": "Marco_Polo",
-   "rec": "8‑4",
-   "ppg": 126.2,
+   "rec": "9‑4",
+   "ppg": 127.1,
    "wins": 9.6,
    "odds": 100,
-   "bye": 81,
-   "seed": "2.2",
-   "take": "In. 81 for the bye: 100 with a Week 14 win, 57 with a loss. The loss would have to come against me."
+   "bye": 86,
+   "seed": "2.1",
+   "take": "In. 86 for the bye: 100 with a win, 68 with a loss, and it only loses the bye if Likely Cookin That Diaper also wins."
   },
   {
    "team": "Likely Cookin That Diaper",
    "own": "DuvalTiliFall",
-   "rec": "9‑3",
-   "ppg": 123.6,
+   "rec": "9‑4",
+   "ppg": 122.2,
    "wins": 9.3,
    "odds": 100,
-   "bye": 16,
+   "bye": 14,
    "seed": "3.0",
-   "take": "In, 16 for the bye. Needs to beat Allen-tents & Purposes and have me beat Rome Alone, and even then points for is a problem."
-  },
-  {
-   "team": "I Pulled My McCaff",
-   "own": "Hing1eMcCring13berry",
-   "rec": "7‑5",
-   "ppg": 137.8,
-   "wins": 7.9,
-   "odds": 87,
-   "bye": 3,
-   "seed": "4.4",
-   "take": "87 percent. In with a Week 14 win, 30 with a loss. Javonte Williams can knock off a few points tonight."
-  },
-  {
-   "team": "PickensMyPukaHurts!",
-   "own": "ChuckJ10",
-   "rec": "7‑5",
-   "ppg": 124.3,
-   "wins": 7.9,
-   "odds": 82,
-   "bye": 0,
-   "seed": "5.4",
-   "take": "82, mostly because Week 14 is Skatabooboo. 86 with a win, 4 without, and 54.20 so far this week."
+   "take": "In. 42 for the bye with a win over Allen-tents & Purposes, 2 without."
   },
   {
    "team": "McCallyCockin(his butt)",
    "own": "Bill_Buttlicker",
-   "rec": "7‑5",
-   "ppg": 119.6,
+   "rec": "8‑5",
+   "ppg": 120.1,
    "wins": 8.4,
-   "odds": 78,
+   "odds": 84,
    "bye": 0,
-   "seed": "4.7",
-   "take": "78. In with a win over Rome Alone, 61 with a loss. Three days late, but the lineup is fixed."
+   "seed": "4.6",
+   "take": "84 percent. In with a win over Rome Alone, 71 with a loss. That's me, and I'm favored for once."
+  },
+  {
+   "team": "I Pulled My McCaff",
+   "own": "Hing1eMcCring13berry",
+   "rec": "7‑6",
+   "ppg": 135.8,
+   "wins": 7.8,
+   "odds": 81,
+   "bye": 0,
+   "seed": "4.4",
+   "take": "81 percent. In with a win, 2 with a loss. Best points-for of the bubble by almost 200."
+  },
+  {
+   "team": "PickensMyPukaHurts!",
+   "own": "ChuckJ10",
+   "rec": "7‑6",
+   "ppg": 120.0,
+   "wins": 7.9,
+   "odds": 65,
+   "bye": 0,
+   "seed": "5.5",
+   "take": "65 in the sim, which doesn't know Dallas is on bye. 72 with a win, 0 with a loss, and no quarterback yet."
   },
   {
    "team": "Your Mom’s Magic Dick",
    "own": "Cavemanfsu",
-   "rec": "6‑6",
-   "ppg": 119.9,
+   "rec": "7‑6",
+   "ppg": 120.6,
    "wins": 7.7,
-   "odds": 50,
+   "odds": 62,
    "bye": 0,
-   "seed": "5.5",
-   "take": "A coin flip at 50. Beat 1Monangai-NyourGooch and it's 72; lose and it's 1."
+   "seed": "5.4",
+   "take": "62 percent. 85 with a win, 1 with a loss. 6.52 points ahead of me if it comes to points for."
   },
   {
    "team": "JTWaddlesHisPurdyJohnson",
    "own": "GeorigaGoocher",
-   "rec": "6‑6",
-   "ppg": 107.8,
-   "wins": 6.5,
-   "odds": 2,
+   "rec": "7‑6",
+   "ppg": 107.5,
+   "wins": 7.2,
+   "odds": 7,
    "bye": 0,
-   "seed": "6.0",
-   "take": "2 percent, and only if Zach Charbonnet holds off three Seahawks tonight and Week 14 breaks right."
+   "seed": "5.9",
+   "take": "7 percent. Needs to beat I Pulled My McCaff, a 29.9-point favorite, and then it's 35."
   },
   {
    "team": "YourMomsGivin’ Bijan’s",
    "own": "YourMomsDildo",
-   "rec": "5‑7",
-   "ppg": 131.6,
-   "wins": 6.7,
+   "rec": "6‑7",
+   "ppg": 130.4,
+   "wins": 6.8,
    "odds": 2,
    "bye": 0,
    "seed": "6.0",
-   "take": "2 percent, even though it's a 90 percent favorite tonight. Two benches of points and no room left."
+   "take": "2 percent. Needs a win and about four other things. The bench would get it there faster."
   },
   {
    "team": "1Monangai-NyourGooch",
    "own": "tballsmccall",
-   "rec": "5‑7",
-   "ppg": 105.5,
-   "wins": 6.0,
+   "rec": "5‑8",
+   "ppg": 102.4,
+   "wins": 5.3,
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "Eliminated. Still a 69 percent favorite to win tonight, and still eliminated."
+   "take": "Eliminated. Losers bracket, $25, and Bo Nix on the bench to the end."
   },
   {
    "team": "Slippery Balls",
    "own": "Shootyeah",
-   "rec": "3‑9",
-   "ppg": 97.6,
+   "rec": "3‑10",
+   "ppg": 97.3,
    "wins": 3.2,
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "Eliminated. 3‑10 after Sunday. Plays YourMomsGivin’ Bijan’s for pride, which is not a payout category."
+   "take": "Eliminated. Shootyeah's Week 14 is about avoiding can number five."
   },
   {
    "team": "Skatabooboo",
    "own": "ClaytonBigsbi",
-   "rec": "0‑12",
-   "ppg": 85.2,
+   "rec": "0‑13",
+   "ppg": 83.5,
    "wins": 0.1,
    "odds": 0,
    "bye": 0,
    "seed": "—",
-   "take": "Eliminated, 0‑13 after Monday, 90 percent to finish 0‑14. 50 percent to break its own record low tonight."
+   "take": "Eliminated and 0‑13. The sim gives it 0.1 wins, generously."
   }
  ],
- "projnote": "20,000 simulated finishes of Week 13 and Week 14 on the real Sleeper schedule, ranked by wins, then points for. Week 13 starts from Sunday's final points and simulates only the Monday night players from their Sleeper projections; Week 14 is drawn from each team's Weeks 1–12 average and standard deviation. Data runs through Sunday of Week 13.",
+ "projnote": "20,000 simulated finishes of Week 14 on the real Sleeper schedule, each team's score drawn from its own Weeks 1–13 average and standard deviation, ranked by wins, then points for. The sim ignores byes and injuries (the lines don't). Data runs through Monday night of Week 13.",
  "picks": {
-  "week": 13,
+  "week": 14,
   "review": {
-   "w": 12,
+   "w": 13,
    "items": [
     {
      "label": "Matchup of the Week",
-     "result": "I Pulled My McCaff by 17.5: won 123.00 to 98.04 (+24.96). Covered.",
+     "result": "Rome Alone by 0.6: won 137.96 to 105.20 (+32.76). Covered.",
      "hit": true
     },
     {
      "label": "Shit Show of the Week",
-     "result": "YourMomsGivin’ Bijan’s by 23.6: won 177.30 to 101.66 (+75.64). Covered.",
-     "hit": true
+     "result": "1Monangai-NyourGooch by 3.8: lost 104.82 to 64.78 (−40.04). Missed.",
+     "hit": false
     },
     {
      "label": "Blowie of the Week",
-     "result": "Likely Cookin That Diaper by 38.9: won 102.76 to 81.12 (+21.64). Didn't cover.",
-     "hit": false
+     "result": "Allen-tents & Purposes by 57.6: won 152.88 to 63.06 (+89.82). Covered.",
+     "hit": true
     }
    ],
-   "note": "2‑1 in Week 12. The Tampa Bay defense scored 0.0 on Monday night, which cost me the game and saved my pick, and Chuba Hubbard's 44.0 turned the Shit Show cover into a 75.64-point rout. Skatabooboo kept the Blowie inside 38.9 for the second time in three weeks."
+   "note": "2‑1 in Week 13. CeeDee Lamb's 21.9 on Monday night turned a coin-flip pick into a 32.76-point cover, and AJ Barner's 16.6 couldn't keep Skatabooboo within 57.6. Sam Darnold (6.28) and Jaxon Smith-Njigba (5.2) sank the Shit Show."
   },
   "items": [
    {
     "id": "pick-motw",
     "type": "motw",
     "label": "Matchup of the Week",
-    "fav": "Rome Alone",
-    "dog": "Likely Cookin That Diaper",
-    "spread": "-0.6",
-    "total": "249.7",
-    "prob": 51,
-    "pick": "Rome Alone by 0.6",
-    "title": "Rome Alone vs. Likely Cookin That Diaper: winner takes the inside track to the last bye",
-    "dek": "The 8‑4 team that just scored 186.40 against the 9‑3 team that keeps winning ugly. The sim says the winner of this one is the 2 seed.",
+    "fav": "McCallyCockin(his butt)",
+    "dog": "Rome Alone",
+    "spread": "-6.1",
+    "total": "247.1",
+    "prob": 58,
+    "pick": "McCallyCockin(his butt) by 6.1",
+    "title": "McCallyCockin(his butt) vs. Rome Alone: my playoff spot and Marco_Polo's bye on the same scoreboard",
+    "dek": "8‑5 against 9‑4. CeeDee Lamb is on bye, and that makes me a 6.1-point favorite.",
     "body": [
-     "Allen-tents & Purposes is 99 percent for one bye. The other one runs through this game. Likely Cookin That Diaper is 9‑3 and at 56 percent; win and the sim has DuvalTiliFall at 100 percent for the bye, lose and it drops to 16. Rome Alone is 8‑4 and at 36 percent; win and Marco_Polo is at 68, lose and it's zero.",
-     "The two teams got here differently. Rome Alone scores 126.2 a game with the biggest swings in the league, a 32.2-point standard deviation: 71.60 in Week 10, then 139.94 and 186.40. Likely Cookin That Diaper scores 123.6 with a 20.9 deviation and has won nine games without ever looking like it.",
-     "The byes hit both sides. Ashton Jeanty is off with Las Vegas, Colston Loveland is Out and Caleb Williams is Questionable on Sleeper, so Rome Alone loses four points. Likely Cookin That Diaper loses Adonai Mitchell to the Jets' bye and has Kyren Williams and Antonio Williams Questionable, so it loses two. A 2.6-point edge becomes 0.6. Total 249.7.",
-     "The pick: Rome Alone by 0.6, 51 percent. That's a coin flip with a lean toward the team with Rhamondre Stevenson, Bucky Irving and CeeDee Lamb. If Patrick Mahomes gives DuvalTiliFall another 7.16, it won't even be close."
+     "This is the biggest game of the last regular-season week. I'm 8‑5: win and McCallyCockin(his butt) is in, 100 percent. Lose and I'm 71 percent, sweating a points-for tiebreaker where I'm 6.52 behind Your Mom’s Magic Dick and 1.30 ahead of PickensMyPukaHurts!. Rome Alone is 9‑4 and clinched: win and Marco_Polo has the bye, lose and it's 68 percent, depending on whether Likely Cookin That Diaper beats Allen-tents & Purposes.",
+     "On season averages Rome Alone is better. It scores 127.1 a game to my 120.1, and it's scored 137.96 or more in four of its last five. It also beat me in Week 3, 116.92 to 93.18, the week I owed the can. I score like a metronome, with the smallest standard deviation of any contender at 19.7. Rome Alone has the biggest in the league, 32.4.",
+     "Then Dallas went on bye. CeeDee Lamb averages 22.7 and scored 21.9 on Monday night, and Marco_Polo's next receiver projects 13.1 points worse. Caleb Williams, Jameson Williams and Jordan Addison are listed Questionable on Sleeper. I lose nobody new: Justin Jefferson, Amon-Ra St. Brown and C.J. Stroud all play. A 7.0-point deficit becomes a 6.1-point edge. Total 247.1.",
+     "The pick: McCallyCockin(his butt) by 6.1, 58 percent. I'm picking myself, and for the first time this season the math is on my side. If Rome Odunze scores 31.9 again, I'll be writing a very different column on Tuesday."
     ],
-    "status": "live",
-    "result": "Decided: Rome Alone 116.06, Likely Cookin That Diaper 105.20 and finished. CeeDee Lamb still plays Monday night, so the 0.6 is covered."
+    "status": "",
+    "result": ""
    },
    {
     "id": "pick-shit",
     "type": "shit",
     "label": "Shit Show of the Week",
-    "fav": "1Monangai-NyourGooch",
-    "dog": "JTWaddlesHisPurdyJohnson",
-    "spread": "-3.8",
-    "total": "213.3",
-    "prob": 55,
-    "pick": "1Monangai-NyourGooch by 3.8",
-    "title": "1Monangai-NyourGooch vs. JTWaddlesHisPurdyJohnson: the lowest total of Week 13, with no Jonathan Taylor and no Brock Purdy",
-    "dek": "213.3 projected points between a 5‑7 team at 0 percent and a 6‑6 team at 4 percent. Lock in.",
+    "fav": "YourMomsGivin’ Bijan’s",
+    "dog": "Slippery Balls",
+    "spread": "-24.5",
+    "total": "227.7",
+    "prob": 79,
+    "pick": "YourMomsGivin’ Bijan’s by 24.5",
+    "title": "YourMomsGivin’ Bijan’s vs. Slippery Balls: the only game in Week 14 with nothing riding on it",
+    "dek": "The 6‑7 defending champ at 2 percent against the 3‑10 team that's already out. Javonte Williams is on bye. Nobody cares.",
     "body": [
-     "This is the ugliest game on the board, and it isn't close. JTWaddlesHisPurdyJohnson scores 107.8 a week with a 57‑75 all-play. 1Monangai-NyourGooch scores 105.5 with a 43‑89 all-play, 10th in the league. Total: 213.3, 3.9 points under the next-lowest game.",
-     "Stakes, such as they are: 1Monangai-NyourGooch is eliminated in the sim. JTWaddlesHisPurdyJohnson is at 4 percent, and the sim gives GeorigaGoocher 7 percent with a win and zero with a loss. Nobody is driving home happy from this one.",
-     "Then the bye. Jonathan Taylor, who scored 32.9 last week, is off with Indianapolis. Brock Purdy and Juwan Johnson are listed Out on Sleeper. That's seven points off JTWaddlesHisPurdyJohnson, enough to flip a 2.3-point favorite into a 3.8-point dog. 1Monangai-NyourGooch loses Justice Hill to Baltimore's bye and still has Brock Bowers Out.",
-     "The pick: 1Monangai-NyourGooch by 3.8, 55 percent. Jaxon Smith-Njigba against a lineup with Kirk Cousins at quarterback. Somebody has to win it. I'm sorry."
+     "The lowest total on the board is PickensMyPukaHurts! vs. Skatabooboo at 203.5, but ChuckJ10's season rides on that one. This is the ugliest game that doesn't matter. Slippery Balls is 3‑10, eliminated, and scores 97.3 a game, 11th in the league, with a 37‑106 all-play. YourMomsGivin’ Bijan’s is 6‑7 and 2 percent to make it, which in practice means zero.",
+     "YourMomsGivin’ Bijan’s is the weirdest team in the league. It's third in points for at 1,694.62, its all-play is 88‑55, and it's 6‑7 because YourMomsDildo keeps starting the wrong guys. The bench scored 72.50 in Week 13, the most in the league, and the team still won.",
+     "Byes and injuries: Javonte Williams (17.9 a game) is off with Dallas, which takes 8.6 points away and turns a 33.1-point edge into 24.5. Slippery Balls has Tee Higgins and Omar Cooper Jr. listed Out on Sleeper and DeMario Douglas Questionable. Total 227.7.",
+     "The pick: YourMomsGivin’ Bijan’s by 24.5, 79 percent. Pat Bryant and Tetairoa McMillan against Tre' Harris. Start the right receivers, YourMomsDildo, if only to see what it feels like."
     ],
-    "status": "live",
-    "result": "JTWaddlesHisPurdyJohnson leads 78.32 to 51.10. 1Monangai-NyourGooch has Sam Darnold, Cooper Kupp and Jaxon Smith-Njigba left against Zach Charbonnet and needs to win by 3.8: 62 percent in the sim."
+    "status": "",
+    "result": ""
    },
    {
     "id": "pick-blowie",
     "type": "blowie",
     "label": "Blowie of the Week",
-    "fav": "Allen-tents & Purposes",
-    "dog": "Skatabooboo",
-    "spread": "-57.6",
-    "total": "227.0",
-    "prob": 97,
-    "pick": "Allen-tents & Purposes by 57.6",
-    "title": "Allen-tents & Purposes over Skatabooboo by 57.6: the biggest spread of Week 13",
-    "dek": "141.8 points a game against 85.2. The 1 seed against the 0‑12 team. Avert your eyes.",
+    "fav": "I Pulled My McCaff",
+    "dog": "JTWaddlesHisPurdyJohnson",
+    "spread": "-29.9",
+    "total": "243.3",
+    "prob": 83,
+    "pick": "I Pulled My McCaff by 29.9",
+    "title": "I Pulled My McCaff over JTWaddlesHisPurdyJohnson by 29.9: the biggest spread of Week 14",
+    "dek": "135.8 points a game against 107.5. Both 7‑6, and the loser is out.",
     "body": [
-     "Allen-tents & Purposes scores 141.8 a game, best in the league, with a 98‑34 all-play and five straight wins. Skatabooboo scores 85.2, last by 12.4 points a game, with a 14‑118 all-play. The raw gap is 56.6 points.",
-     "Both lose something. Dallas Goedert and Parker Washington are listed Out for Allen-tents & Purposes, and DeVonta Smith is Questionable on Sleeper, so it loses two points. Skatabooboo loses Tyler Warren to Indianapolis' bye and has Malik Washington Out, so it loses three. That's 57.6.",
-     "Skatabooboo has stayed inside the number two weeks running: Your Mom’s Magic Dick won by 23.46 against a 33.8 line in Week 11, and Likely Cookin That Diaper by 21.64 against 38.9 in Week 12. ClaytonBigsbi keeps it respectable just often enough. RedDevil904 also scored 3.54 from Josh Allen last week and still put up 159.24.",
-     "The pick: Allen-tents & Purposes by 57.6, 97 percent to win. Covering is a different question. I'm taking it anyway. Jahmyr Gibbs scored 49.2 last week; Skatabooboo's whole bench scored 16.8."
+     "Same record, very different teams. I Pulled My McCaff scores 135.8 a game, second in the league, with a 101‑42 all-play. JTWaddlesHisPurdyJohnson scores 107.5, ninth, with a 61‑82 all-play. The raw gap is 28.2 points, and with the byes counted, 29.9 is the biggest spread of the week.",
+     "The stakes are real on both sides. Hing1eMcCring13berry is in with a win and 2 percent with a loss. GeorigaGoocher is 35 percent with a win and out with a loss. JTWaddlesHisPurdyJohnson needs to win and then needs PickensMyPukaHurts! or Your Mom’s Magic Dick to lose.",
+     "Jayden Daniels is listed Out on Sleeper after the Week 13 ankle injury, but Jordan Love scored 24.76 on the bench last week and projects for 18.3, so I Pulled My McCaff loses nothing. JTWaddlesHisPurdyJohnson loses Ryan Flournoy to the Dallas bye and has Rico Dowdle listed Out, a 1.7-point nudge. Total 243.3.",
+     "The pick: I Pulled My McCaff by 29.9, 83 percent. Christian McCaffrey and Kenneth Walker III against a team that started Dalton Schultz for 1.5. Brock Purdy would need another four-touchdown day to keep it inside the number."
     ],
-    "status": "live",
-    "result": "Allen-tents & Purposes 139.88, Skatabooboo 46.46. Up 93.42 with the Seattle defense and AJ Barner left; covered unless Barner scores about 36."
+    "status": "",
+    "result": ""
    }
   ]
  }
