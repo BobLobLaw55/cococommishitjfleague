@@ -1,5 +1,5 @@
 {
- "updated": "Friday, Dec 11, 2026 · 7:00 AM ET",
+ "updated": "Saturday, Dec 12, 2026 · 7:00 AM ET",
  "week": 14,
  "ticker": [
   [
@@ -41,47 +41,59 @@
  ],
  "wire": [
   {
-   "t": "Minnesota beat New England 10 to 9 on Thursday night, and Justin Jefferson's 15.3 (7 catches, 83 yards) was the best fantasy line in the game. He starts for McCallyCockin(his butt), which trails Rome Alone 17.5 to 15.3 going into Sunday.",
-   "src": "ESPN scoreboard",
-   "url": "https://www.espn.com/nfl/scoreboard/_/week/14/year/2026/seasontype/2"
-  },
-  {
-   "t": "Jordan Mason scored 11.0 on the Rome Alone bench, with a rushing touchdown, while Rhamondre Stevenson started and scored 7.5 on a 15.28 projection. Marco_Polo did swap Jordan Addison (10.0) in for Mack Hollins (3.4) before kickoff.",
-   "src": "Sleeper matchups",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/matchups/14"
-  },
-  {
-   "t": "tballsmccall renamed his team FUCKINyourmomsmagicdick this week. It plays Your Mom’s Magic Dick on Sunday, and Cavemanfsu is 83 percent to make the playoffs with a win and 1 percent with a loss.",
-   "src": "Sleeper league users",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/users"
-  },
-  {
-   "t": "Jahmyr Gibbs didn't practice Thursday either, per the Detroit Free Press. He's Questionable on Sleeper and still in the Allen-tents & Purposes lineup, and his backup, Sione Vaki, is on the Likely Cookin That Diaper bench.",
+   "t": "Jahmyr Gibbs returned to practice Friday as a limited participant and is Questionable for Sunday against Tennessee. He told reporters he ran at full speed and felt good. He's in the Allen-tents & Purposes lineup, and his backup, Sione Vaki, is still on the Likely Cookin That Diaper bench.",
    "src": "ESPN NFL injuries",
    "url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "t": "Mike Evans didn't practice Thursday, though ESPN's Nick Wagoner saw him working out off to the side. He starts at receiver for Likely Cookin That Diaper against Allen-tents & Purposes.",
+   "t": "Mike Evans was back at practice Friday after sitting out Wednesday and Thursday, per Matt Maiocco of NBC Sports Bay Area. He's Questionable on Sleeper and starts for Likely Cookin That Diaper; San Francisco hosts the Rams at 4:25 Sunday.",
    "src": "ESPN NFL injuries",
    "url": "https://www.espn.com/nfl/injuries"
   },
   {
-   "t": "Skatabooboo filled its empty receiver slot with Xavier Restrepo and added Quentin Johnston to the bench on Thursday night. That moves Skatabooboo to 88.9 projected and cuts the PickensMyPukaHurts! line from 34.3 to 26.7.",
+   "t": "Brock Bowers is Questionable against the Chargers, but Raiders coach Klint Kubiak expects him to play. He's the FUCKINyourmomsmagicdick tight end in the game that decides whether Cavemanfsu makes the playoffs.",
+   "src": "ESPN NFL injuries",
+   "url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "t": "D'Andre Swift is Questionable at Miami after three limited practices with a knee issue. He starts at FLEX for Allen-tents & Purposes next to Jahmyr Gibbs, so RedDevil904 has two Questionable running backs in one lineup.",
+   "src": "ESPN NFL injuries",
+   "url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "t": "Caleb Williams and Jameson Williams no longer carry an injury designation on Sleeper, and both start for Rome Alone on Sunday. Colston Loveland, on the Rome Alone bench, was ruled out.",
+   "src": "Sleeper player statuses",
+   "url": "https://api.sleeper.app/v1/players/nfl"
+  },
+  {
+   "t": "Darren Waller is Questionable after one limited practice all week, between DNPs on Wednesday and Friday. He's the McCallyCockin(his butt) tight end against Rome Alone, and Bhayshul Tuten (limited Friday) sits on my bench until Jacksonville plays Monday night.",
+   "src": "ESPN NFL injuries",
+   "url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "t": "ChuckJ10 dropped Jadarian Price (injured reserve) and added Seattle running back Emanuel Wilson on Friday afternoon. Wilson goes to the PickensMyPukaHurts! bench; ChuckJ10 is 74 percent to make the playoffs with a win over Skatabooboo and 1 percent with a loss.",
    "src": "Sleeper transactions",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/14"
   },
   {
-   "t": "Jayden Daniels was a full participant in practice Thursday, but Jordan Love (18.1 projected) is the I Pulled My McCaff starter over Daniels (17.6). Hing1eMcCring13berry also had T.J. Hockenson score 9.8 on the bench Thursday.",
-   "src": "ESPN NFL injuries",
-   "url": "https://www.espn.com/nfl/injuries"
-  },
-  {
-   "t": "Tee Higgins was upgraded to a full practice Thursday and starts for Slippery Balls. Brock Bowers was limited again and is Questionable at tight end for FUCKINyourmomsmagicdick.",
+   "t": "Kyle Pitts Sr. was back at practice Friday after a Thursday DNP and is Questionable for PickensMyPukaHurts!. Josh Jacobs (Slippery Balls) and Chris Godwin Jr. (Skatabooboo) are Questionable too, and Jakobi Meyers (JTWaddlesHisPurdyJohnson) was limited again Friday ahead of Monday night.",
    "src": "ESPN NFL injuries",
    "url": "https://www.espn.com/nfl/injuries"
   }
  ],
  "stories": [
+  {
+   "id": "sat14",
+   "kicker": "Injury Report",
+   "title": "Friday's report: Jahmyr Gibbs practices, Mike Evans is back, and DuvalTiliFall's handcuff heist is probably just a bench spot",
+   "dek": "Gibbs was limited Friday and says he ran at full speed. Evans returned after two days off. Nobody plays Friday or Saturday, so Rome Alone leads me 17.5 to 15.3 for two more days.",
+   "body": [
+    "The biggest question of Week 14 got an answer Friday, and it wasn't the one DuvalTiliFall wanted. Jahmyr Gibbs returned to practice as a limited participant after missing Wednesday and Thursday, and he told reporters he ran at full speed. He's Questionable for Sunday against Tennessee at 1:00, and he's still in the Allen-tents & Purposes lineup. Sione Vaki is still on the Likely Cookin That Diaper bench. If Gibbs plays, that pickup was a good idea that cost a bench spot.",
+    "Likely Cookin That Diaper got its own good news. Mike Evans was back at practice Friday after two days off, per Matt Maiocco of NBC Sports Bay Area, and he starts at receiver against Allen-tents & Purposes. D'Andre Swift is Questionable for RedDevil904 after three limited practices with a knee issue, so RedDevil904 has two Questionable backs starting. The line stays Allen-tents & Purposes by 18.9 live. Likely Cookin That Diaper needs a win and a Rome Alone loss for the bye; it's 17 percent in the sim.",
+    "My game is frozen until Sunday. Rome Alone leads McCallyCockin(his butt) 17.5 to 15.3, and I'm still a 10.9-point live favorite. Caleb Williams and Jameson Williams no longer carry injury tags on Sleeper, which helps Marco_Polo. Darren Waller, my tight end, practiced once all week and is Questionable. I'm 100 percent in with a win and 69 percent with a loss, and I'll be refreshing the Panthers' inactives at 11:30 Sunday like everybody else.",
+    "The rest: Brock Bowers is Questionable for FUCKINyourmomsmagicdick, but Klint Kubiak expects him to play, and that's the spoiler game Cavemanfsu can't lose (83 percent with a win, 1 with a loss). Kyle Pitts Sr. returned to practice Friday for PickensMyPukaHurts!, and ChuckJ10 swapped Jadarian Price for Emanuel Wilson. Josh Jacobs plays Sunday night for Slippery Balls, and Jakobi Meyers closes it out Monday night for JTWaddlesHisPurdyJohnson."
+   ]
+  },
   {
    "id": "fri14",
    "kicker": "Thursday Night",
@@ -104,18 +116,6 @@
     "The stakes are lopsided. FUCKINyourmomsmagicdick is 5‑8, eliminated, and playing for $25 in the losers bracket. Your Mom’s Magic Dick is 7‑6 and 83 percent to get in with a win, 1 percent with a loss. Spoiling it is the only thing tballsmccall has left to play for this season, and he's playing for it.",
     "On paper the name is writing a check the lineup can't cash. Your Mom’s Magic Dick is a 9.9-point live favorite and already has Aaron Jones Sr.'s 9.7 banked. FUCKINyourmomsmagicdick starts Sam Darnold, Jaxon Smith-Njigba and Brock Bowers, who was limited in practice again Thursday. It also swapped the Chargers defense for Philadelphia's, which hosts Indianapolis. Trey McBride is on bye for Cavemanfsu.",
     "If FUCKINyourmomsmagicdick wins, Cavemanfsu goes from 83 percent to 1, and the name is the most accurate thing anybody's written all season. If it loses, tballsmccall gets to keep the name and explain it."
-   ]
-  },
-  {
-   "id": "cuff14",
-   "kicker": "Waiver Watch",
-   "title": "The handcuff heist: Likely Cookin That Diaper stashes Jahmyr Gibbs's backup the week it plays Allen-tents & Purposes",
-   "dek": "Jahmyr Gibbs hasn't practiced Wednesday or Thursday. Sione Vaki is still on the Likely Cookin That Diaper bench, and DuvalTiliFall needs a win and a Rome Alone loss for the bye.",
-   "body": [
-    "Likely Cookin That Diaper is 9‑4 and clinched, but it only gets the bye with a win over Allen-tents & Purposes and a Rome Alone loss. It's an 18.9-point live dog after Hunter Henry's 7.3 on Thursday, and 17 percent for the bye in the sim.",
-    "Allen-tents & Purposes scores 142.7 a game, and Jahmyr Gibbs is a big reason why: 23.5 points in Week 13. He didn't practice Wednesday or Thursday. If he can't go, Detroit's carries go to Sione Vaki, and DuvalTiliFall picked him up Wednesday afternoon. Likely Cookin That Diaper has its own worry: Mike Evans didn't practice Thursday either.",
-    "Vaki isn't in the Likely Cookin That Diaper lineup. He's on the bench, and that's the point. RedDevil904 still has D'Andre Swift and Jonah Coleman, both starting, so this isn't a kill shot. It's a toll booth.",
-    "It's also the best move anybody made this week, including the guy who added a quarterback. RedDevil904 is locked into a bye either way. DuvalTiliFall is the one with something to play for, and it's acting like it."
    ]
   },
   {
@@ -340,7 +340,7 @@
    "own": "RedDevil904",
    "rec": "10‑3",
    "ap": "109‑34",
-   "take": "152.88 and six straight wins. The 1 seed is RedDevil904's in every sim; Week 14 is a tune-up."
+   "take": "152.88 and six straight wins. Jahmyr Gibbs practiced Friday and is Questionable; the 1 seed is RedDevil904's in every sim either way."
   },
   {
    "rk": 2,
@@ -358,7 +358,7 @@
    "own": "DuvalTiliFall",
    "rec": "9‑4",
    "ap": "86‑57",
-   "take": "Clinched, after a 32.76-point loss. 42 percent for the bye with a win over Allen-tents & Purposes, 2 without."
+   "take": "Clinched. Mike Evans is back at practice, Sione Vaki is on the bench, and the bye needs a win over Allen-tents & Purposes plus a Rome Alone loss."
   },
   {
    "rk": 4,
@@ -376,7 +376,7 @@
    "own": "Bill_Buttlicker",
    "rec": "8‑5",
    "ap": "75‑68",
-   "take": "Justin Jefferson 41.9 and a 31.70-point win. A 6.1-point favorite over Rome Alone with a playoff spot on it."
+   "take": "Trails Rome Alone 17.5 to 15.3 but a 10.9-point live favorite. In with a win, and the tight end practiced once."
   },
   {
    "rk": 6,
@@ -403,7 +403,7 @@
    "own": "ChuckJ10",
    "rec": "7‑6",
    "ap": "80‑63",
-   "take": "68.32 against Your Mom’s Magic Dick and no quarterback for Week 14. Still a favorite over Skatabooboo."
+   "take": "68.32 against Your Mom’s Magic Dick, then Bryce Young and Emanuel Wilson pickups. A 26.7-point favorite over Skatabooboo."
   },
   {
    "rk": 9,
@@ -439,7 +439,7 @@
    "own": "ClaytonBigsbi",
    "rec": "0‑13",
    "ap": "14‑129",
-   "take": "0‑13. Filled the empty slot Thursday and still projects 88.9, the lowest in the league."
+   "take": "0‑13. Projects 89.1, the lowest in the league, with Chris Godwin Jr. Questionable in the FLEX."
   }
  ],
  "teams": [
@@ -458,15 +458,14 @@
    ],
    "w7": "vs. Allen-tents & Purposes · Allen-tents & Purposes by 18.9 live, total 263.2, 73 percent",
    "inj": [
-    "Mike Evans (Questionable on Sleeper; did not practice Thursday)",
-    "Kyren Williams (Questionable on Sleeper; limited Thursday)",
+    "Mike Evans (Questionable on Sleeper; back at practice Friday)",
     "Lamar Jackson (IR)"
    ],
    "body": [
     "9‑4 through Week 13, 3rd in the standings, with 1,588.26 points and a 86‑57 all-play.",
     "Week 13: lost to Rome Alone 137.96 to 105.20. Keenan Allen 22.9, Drake London 22.8, Patrick Mahomes 13.2. Isaiah Likely had 18.7 on the bench.",
     "Thursday: nobody played. Trails 7.3 to 0.0 going into Sunday.",
-    "Up next: Allen-tents & Purposes as a 20.5-point dog. Added Sione Vaki, Jahmyr Gibbs's backup, on Wednesday. Clinched; the bye needs a win and a Rome Alone loss.",
+    "Up next: Allen-tents & Purposes as a 20.5-point dog, 18.9 live. Mike Evans returned to practice Friday. Sione Vaki, Jahmyr Gibbs's backup, is on the bench. Clinched; the bye needs a win and a Rome Alone loss.",
     "Clinching scenarios: Clinched a playoff spot. Clinches the bye with a win and a Rome Alone loss. With a win and a Rome Alone win, three teams are 10‑4 and Likely Cookin That Diaper trails Rome Alone by 63.56 in points for. A loss ends the bye chase unless Rome Alone also loses and Likely Cookin That Diaper makes up those 63.56 points."
    ]
   },
@@ -485,22 +484,20 @@
    ],
    "w7": "vs. Likely Cookin That Diaper · Allen-tents & Purposes by 18.9 live, total 263.2, 73 percent",
    "inj": [
-    "Jahmyr Gibbs (Questionable on Sleeper; did not practice Wednesday or Thursday)",
-    "D'Andre Swift (Questionable on Sleeper; limited Thursday)",
-    "Matthew Golden (Questionable on Sleeper; limited Thursday)",
-    "DeVonta Smith (Questionable on Sleeper; limited Thursday)",
+    "Ollie Gordon II (Doubtful on Sleeper; did not practice all week)",
     "Davante Adams (IR)",
+    "Dallas Goedert (Out on Sleeper; ruled out for Sunday)",
+    "D'Andre Swift (Questionable on Sleeper; limited all week)",
     "Jake Ferguson (Out on Sleeper)",
-    "Dallas Goedert (Questionable on Sleeper)",
-    "Parker Washington (Questionable on Sleeper)",
-    "Ollie Gordon II (Questionable on Sleeper)",
-    "Tank Dell (Questionable on Sleeper)"
+    "Jahmyr Gibbs (Questionable on Sleeper; limited Friday, said he ran at full speed)",
+    "Parker Washington (Questionable on Sleeper; limited Friday)",
+    "Tank Dell (Questionable on Sleeper; full practice Friday)"
    ],
    "body": [
     "10‑3 through Week 13, 1st in the standings, with 1,854.48 points and a 109‑34 all-play.",
     "Week 13: beat Skatabooboo 152.88 to 63.06. Matthew Golden 25.6, Jahmyr Gibbs 23.5, Josh Allen 22.68, Khalil Shakir 21.0, Seattle defense 13.0.",
     "Thursday: Hunter Henry 7.3. Leads 7.3 to 0.0.",
-    "Up next: Likely Cookin That Diaper as a 20.5-point favorite. Jahmyr Gibbs missed Wednesday practice, and DuvalTiliFall picked up his backup, Sione Vaki. The 1 seed in all 20,000 sims either way.",
+    "Up next: Likely Cookin That Diaper as a 20.5-point favorite, 18.9 live. Jahmyr Gibbs practiced Friday and is Questionable, D'Andre Swift too, and DuvalTiliFall has Sione Vaki on the bench. The 1 seed in all 20,000 sims either way.",
     "Clinching scenarios: Clinched a playoff spot and a bye. Clinches the 1 seed with a win. With a loss it's a points-for tiebreaker, and Allen-tents & Purposes leads both teams that could tie it by at least 202.66."
    ]
   },
@@ -519,15 +516,13 @@
    ],
    "w7": "vs. JTWaddlesHisPurdyJohnson · I Pulled My McCaff by 27.2 live, total 246.0, 81 percent",
    "inj": [
-    "Malik Nabers (Questionable on Sleeper; limited Thursday)",
-    "KC Concepcion Jr. (Questionable on Sleeper; limited Thursday)",
     "Alec Pierce (IR)"
    ],
    "body": [
     "7‑6 through Week 13, 5th in the standings, with 1,764.88 points and a 101‑42 all-play.",
     "Week 13: lost to YourMomsGivin’ Bijan’s 115.10 to 111.60. Christian McCaffrey 24.8, Kenneth Walker III 19.0, KC Concepcion Jr. 18.4. Jayden Daniels 0.4 before leaving with an ankle injury; Jordan Love 24.76 on the bench.",
     "Thursday: T.J. Hockenson scored 9.8 on the bench. Trails 11.0 to 0.0, with every starter still to play.",
-    "Up next: JTWaddlesHisPurdyJohnson as a 29.9-point favorite, the Blowie of the Week. In with a win, 2 percent with a loss.",
+    "Up next: JTWaddlesHisPurdyJohnson as a 29.9-point favorite, 27.2 live, the Blowie of the Week. In with a win, 2 percent with a loss.",
     "Clinching scenarios: In with a win; the only exception is a points-for tiebreaker it leads by 197.24. With a loss, it needs Your Mom’s Magic Dick and PickensMyPukaHurts! both to lose, and then it takes the last spot on points for, 70.26 ahead of YourMomsGivin’ Bijan’s."
    ]
   },
@@ -546,16 +541,15 @@
    ],
    "w7": "vs. Skatabooboo · PickensMyPukaHurts! by 26.7 live, total 203.5, 81 percent",
    "inj": [
-    "Quinshon Judkins (Questionable on Sleeper; did not practice Thursday)",
-    "Kyle Pitts Sr. (Questionable on Sleeper)",
-    "Jadarian Price (IR)",
+    "Quinshon Judkins (Out on Sleeper; did not practice all week)",
+    "Kyle Pitts Sr. (Questionable on Sleeper; back at practice Friday)",
     "Puka Nacua (IR)"
    ],
    "body": [
     "7‑6 through Week 13, 7th in the standings, with 1,559.82 points and a 80‑63 all-play.",
     "Week 13: lost to Your Mom’s Magic Dick 128.74 to 68.32. Josh Downs 16.6, Jacory Croskey-Merritt 11.9, Dak Prescott 8.82. Tyler Allgeier had 21.8 on the bench.",
     "Thursday: nobody played. Bryce Young starts Sunday against Skatabooboo.",
-    "Up next: Skatabooboo as a 34.3-point favorite. ChuckJ10 added Bryce Young on Wednesday, and Dak Prescott, George Pickens and Tyler Allgeier sit for the byes. 73 percent with a win, 1 percent with a loss.",
+    "Up next: Skatabooboo as a 26.7-point favorite with Bryce Young at quarterback. Kyle Pitts Sr. returned to practice Friday, and ChuckJ10 swapped Jadarian Price for Emanuel Wilson. 74 percent with a win, 1 percent with a loss.",
     "Clinching scenarios: Clinches with a win and a Your Mom’s Magic Dick loss. With a win and a Your Mom’s Magic Dick win, it's points for and PickensMyPukaHurts! starts at the bottom: 1.30 behind McCallyCockin(his butt) and 7.82 behind Your Mom’s Magic Dick. It's safe in that case only if JTWaddlesHisPurdyJohnson beats I Pulled My McCaff and takes the low spot. With a loss, it needs Your Mom’s Magic Dick to lose, I Pulled My McCaff to win, and to pass Your Mom’s Magic Dick on points for."
    ]
   },
@@ -574,14 +568,14 @@
    ],
    "w7": "vs. Rome Alone · McCallyCockin(his butt) by 10.9 live, total 236.5, 64 percent",
    "inj": [
-    "Darren Waller (Questionable on Sleeper; limited Thursday)",
-    "Bhayshul Tuten (Questionable on Sleeper; limited Thursday)"
+    "Bhayshul Tuten (Questionable on Sleeper; limited Friday; Jacksonville plays Monday)",
+    "Darren Waller (Questionable on Sleeper; one limited practice this week)"
    ],
    "body": [
     "8‑5 through Week 13, 4th in the standings, with 1,561.12 points and a 75‑68 all-play.",
     "Week 13: beat Slippery Balls 125.72 to 94.02. Justin Jefferson 41.9, RJ Harvey 17.6, Darren Waller 12.1, C.J. Stroud 11.82.",
     "Thursday: Justin Jefferson 15.3. Trails Rome Alone 17.5 to 15.3, a 10.9-point live favorite.",
-    "Up next: Rome Alone as a 6.1-point favorite with CeeDee Lamb on bye. In with a win; 71 percent with a loss.",
+    "Up next: Rome Alone, 10.9-point live favorite after Thursday. Darren Waller is Questionable. In with a win; 69 percent with a loss.",
     "Clinching scenarios: Clinches with a win. With a loss, still in unless Your Mom’s Magic Dick and PickensMyPukaHurts! both win. If they do and I Pulled My McCaff beats JTWaddlesHisPurdyJohnson, four teams finish 8‑6 for three spots and the lowest points for goes home: McCallyCockin(his butt) is 1.30 ahead of PickensMyPukaHurts! and 6.52 behind Your Mom’s Magic Dick. If JTWaddlesHisPurdyJohnson wins that game instead, it has the low points for (161.90 behind PickensMyPukaHurts!) and McCallyCockin(his butt) is in."
    ]
   },
@@ -600,14 +594,14 @@
    ],
    "w7": "vs. McCallyCockin(his butt) · McCallyCockin(his butt) by 10.9 live, total 236.5, 64 percent",
    "inj": [
-    "CeeDee Lamb (Questionable on Sleeper; Dallas on bye)",
-    "Colston Loveland (Out on Sleeper)"
+    "Colston Loveland (Out on Sleeper; ruled out for Sunday)",
+    "CeeDee Lamb (Questionable on Sleeper; Dallas on bye)"
    ],
    "body": [
     "9‑4 through Week 13, 2nd in the standings, with 1,651.82 points and a 84‑59 all-play.",
     "Week 13: beat Likely Cookin That Diaper 137.96 to 105.20. Rome Odunze 31.9, Caleb Williams 23.16, CeeDee Lamb 21.9, Bucky Irving 20.8.",
     "Thursday: Jordan Addison 10.0 and Rhamondre Stevenson 7.5; Jordan Mason scored 11.0 on the bench. Leads McCallyCockin(his butt) 17.5 to 15.3.",
-    "Up next: me, as a 6.1-point dog with CeeDee Lamb on bye. Marco_Polo filled the empty slot with Mack Hollins and added Cade Otton. Drake Maye is out for New England tonight. Clinched; the bye is Marco_Polo's with a win.",
+    "Up next: me, as a 10.9-point live dog with CeeDee Lamb on bye. Caleb Williams and Jameson Williams are off the injury list. Clinched; the bye is Marco_Polo's with a win.",
     "Clinching scenarios: Clinched a playoff spot. Clinches the bye with a win and an Allen-tents & Purposes win. Loses the bye with a loss and a Likely Cookin That Diaper win. Every other combination is a points-for tiebreaker with Likely Cookin That Diaper, and Rome Alone leads it by 63.56."
    ]
   },
@@ -626,11 +620,8 @@
    ],
    "w7": "vs. Slippery Balls · YourMomsGivin’ Bijan’s by 24.5 live, total 227.7, 79 percent",
    "inj": [
-    "Christian Watson (Questionable on Sleeper; limited Thursday)",
-    "Harold Fannin Jr. (Questionable on Sleeper; limited Thursday)",
-    "Javonte Williams (Questionable on Sleeper)",
-    "Deebo Samuel Sr. (Questionable on Sleeper)",
-    "Jerry Jeudy (Questionable on Sleeper)"
+    "Deebo Samuel Sr. (Questionable on Sleeper; limited Thursday and Friday)",
+    "Javonte Williams (Questionable on Sleeper; Dallas on bye)"
    ],
    "body": [
     "6‑7 through Week 13, 9th in the standings, with 1,694.62 points and a 88‑55 all-play.",
@@ -656,17 +647,17 @@
    ],
    "w7": "vs. I Pulled My McCaff · I Pulled My McCaff by 27.2 live, total 246.0, 81 percent",
    "inj": [
-    "Jakobi Meyers (Questionable on Sleeper; limited Thursday)",
-    "Rico Dowdle (Questionable on Sleeper)",
-    "Rashod Bateman (Questionable on Sleeper)",
-    "Tyrone Tracy Jr. (IR)",
+    "Tyrone Tracy Jr. (IR on Sleeper; listed Questionable by the Giants, and his coach expects him back Sunday)",
+    "Jakobi Meyers (Questionable on Sleeper; limited Friday; plays Monday night)",
+    "Rico Dowdle (Questionable on Sleeper; full practice Friday)",
+    "Rashod Bateman (Doubtful on Sleeper; did not practice all week)",
     "Brian Robinson Jr. (IR)"
    ],
    "body": [
     "7‑6 through Week 13, 8th in the standings, with 1,397.92 points and a 61‑82 all-play.",
     "Week 13: beat FUCKINyourmomsmagicdick 104.82 to 64.78. Brock Purdy 29.32, Zach Charbonnet 26.5, Jakobi Meyers 17.3. Kirk Cousins had 22.68 on the bench.",
     "Thursday: the Minnesota defense scored 11.0 and Kirk Cousins scored 4.54 on the bench. Leads 11.0 to 0.0.",
-    "Up next: I Pulled My McCaff as a 29.9-point dog. 35 percent with a win, out with a loss.",
+    "Up next: I Pulled My McCaff as a 27.2-point live dog. Jakobi Meyers was limited Friday and plays Monday night. 35 percent with a win, out with a loss.",
     "Clinching scenarios: Needs a win plus a loss by Your Mom’s Magic Dick or PickensMyPukaHurts!. If both of them win, JTWaddlesHisPurdyJohnson loses the points-for tiebreaker it trails by 161.90. A loss eliminates it in practice; it would need a 161.90-point points-for swing."
    ]
   },
@@ -689,14 +680,14 @@
    ],
    "w7": "vs. Your Mom’s Magic Dick · Your Mom’s Magic Dick by 9.9 live, total 222.1, 63 percent",
    "inj": [
-    "Brock Bowers (Questionable on Sleeper; limited Thursday)",
+    "Brock Bowers (Questionable on Sleeper; coach expects him to play)",
     "Drew Lock (IR)"
    ],
    "body": [
     "5‑8 through Week 13, 10th in the standings, with 1,330.96 points and a 44‑99 all-play.",
     "Week 13: lost to JTWaddlesHisPurdyJohnson 104.82 to 64.78. Ladd McConkey 17.2, Chase Brown 10.3, Sam Darnold 6.28. Bo Nix had 22.42 on the bench.",
     "Renamed FUCKINyourmomsmagicdick this week, before playing Your Mom’s Magic Dick. Trails 9.7 to 0.0.",
-    "Up next: Your Mom’s Magic Dick as a 10.8-point dog. Eliminated; playing spoiler.",
+    "Up next: Your Mom’s Magic Dick as a 9.9-point live dog. Brock Bowers is Questionable, but his coach expects him to play. Eliminated; playing spoiler.",
     "Clinching scenarios: Eliminated. Losers bracket."
    ]
   },
@@ -714,14 +705,13 @@
    ],
    "w7": "vs. FUCKINyourmomsmagicdick · Your Mom’s Magic Dick by 9.9 live, total 222.1, 63 percent",
    "inj": [
-    "TreVeyon Henderson (IR)",
-    "Denzel Boston (Questionable on Sleeper)"
+    "TreVeyon Henderson (IR)"
    ],
    "body": [
     "7‑6 through Week 13, 6th in the standings, with 1,567.64 points and a 79‑64 all-play.",
     "Week 13: beat PickensMyPukaHurts! 128.74 to 68.32. Carnell Tate 31.7 (the FLEX payout), Ja'Marr Chase 29.2, Aaron Jones Sr. 16.8.",
     "Thursday: Aaron Jones Sr. 9.7. Leads FUCKINyourmomsmagicdick 9.7 to 0.0.",
-    "Up next: FUCKINyourmomsmagicdick as a 10.8-point favorite with Trey McBride on bye. 85 percent with a win, 1 with a loss.",
+    "Up next: FUCKINyourmomsmagicdick as a 9.9-point live favorite with Trey McBride on bye. 83 percent with a win, 1 with a loss.",
     "Clinching scenarios: Clinches with a win and a PickensMyPukaHurts! loss. With a win and a PickensMyPukaHurts! win, it goes to points for: Your Mom’s Magic Dick is 6.52 ahead of McCallyCockin(his butt) and 7.82 ahead of PickensMyPukaHurts!, and if JTWaddlesHisPurdyJohnson beats I Pulled My McCaff, JTWaddlesHisPurdyJohnson is the team that comes up short. With a loss, it needs PickensMyPukaHurts! to lose, I Pulled My McCaff to beat JTWaddlesHisPurdyJohnson, and to finish ahead of PickensMyPukaHurts! and YourMomsGivin’ Bijan’s on points for (the YourMomsGivin’ Bijan’s side leads by 126.98 if it wins)."
    ]
   },
@@ -741,14 +731,14 @@
    ],
    "w7": "vs. YourMomsGivin’ Bijan’s · YourMomsGivin’ Bijan’s by 24.5 live, total 227.7, 79 percent",
    "inj": [
-    "Josh Jacobs (Questionable on Sleeper; limited Thursday)",
+    "Josh Jacobs (Questionable on Sleeper; plays Sunday night vs. Buffalo)",
     "Dontayvion Wicks (IR)"
    ],
    "body": [
     "3‑10 through Week 13, 11th in the standings, with 1,264.96 points and a 37‑106 all-play.",
     "Week 13: lost to McCallyCockin(his butt) 125.72 to 94.02. Saquon Barkley 24.8, Jared Goff 15.32, DeMario Douglas 12.6.",
     "Thursday: DeMario Douglas (8.1) and Romeo Doubs (9.4) scored on the bench. Tee Higgins was a full participant in practice.",
-    "Up next: YourMomsGivin’ Bijan’s as a 24.5-point dog. Eliminated.",
+    "Up next: YourMomsGivin’ Bijan’s as a 24.5-point dog. Josh Jacobs is Questionable for Sunday night. Eliminated.",
     "Clinching scenarios: Eliminated. Losers bracket."
    ]
   },
@@ -767,15 +757,14 @@
    ],
    "w7": "vs. PickensMyPukaHurts! · PickensMyPukaHurts! by 26.7 live, total 203.5, 81 percent",
    "inj": [
-    "Cam Skattebo (Questionable on Sleeper; limited Thursday)",
-    "Chris Godwin Jr. (Questionable on Sleeper)",
-    "Jeremiyah Love (IR)"
+    "Jeremiyah Love (IR)",
+    "Chris Godwin Jr. (Questionable on Sleeper; practiced Friday)"
    ],
    "body": [
     "0‑13 through Week 13, 12th in the standings, with 1,085.54 points and a 14‑129 all-play.",
     "Week 13: lost to Allen-tents & Purposes 152.88 to 63.06, the low score of the week. AJ Barner 16.6, Trevor Lawrence 10.56, Treylon Burks 9.6.",
     "Thursday: filled the empty receiver slot with Xavier Restrepo and added Quentin Johnston. Projects 88.9, the lowest in the league.",
-    "Up next: PickensMyPukaHurts! as a 34.3-point dog, with an empty receiver slot as of Thursday morning and Xavier Worthy and Xavier Restrepo on the bench. Last chance at a win in 2026.",
+    "Up next: PickensMyPukaHurts! as a 26.7-point dog. Projects 89.1, the lowest in the league. Last chance at a win in 2026.",
     "Clinching scenarios: Eliminated. Losers bracket."
    ]
   }
@@ -790,8 +779,8 @@
    "t": "tballsmccall is said to have spent more time on the FUCKINyourmomsmagicdick rename than on every lineup this season combined, and is now lobbying for team names to count toward points for."
   },
   {
-   "src": "Sources say",
-   "t": "Marco_Polo has reportedly asked the NFL to move Dallas's bye to Week 15, and was told the schedule was set in May and also that Marco_Polo isn't in the NFL."
+   "src": "Developing",
+   "t": "ChuckJ10 reportedly picked up Emanuel Wilson only after confirming nobody else in the league could pick him out of a lineup, and is calling it a stealth roster."
   },
   {
    "src": "I'm told",
@@ -807,11 +796,11 @@
   },
   {
    "src": "Per league sources",
-   "t": "RedDevil904 has reportedly stopped checking scores on Sunday and now just asks the trophy how it's feeling."
+   "t": "RedDevil904 is said to have set two alarms for the Sunday inactives, one for each Questionable running back, and plans to sleep through both because the 1 seed is basically locked."
   },
   {
    "src": "Sources say",
-   "t": "Bill_Buttlicker has reportedly watched the last 30 seconds of Vikings-Patriots 14 times and still can't explain how 19 total points took three and a half hours."
+   "t": "Bill_Buttlicker has reportedly stared at the 17.5-to-15.3 scoreboard for so long on Saturday morning that Sleeper asked whether he was still there."
   }
  ],
  "trades": [
@@ -860,7 +849,7 @@
    "bget": [
     "Samaje Perine"
    ],
-   "why": "Bhayshul Tuten is listed Out and I started Samaje Perine for 5.7. Hing1eMcCring13berry has a backup back scoring 11.7 on the bench.",
+   "why": "Bhayshul Tuten was limited again Friday and Jacksonville doesn't play until Monday night, and I started Samaje Perine for 5.7 last week. Hing1eMcCring13berry has a backup back scoring 11.7 on the bench.",
    "tag": "Fair"
   },
   {
@@ -919,16 +908,16 @@
  "hotseat": {
   "trying": [
    [
-    "Rome Alone",
-    "Marco_Polo benched the guy who scored the touchdown. Jordan Mason had 11.0 on the Rome Alone bench Thursday, and Rhamondre Stevenson started for 7.5."
+    "Allen-tents & Purposes",
+    "RedDevil904 has two Questionable running backs in one lineup. Jahmyr Gibbs practiced once, limited, and D'Andre Swift was limited all week, and both start against Likely Cookin That Diaper."
    ],
    [
-    "Allen-tents & Purposes",
-    "Jahmyr Gibbs is 0 for 2 at practice this week. He's still in RedDevil904's lineup, and his backup is still on the Likely Cookin That Diaper bench."
+    "McCallyCockin(his butt)",
+    "I'm starting a tight end who practiced once this week. Darren Waller is Questionable and in my lineup against Rome Alone with a playoff spot on the line, so if this goes wrong, it's on me."
    ],
    [
     "Skatabooboo",
-    "ClaytonBigsbi filled the empty slot, then added Quentin Johnston during the Thursday game. Skatabooboo projects 88.9, the lowest in the league, and can number six is in play."
+    "Skatabooboo still projects 89.1, the lowest in the league. Chris Godwin Jr. is Questionable in the FLEX, and ClaytonBigsbi is one bad Sunday from can number six."
    ]
   ],
   "gfy": [
@@ -942,7 +931,7 @@
    ],
    [
     "Likely Cookin That Diaper",
-    "Still holding the handcuff. Gibbs has missed two practices, and DuvalTiliFall has Sione Vaki on the bench three days before playing Allen-tents & Purposes."
+    "DuvalTiliFall made the smartest move of the week even if it never pays off. Sione Vaki is on the bench as insurance, Mike Evans is back at practice, and Likely Cookin That Diaper is still alive for the bye."
    ]
   ]
  },
@@ -953,7 +942,7 @@
    "spread": "-18.9",
    "total": "263.2",
    "prob": 73,
-   "note": "Pregame: Allen-tents & Purposes by 20.5, on season averages of 142.7 to 122.2. Hunter Henry scored 7.3 Thursday, 1.6 under his projection, so it's 18.9 live. Jahmyr Gibbs didn't practice Wednesday or Thursday; no nudge until Friday's report. Mike Evans didn't practice Thursday for Likely Cookin That Diaper. Allen-tents & Purposes clinches the 1 seed with a win; Likely Cookin That Diaper needs this one and a Rome Alone loss for the bye."
+   "note": "Pregame: Allen-tents & Purposes by 20.5, on season averages of 142.7 to 122.2. Hunter Henry scored 7.3 Thursday, 1.6 under his projection, so it's 18.9 live. Jahmyr Gibbs practiced Friday (limited) and D'Andre Swift is Questionable; Mike Evans returned to practice Friday. Everybody is trending toward playing, so no nudge. Allen-tents & Purposes clinches the 1 seed with a win; Likely Cookin That Diaper needs this one and a Rome Alone loss for the bye."
   },
   {
    "fav": "McCallyCockin(his butt)",
@@ -961,7 +950,7 @@
    "spread": "-10.9",
    "total": "236.5",
    "prob": 64,
-   "note": "Pregame: McCallyCockin(his butt) by 6.1 (CeeDee Lamb on bye). Live: Rome Alone leads 17.5 to 15.3. Justin Jefferson scored 2.94 under his projection; Rhamondre Stevenson's 7.5 left Rome Alone 7.67 under, and Jordan Mason's 11.0 sat on the bench. That's McCallyCockin(his butt) by 10.9 with eight starters left on each side. Win and I'm in; Rome Alone gets the bye with a win."
+   "note": "Pregame: McCallyCockin(his butt) by 6.1 (CeeDee Lamb on bye). Live: Rome Alone leads 17.5 to 15.3. Justin Jefferson scored 2.94 under his projection; Rhamondre Stevenson's 7.5 left Rome Alone 7.67 under, and Jordan Mason's 11.0 sat on the bench. That's McCallyCockin(his butt) by 10.9 with eight starters left on each side. Caleb Williams and Jameson Williams are off the injury list; Darren Waller is Questionable. Win and I'm in; Rome Alone gets the bye with a win."
   },
   {
    "fav": "I Pulled My McCaff",
@@ -969,7 +958,7 @@
    "spread": "-27.2",
    "total": "246.0",
    "prob": 81,
-   "note": "Pregame: I Pulled My McCaff by 29.9 (135.8 to 107.5 a game, Ryan Flournoy on the Dallas bye). The Minnesota defense scored 11.0 Thursday, 2.66 over its projection, so JTWaddlesHisPurdyJohnson leads 11.0 to 0.0 and the line is 27.2. Jordan Love starts over Jayden Daniels, who was a full participant Thursday. In with a win."
+   "note": "Pregame: I Pulled My McCaff by 29.9 (135.8 to 107.5 a game, Ryan Flournoy on the Dallas bye). The Minnesota defense scored 11.0 Thursday, 2.66 over its projection, so JTWaddlesHisPurdyJohnson leads 11.0 to 0.0 and the line is 27.2. Jordan Love starts. Jakobi Meyers was limited again Friday and plays Monday night. In with a win for Hing1eMcCring13berry."
   },
   {
    "fav": "Your Mom’s Magic Dick",
@@ -977,7 +966,7 @@
    "spread": "-9.9",
    "total": "222.1",
    "prob": 63,
-   "note": "Pregame: Your Mom’s Magic Dick by 10.8 (120.6 to 102.4, minus 7.4 for Trey McBride's bye). Aaron Jones Sr. scored 9.7 Thursday, 0.92 under his projection. Brock Bowers was limited again Thursday. Cavemanfsu is 83 percent with a win and 1 percent with a loss, against a team tballsmccall just renamed after him."
+   "note": "Pregame: Your Mom’s Magic Dick by 10.8 (120.6 to 102.4, minus 7.4 for Trey McBride's bye). Aaron Jones Sr. scored 9.7 Thursday, 0.92 under his projection. Brock Bowers is Questionable, but Raiders coach Klint Kubiak expects him to play, so no nudge. Cavemanfsu is 83 percent with a win and 1 percent with a loss."
   },
   {
    "fav": "YourMomsGivin’ Bijan’s",
@@ -985,7 +974,7 @@
    "spread": "-24.5",
    "total": "227.7",
    "prob": 79,
-   "note": "YourMomsGivin’ Bijan’s averages 130.4 to 97.3, but Javonte Williams (17.9 a game) is on the Dallas bye, an 8.6-point nudge. Tee Higgins was a full participant Thursday for Slippery Balls, and DeMario Douglas (8.1) and Romeo Doubs (9.4) scored Thursday on its bench. Nothing on the line: Slippery Balls is eliminated and YourMomsGivin’ Bijan’s is 2 percent."
+   "note": "YourMomsGivin’ Bijan’s averages 130.4 to 97.3, but Javonte Williams (17.9 a game) is on the Dallas bye, an 8.6-point nudge. Josh Jacobs is Questionable for Slippery Balls and plays Sunday night against Buffalo. Nothing on the line: Slippery Balls is eliminated and YourMomsGivin’ Bijan’s is 2 percent."
   },
   {
    "fav": "PickensMyPukaHurts!",
@@ -993,7 +982,7 @@
    "spread": "-26.7",
    "total": "203.5",
    "prob": 81,
-   "note": "PickensMyPukaHurts! averages 120.0 to 83.5. Bryce Young replaced Dak Prescott, so the bye nudge for Prescott, George Pickens and Tyler Allgeier is 9.8. Skatabooboo filled its empty slot with Xavier Restrepo, which removes the 7.6-point nudge: 36.5 − 9.8 = 26.7. Lowest total on the board, and PickensMyPukaHurts! is 74 percent with a win, 1 percent with a loss."
+   "note": "PickensMyPukaHurts! averages 120.0 to 83.5. Bryce Young replaced Dak Prescott, so the bye nudge for Prescott, George Pickens and Tyler Allgeier is 9.8, and Skatabooboo's filled receiver slot takes away another 7.6: 26.7. Kyle Pitts Sr. returned to practice Friday; Chris Godwin Jr. is Questionable for Skatabooboo. PickensMyPukaHurts! is 74 percent with a win, 1 percent with a loss."
   }
  ],
  "sources": [
@@ -1030,7 +1019,7 @@
    "https://www.espn.com/nfl/scoreboard/_/week/14/year/2026/seasontype/2"
   ],
   [
-   "NFL injury report, Thursday practice participation (ESPN)",
+   "NFL injury report, Friday final designations (ESPN)",
    "https://www.espn.com/nfl/injuries"
   ],
   [
@@ -1074,17 +1063,17 @@
  ],
  "columns": [
   {
-   "id": "cc-mouththu14",
+   "id": "cc-mouthsat14",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "DuvalTiliFall stole a man's handcuff in broad daylight, and I've never respected anything more",
-   "dek": "Sione Vaki went to Likely Cookin That Diaper on Wednesday afternoon. Jahmyr Gibbs plays for the other team on Sunday.",
+   "title": "Rome Alone leads me by 2.2 points, and I have to stare at it for 72 hours",
+   "dek": "Thursday night gave Marco_Polo the lead. Friday and Saturday gave me nothing to do but look at it.",
    "body": [
-    "Let me walk you through Wednesday. Jahmyr Gibbs sits out practice with a low-ankle sprain. Dan Campbell says day-to-day. And at 4:03 in the afternoon, DuvalTiliFall quietly adds Sione Vaki, Gibbs's backup, to the bench of the one team playing Allen-tents & Purposes this week.",
-    "RedDevil904 has won six straight. Allen-tents & Purposes has scored 202.66 more points than anybody. It has a bye locked up. And it still got its pocket picked by a team named Likely Cookin That Diaper.",
-    "Meanwhile ClaytonBigsbi made four moves on Wednesday, cut Courtland Sutton and Tutu Atwell, and then left a receiver slot empty. That's not a lineup. That's a crime scene with the tape still up.",
-    "I'm hearing Drake London has grown very fond of DuvalTiliFall since the handcuff move and wants it known around the Likely Cookin That Diaper locker room that he finally feels protected. Word is he's asked for a matching jacket.",
-    "A 20.5-point dog or not, Likely Cookin That Diaper just showed us how to play for a bye. Everybody else is setting lineups. DuvalTiliFall IS SETTING TRAPS!"
+    "There are no games Friday. There are no games Saturday. There is a scoreboard that says Rome Alone 17.5, McCallyCockin(his butt) 15.3, and it will say that until 1:00 Sunday afternoon.",
+    "I know the math. I'm a 10.9-point live favorite. Rome Alone has 91.8 projected to come and I have 96.2. Marco_Polo left Jordan Mason's 11.0 on the bench and still leads, and the man scores 127.1 a game with the biggest standard deviation in the league, 32.4. Rome Odunze scored 31.9 last week. The math doesn't make me feel better. It just gives me more numbers to look at.",
+    "And here's the part I don't love. Win and I'm in at 100 percent. Lose and I'm 69 percent, which means I'd be sitting on Monday night rooting for PickensMyPukaHurts! and Your Mom’s Magic Dick to stumble so my points for holds up. That's not a playoff race. That's a hostage situation.",
+    "I'm hearing Rome Odunze has started treating Rome Alone as his own personal fan club and wants Marco_Polo to make the team name permanent, in writing. Word is he's already picked out a font.",
+    "So here's my plan for Saturday. I'm not touching the lineup. I'm not refreshing the injury report. I'm going outside. And when I come back in, it will still be 17.5 to 15.3, BECAUSE NOBODY PLAYS UNTIL SUNDAY!"
    ],
    "rumor": true
   },
@@ -1104,18 +1093,19 @@
    "rumor": true
   },
   {
-   "id": "cc-dalethu14",
+   "id": "cc-dalesat14",
    "by": "dale",
    "kicker": "Strategy",
-   "title": "Six Thursday-night lineup rules for the last week of the regular season",
-   "dek": "Minnesota at New England kicks off tonight. I've prepared. Mostly by reading other people's lineups.",
+   "title": "Seven rules for the dead weekend before the final regular-season Sunday",
+   "dek": "No football Friday. No football Saturday. Plenty of time to make decisions. I made several.",
    "body": [
-    "1. Drake Maye is out for New England. If you start Hunter Henry, Rhamondre Stevenson or Mack Hollins, this is the moment to start believing in other quarterbacks. Any quarterback. Believe in all of them.",
-    "2. Skatabooboo: you have an empty receiver slot and Xavier Worthy and Xavier Restrepo on the bench. Start neither. Two Xaviers in one lineup creates an imbalance. One Xavier is too few. Zero Xaviers is the only stable number.",
-    "3. PickensMyPukaHurts!: you added Bryce Young. Now start Dak Prescott too, as a backup. You never know.",
-    "Sources say Justin Jefferson has been spotted studying the McCallyCockin(his butt) standings page and wants Bill_Buttlicker to know he's comfortable carrying a playoff team on a Thursday. I'm told he'd prefer the team name be shorter.",
-    "4. Allen-tents & Purposes: Jahmyr Gibbs missed Wednesday practice and his backup is gone. Pick up a different Lion. Pick up all of them. Detroit has 53 players and you have bench spots.",
-    "5. Everybody playing for a seed: set your lineup before 8:15 tonight. 6. Then change it back on Sunday morning. Confidence is a renewable resource."
+    "1. Jahmyr Gibbs practiced Friday. RedDevil904, the correct response is to bench him and start Sione Vaki, whom you do not have. Commitment to a player you don't own is the purest form of strategy.",
+    "2. DuvalTiliFall: you have Vaki on the bench. Start him over Mike Evans. Evans was back at practice Friday, which tells me he's comfortable, and comfortable receivers don't score.",
+    "3. ChuckJ10 added Emanuel Wilson on Friday. Start him at quarterback. Bryce Young can't play quarterback for you if he's busy being Bryce Young.",
+    "Word around the league is Emanuel Wilson already loves ChuckJ10 and has asked to be introduced to the rest of the PickensMyPukaHurts! locker room before Sunday. Sources say he's disappointed that he'll start the week on the bench and wants a vibe where new guys get a welcome lap.",
+    "4. Marco_Polo: Jordan Mason scored 11.0 on your bench Thursday. He has already played. Put him in the lineup now anyway, as a statement.",
+    "5. Bill_Buttlicker, Darren Waller is Questionable. Start two tight ends. If one of them plays, you're covered. If both play, you've invented a new position.",
+    "6. ClaytonBigsbi: Skatabooboo projects 89.1. Project higher. 7. Everybody else: set your lineup on Saturday, change it on Sunday morning, then change it back at 12:59. Three lineups means three chances to be right."
    ],
    "rumor": true
   },
@@ -1629,7 +1619,7 @@
    "score": "63.06",
    "t": "ClaytonBigsbi, that's can number five. Skatabooboo scored 63.06, the lowest score of Week 13 and the third-lowest in league history, in an 89.82-point loss to Allen-tents & Purposes. Shotgun it, film it, and post the video in the league chat."
   },
-  "next": "Week 14 watch: Skatabooboo projects for 88.9 on Sleeper after ClaytonBigsbi put Xavier Restrepo in the empty receiver slot, and can number six is in play. PickensMyPukaHurts! (105.2) and FUCKINyourmomsmagicdick (106.3) are the next-lowest projections. Rome Alone has 17.5 banked with 91.2 projected to come.",
+  "next": "Week 14 watch: Skatabooboo projects 89.1 on Sleeper, the lowest in the league, and can number six is in play. PickensMyPukaHurts! (105.1) and FUCKINyourmomsmagicdick (106.4) are next. Rome Alone has 17.5 banked with 91.8 projected to come, for 109.3.",
   "wall": {
    "title": "The Curt Kobains",
    "sub": "Every week's lowest score this season. One row, one can.",
@@ -1738,7 +1728,7 @@
    "odds": 100,
    "bye": 100,
    "seed": "1.0",
-   "take": "Clinched a bye. A win clinches the 1 seed; a loss leaves it to points for, where it leads by 202.66. Gibbs hasn't practiced all week, and it doesn't matter much."
+   "take": "Clinched a bye. A win clinches the 1 seed; a loss leaves it to points for, where it leads by 202.66. Gibbs practiced Friday and is Questionable."
   },
   {
    "team": "Rome Alone",
@@ -1760,7 +1750,7 @@
    "odds": 100,
    "bye": 17,
    "seed": "2.9",
-   "take": "Clinched. Bye needs a win and a Rome Alone loss. 17 percent, and holding Jahmyr Gibbs's backup."
+   "take": "Clinched. Bye needs a win and a Rome Alone loss: 17 percent. Mike Evans is back at practice and Sione Vaki is on the bench."
   },
   {
    "team": "McCallyCockin(his butt)",
@@ -1793,7 +1783,7 @@
    "odds": 66,
    "bye": 0,
    "seed": "5.5",
-   "take": "74 percent with a win, 1 with a loss. Plays the lowest-projected team in the league with Bryce Young at quarterback."
+   "take": "74 percent with a win, 1 with a loss. Plays the lowest-projected team in the league with Bryce Young at quarterback and Emanuel Wilson on the bench."
   },
   {
    "team": "Your Mom’s Magic Dick",
@@ -1862,7 +1852,7 @@
    "take": "Eliminated. Tee Higgins is back at full practice for a team with nothing to play for."
   }
  ],
- "projnote": "20,000 simulated finishes of Week 14 on the real Sleeper schedule, ranked by wins, then points for. Each team keeps its Thursday-night points and draws the rest from its own Weeks 1–13 average and standard deviation, scaled to the share of its Sleeper projection still to play. Data runs through Thursday night of Week 14; the sim ignores byes and injuries (the lines don't).",
+ "projnote": "20,000 simulated finishes of Week 14 on the real Sleeper schedule, ranked by wins, then points for. Each team keeps its Thursday-night points and draws the rest from its own Weeks 1–13 average and standard deviation, scaled to the share of its Sleeper projection still to play. Data runs through Thursday night of Week 14 (no games Friday or Saturday); the sim ignores byes and injuries (the lines don't).",
  "picks": {
   "week": 14,
   "review": {
@@ -1906,7 +1896,7 @@
      "The pick: McCallyCockin(his butt) by 6.1, 58 percent. I'm picking myself, and for the first time this season the math is on my side. If Rome Odunze scores 31.9 again, I'll be writing a very different column on Tuesday."
     ],
     "status": "live",
-    "result": "Rome Alone leads 17.5 to 15.3 after Thursday. McCallyCockin(his butt) needs 6.1 more than that on Sunday, and it's 10.9 live."
+    "result": "Rome Alone leads 17.5 to 15.3 after Thursday, with no games Friday or Saturday. It's McCallyCockin(his butt) by 10.9 live going into Sunday."
    },
    {
     "id": "pick-shit",
