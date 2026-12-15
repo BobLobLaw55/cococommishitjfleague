@@ -1,5 +1,5 @@
 {
- "updated": "Tuesday, Dec 15, 2026 · 7:00 AM ET",
+ "updated": "Tuesday, Dec 15, 2026 · 7:05 AM ET",
  "week": 15,
  "ticker": [
   [
@@ -41,8 +41,8 @@
  ],
  "wire": [
   {
-   "t": "The bracket is set from the final Week 14 standings: Allen-tents & Purposes and Rome Alone have byes, Likely Cookin That Diaper plays JTWaddlesHisPurdyJohnson and McCallyCockin(his butt) plays PickensMyPukaHurts! in Week 15. Sleeper's bracket endpoint still shows the Week 13 standings (McCallyCockin(his butt) vs. I Pulled My McCaff and Your Mom’s Magic Dick vs. Likely Cookin That Diaper) because it hasn't processed Week 14 yet, so this site uses the seeds computed from the final scores until Sleeper catches up.",
-   "src": "Sleeper winners bracket and Week 14 matchups",
+   "t": "Sleeper's bracket now matches the final Week 14 standings: Allen-tents & Purposes and Rome Alone have byes, Likely Cookin That Diaper plays JTWaddlesHisPurdyJohnson and McCallyCockin(his butt) plays PickensMyPukaHurts! in Week 15. Overnight the winners bracket endpoint still showed the Week 13 seeds; it has since processed Week 14, and the losers bracket also lines up, with I Pulled My McCaff vs. FUCKINyourmomsmagicdick, YourMomsGivin’ Bijan’s vs. Your Mom’s Magic Dick, and byes for Slippery Balls and Skatabooboo.",
+   "src": "Sleeper winners and losers brackets",
    "url": "https://api.sleeper.app/v1/league/1340145739841425408/winners_bracket"
   },
   {
@@ -83,15 +83,15 @@
  ],
  "stories": [
   {
-   "id": "tue15",
+   "id": "tue15b",
    "kicker": "Week 14 Final",
-   "title": "Brenton Strange catches nothing, Rome Alone takes the bye, and Skatabooboo owes can number six at 58.70",
-   "dek": "One target, 0.0 points, and the bracket fell into place: Allen-tents & Purposes and Rome Alone sit, Likely Cookin That Diaper gets JTWaddlesHisPurdyJohnson, and McCallyCockin(his butt) vs. PickensMyPukaHurts! is a 0.3-point coin flip. Picks went 1‑2.",
+   "title": "Sleeper makes it official: Brenton Strange's 0.0 gave Rome Alone the bye, and Skatabooboo owes can number six at 58.70",
+   "dek": "The bracket endpoint caught up overnight and matches the computed seeds: Allen-tents & Purposes and Rome Alone sit, Likely Cookin That Diaper gets JTWaddlesHisPurdyJohnson, and McCallyCockin(his butt) vs. PickensMyPukaHurts! is a 0.3-point coin flip. Week 14 picks went 1‑2.",
    "body": [
     "Monday night came down to one Jacksonville tight end, and he got one target. Brenton Strange scored 0.0, Rome Alone beat McCallyCockin(his butt) 124.98 to 115.36, and Marco_Polo finished 10‑4 with the 2 seed. Allen-tents & Purposes, Rome Alone and Likely Cookin That Diaper all finished 10‑4; RedDevil904 takes the 1 seed on points for (1,972.22) and Marco_Polo the bye by 47.22 points over DuvalTiliFall. It's Marco_Polo's fourth straight win.",
     "Bill_Buttlicker has nobody to blame but Bill_Buttlicker. He started Stefon Diggs (8.8) at FLEX and left DJ Moore's 20.0 on the bench. That's 11.2 points in a 9.62-point loss. Play Moore and McCallyCockin(his butt) wins, Rome Alone is 9‑5, and Likely Cookin That Diaper has the bye. The commish's seed doesn't change either way: McCallyCockin(his butt) is the 4 seed and plays PickensMyPukaHurts!.",
     "The rest of Week 14: Likely Cookin That Diaper beat the 1 seed 141.32 to 117.74 as a 20.5-point dog behind James Cook III (26.7), Drake London (26.6) and Tony Pollard (24.8). JTWaddlesHisPurdyJohnson beat I Pulled My McCaff 152.98 to 123.28 as a 29.9-point dog, with Chris Olave at 27.6 and Jakobi Meyers at 23.8 on Monday night, and took the 6 seed. FUCKINyourmomsmagicdick knocked out Your Mom’s Magic Dick 149.36 to 100.38 on Jaxon Smith-Njigba's 43.1. YourMomsGivin’ Bijan’s beat Slippery Balls 153.64 to 118.74, and PickensMyPukaHurts! beat Skatabooboo 112.88 to 58.70, the blowout of the week at 54.18.",
-    "The shotgun: ClaytonBigsbi, can number six. Skatabooboo scored 58.70, the second-lowest score in league history, with 53.10 on the bench, including Quentin Johnston's 25.6. Shotgun it and post the video in the league chat. Picks went 1‑2: the Shit Show hit and the other two died on Strange and Olave. Week 15 lines and picks are up, and Sleeper's bracket page will look wrong until it processes Week 14."
+    "The shotgun: ClaytonBigsbi, can number six. Skatabooboo scored 58.70, the second-lowest score in league history, with 53.10 on the bench, including Quentin Johnston's 25.6. Shotgun it and post the video in the league chat. Picks went 1‑2: the Shit Show hit and the other two died on Strange and Olave. Week 15 lines and picks are up, and as of this morning Sleeper's bracket page shows the same matchups this site does."
    ]
   },
   {
@@ -1045,34 +1045,33 @@
    "rumor": true
   },
   {
-   "id": "cc-tretue15",
+   "id": "cc-tretue15b",
    "by": "tre",
    "kicker": "Opinion",
-   "title": "Round 1 film: grading McCallyCockin(his butt) and PickensMyPukaHurts!",
-   "dek": "Two 8‑6 teams. 0.27 points a game apart. One of them has George Pickens back.",
+   "title": "Round 1 film: grading Likely Cookin That Diaper and JTWaddlesHisPurdyJohnson",
+   "dek": "The 3‑6 game. An 11.8-point line. One team just beat the 1 seed, the other just beat a 29.9-point spread.",
    "body": [
-    "I graded both Week 14 lineups. Here's the tape.",
-    "McCallyCockin(his butt): C. Quarterback C.J. Stroud, 13.26. Not enough. Receivers Amon-Ra St. Brown 25.2 and Justin Jefferson 15.3. Fine. FLEX Stefon Diggs 8.8 with DJ Moore at 20.0 on the bench. That's a missed tackle in the open field. Tight end 0.0. You lose games like that.",
-    "PickensMyPukaHurts!: B. Bryce Young, 29.18, picked up that week. That's preparation. Zay Flowers 19.8, Jalen Coker 17.0. Derrick Henry 8.6, Kyle Pitts Sr. 6.8 and the Denver defense 1.0 kept it from an A. They played without George Pickens and Dak Prescott and scored 112.88. Now both are back.",
-    "Word around the PickensMyPukaHurts! locker room is that Derrick Henry wants more say in the team's music, and that he's tired of ChuckJ10 playing the same pregame playlist since Week 1. I'm told Zay Flowers has sided with Henry. Locker rooms split over less.",
-    "The line says McCallyCockin(his butt) by 0.3. The tape says PickensMyPukaHurts! has more ceiling. Steadiness wins in December only if you play your best guys. Bill_Buttlicker hasn't shown me that yet."
+    "Second reel. The 3 seed against the 6 seed. Here's the tape from Week 14.",
+    "Likely Cookin That Diaper: A{H}minus. 141.32 against the 1 seed. James Cook III 26.7, Drake London 26.6, Tony Pollard 24.8, Travis Kelce 23.0. That's a ground game and a seam route. Deductions: Mike Evans 2.8 and Patrick Mahomes 13.92. Both are listed Questionable on Sleeper this week. Isaiah Likely put 19.6 on the bench. DuvalTiliFall left points on the sideline and still won by 23.58.",
+    "JTWaddlesHisPurdyJohnson: A. 152.98, its best score of the season. Chris Olave 27.6, Jakobi Meyers 23.8, Jonathan Taylor 23.5, Brock Purdy 19.48. Weak spots: Jaylen Waddle 9.7 and Dalton Schultz 6.1, with Juwan Johnson's 13.0 on the bench. GeorigaGoocher beat a 29.9-point spread. That's not luck. That's a gap that opened and somebody ran through it.",
+    "Word around the JTWaddlesHisPurdyJohnson facility is that Jaylen Waddle has asked GeorigaGoocher to take his name off the team. I'm told he feels he's carrying the branding and not the targets, and that Chris Olave has offered to take the spot. GeorigaGoocher is reportedly unwilling to reprint the jerseys.",
+    "Grades even out. The averages don't: 123.54 to 110.78. JTWaddlesHisPurdyJohnson also has the bigger swing, a standard deviation of 26.17 to 21.31. That means it can win this. It usually won't. Likely Cookin That Diaper by 11.8."
    ],
    "rumor": true
   },
   {
-   "id": "cc-daletue15",
+   "id": "cc-daletue15b",
    "by": "dale",
    "kicker": "Strategy",
-   "title": "Oliver Klozoff's five-step plan for winning a fantasy playoff game",
-   "dek": "Klozoff has never won one. He has, however, read about them.",
+   "title": "Oliver Klozoff's guide to winning the losers bracket, which is basically the playoffs",
+   "dek": "Six teams. No money on the line beyond Week 14's $25. Klozoff has a plan for every one of them.",
    "body": [
-    "Round 1 is here, and four teams need a plan. Here's mine.",
-    "1. Bench your best player. Bill_Buttlicker benched DJ Moore's 20.0 in Week 14, and McCallyCockin(his butt) still made the playoffs. That's a proven system.",
-    "2. Trust the bye. Allen-tents & Purposes lost to a 20.5-point underdog and got a week off anyway. If you're in the 3‑6 game, simply ask to be the 1 seed.",
-    "3. Never start a tight end. Brenton Strange scored 0.0. Travis Kelce scored 23.0. Tight ends are a coin flip, and coin flips are for the 4‑5 game.",
-    "4. Pick up a backup quarterback the week of the game. ChuckJ10 did it with Bryce Young and got 29.18. Do it every week, with every quarterback, until you have twelve.",
-    "I have it on good authority that Jaxon Smith-Njigba has asked tballsmccall for a trade to anyone still alive. He scored 43.1 in Week 14, and sources say he's been told the losers bracket is basically the playoffs. He doesn't believe it.",
-    "5. If all else fails, rename your team after your opponent. It worked for FUCKINyourmomsmagicdick. Results may vary."
+    "The losers bracket starts Sunday, and nobody is giving it the coverage it deserves. I will.",
+    "1. Play the hot hand on the bench. tballsmccall had Chase Brown's 21.0, Bo Nix's 17.16 and Xavier Hutchinson's 16.7 on the FUCKINyourmomsmagicdick bench in Week 14 and still won 149.36 to 100.38. Imagine what that team could do if it started the bench and benched the starters. I have. It's beautiful.",
+    "2. Bet against yourself. I Pulled My McCaff is a 29.1-point favorite over FUCKINyourmomsmagicdick, the biggest line on the board. Hing1eMcCring13berry was also a 29.9-point favorite last week and lost by 29.70. The pattern is clear: big favorites lose by exactly the spread. Plan around it.",
+    "3. Treat the bye as a win. Slippery Balls and Skatabooboo are off this week. That's the first week all season Skatabooboo can't lose. Build on it.",
+    "I have it on good authority that Bijan Robinson has asked YourMomsDildo to stop putting his name in the team name, because Your Mom’s Magic Dick keeps getting his mail. Sources say Cavemanfsu has been signing for it.",
+    "4. Know your rivalry. YourMomsGivin’ Bijan’s and Your Mom’s Magic Dick both finished 7{H}7, and Your Mom’s Magic Dick won the Week 8 meeting 157.98 to 138.30. YourMomsGivin’ Bijan’s is still an 11.9-point favorite. My advice is to start whoever has more Moms in the team name. That's a tie. Flip a coin, then flip it again."
    ],
    "rumor": true
   },
