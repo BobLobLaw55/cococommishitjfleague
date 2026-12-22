@@ -711,6 +711,13 @@ h1,h3,.hl{overflow-wrap:anywhere}
 .wn-next{display:block;margin-top:22px;padding:18px;border-radius:8px;background:#ff4f9a;color:#14060d;text-decoration:none}
 .wn-next small{display:block;font-weight:600}.wn-next b{font-family:var(--display);font-weight:600;font-size:23px;line-height:1.1}
 .wn-next .mgr,.wn-next .tmn{color:inherit;font-weight:inherit}
+#app > .legend{align-items:center}
+.share{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid #ff4f9a;border-radius:99px;background:#2a1020;color:#f6eef2;font:600 14px/1.2 var(--body);cursor:pointer}
+.share svg{width:18px;height:18px;fill:none;stroke:#ff7ab3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.share:hover,.share:focus-visible{background:#4a1035;outline:none;box-shadow:0 0 0 2px #ff4f9a66}
+.share-end{text-align:center;padding:26px 0 4px}
+.toast{position:fixed;z-index:70;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:12px 18px;border-radius:10px;background:#5fe3a8;color:#0c1a13;font:600 14.5px/1.35 var(--body);text-align:center}
+.toast:empty{display:none}
 .tabbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(12,6,9,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #3a2133;padding:6px max(6px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px));width:auto;gap:0}
 .tabbar .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:4px 0!important;border:0;background:none!important;box-shadow:none!important;color:#a48d9b;font:500 11.5px/1.1 var(--body)!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tabbar .tab::before{display:none!important}
@@ -761,7 +768,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
 
 <main class="wrap" id="app">
   <p class="stamp" id="stamp">Warming up…</p>
-  <div class="legend"><span><i style="background:#1e3a8a"></i>Team</span><span><i style="background:var(--red)"></i>Manager</span></div>
+  <div class="legend"><span><i style="background:#1e3a8a"></i>Team</span><span><i style="background:var(--red)"></i>Manager</span><button class="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v8h14v-8"/></svg><span>Share</span></button></div>
 
   <section class="page" id="p-home"></section>
   <section class="page" id="p-recap" hidden></section>
@@ -784,6 +791,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
   <section class="page" id="p-dynasty" hidden></section>
   <section class="page" id="p-bracket" hidden></section>
   <section class="page" id="p-where" hidden></section>
+  <div class="share-end"><button class="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v8h14v-8"/></svg><span>Share this with the league</span></button></div>
 </main>
 
 <footer><div class="wrap"><span class="src-bro">Sources: <a href="sources.html">trust me bro</a></span><span>Is This Just Foreplay · Is This Just Fantasy on Sleeper</span><span>Rumors are made up. Stats are real. Lines are for entertainment.</span></div></footer>
@@ -1234,6 +1242,30 @@ fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);add
     if(e.key==="Tab"){var i=links.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();links[links.length-1].focus();}else if(!e.shiftKey&&i===links.length-1){e.preventDefault();links[0].focus();}}});
   tabs.forEach(function(t){if(t.tagName==="A") t.addEventListener("click",function(){show(false);if(t.getAttribute("href")===(location.hash||"#home")) window.scrollTo({top:0});});});
   window.addEventListener("hashchange",function(){show(false);sync();});sync();
+})();
+</script>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+  var toast=document.getElementById("toast"),timer;
+  function title(){
+    var h=location.hash.slice(1),el=null;
+    if(!h||h==="home") return "Is This Just Foreplay";
+    if(h.indexOf("team-")===0) el=document.querySelector("#rk-"+CSS.escape(h.slice(5))+" .rk-t b");
+    var pg=document.querySelector(".page:not([hidden])");
+    if(h==="bracket") return "The Playoff Edition";
+    if(pg&&pg.id==="p-home") return "Is This Just Foreplay";
+    el=el||(pg&&(pg.querySelector("h1")||pg.querySelector("h2")));
+    return el?el.textContent.replace(/\*$/,"").trim():"Is This Just Foreplay";}
+  function oldCopy(t){var a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.cssText="position:fixed;top:0;opacity:0";document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand("copy");}catch(e){}a.remove();return ok;}
+  function say(t){toast.textContent=t;clearTimeout(timer);timer=setTimeout(function(){toast.textContent="";},2600);}
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".share");if(!b) return;
+    var t=title()+"\n"+location.origin+location.pathname+location.hash;
+    var done=function(){say("Copied. Paste it in the league chat.");};
+    var fail=function(){if(oldCopy(t)){b.focus();done();}else window.prompt("Copy this and send it to the league:",t.replace("\n"," "));};
+    if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done,fail);else fail();
+  });
 })();
 </script>
 </body>
