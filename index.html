@@ -889,10 +889,10 @@ h1,h3,.hl{overflow-wrap:anywhere}
   }
   function home(){
     var s=D.stories, lead=s[0], rest=s.slice(1);
-    var h=topBoxes()+'<div class="sec top-sec">'+head("Top Stories")+'<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+'<a class="hl" href="#story-'+lead.id+'">'+esc(lead.title)+'</a></h1><p class="dek">'+esc(lead.dek)+'</p><div class="byl"><span>By the Foreplay news desk</span><span>'+mins(lead)+'</span></div><a class="cta" href="#story-'+lead.id+'">Read the full story</a></article><aside class="tsl"><h3 class="tsl-h">More top stories</h3>'+rest.map(function(x){return '<a class="tsr" href="#story-'+x.id+'"><span class="tsk">'+esc(x.kicker)+'</span><b>'+esc(x.title)+'</b><span class="tsr-go" aria-hidden="true">&rarr;</span></a>';}).join("")+'</aside></div></div>';
+    var h=(window.FPGames?FPGames.tease():'')+topBoxes()+'<div class="sec top-sec">'+head("Top Stories")+'<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+'<a class="hl" href="#story-'+lead.id+'">'+esc(lead.title)+'</a></h1><p class="dek">'+esc(lead.dek)+'</p><div class="byl"><span>By the Foreplay news desk</span><span>'+mins(lead)+'</span></div><a class="cta" href="#story-'+lead.id+'">Read the full story</a></article><aside class="tsl"><h3 class="tsl-h">More top stories</h3>'+rest.map(function(x){return '<a class="tsr" href="#story-'+x.id+'"><span class="tsk">'+esc(x.kicker)+'</span><b>'+esc(x.title)+'</b><span class="tsr-go" aria-hidden="true">&rarr;</span></a>';}).join("")+'</aside></div></div>';
     var HS=D.hotseat||{trying:[],gfy:[]};var first=function(t){return (t||"").split(/(?<=[.!?])\s+/)[0];};
     h+=pickBlocks();
-    if(D.week>=15) h+=whereTease();
+    if(D.week>=15) h+=whereTease(true);
     h+='<div class="sec">'+headL("The Hot Seat","Who needs to start trying, and who can go fuck themselves.","#rumors","All of it")+'<div class="hot2"><div><h3 class="hs-t">Start Trying</h3><ol class="hs">'+HS.trying.map(function(x){return '<li><b>'+tlink(x[0])+'</b><span>'+esc(first(x[1]))+'</span></li>';}).join("")+'</ol></div><div><h3 class="hs-g">Go Fuck Yourself</h3><ol class="hs">'+HS.gfy.map(function(x){return '<li><b>'+tlink(x[0])+'</b><span>'+esc(first(x[1]))+'</span></li>';}).join("")+'</ol></div></div></div>';
     h+='<div class="sec">'+matchCar();
     h+='<div class="uw"><div class="uw-h"><h3>The Underwire</h3><span>Quick hits that affect your lineup</span></div><ul>'+D.wire.slice(0,6).map(function(w){var t=(w.t||"").split(/(?<=[.!?])\s+/)[0];return '<li><p>'+esc(t)+'</p></li>';}).join("")+'</ul></div></div>';
@@ -1177,8 +1177,8 @@ h1,h3,.hl{overflow-wrap:anywhere}
   function liveOdds(){return alive(bracket()).map(function(u){return {own:u,team:teamOf(u),p:champPct(u)};}).sort(function(a,b){return (b.p||0)-(a.p||0);});}
   function whereList(){var A=alive(bracket());return (PO.where||[]).filter(function(x){return A.indexOf(x.own)<0&&teamOf(x.own);});}
   function whereCard(x){return '<a class="wn" href="#where-'+x.key+'"><span class="wn-l">Last seen</span><p class="wn-s">'+esc(x.seen)+'</p><h3>'+esc(x.title)+'</h3><span class="wn-o"><b class="tmn">'+esc(teamOf(x.own))+'</b></span></a>';}
-  function whereTease(){var L=whereList();if(!L.length) return "";
-    return '<div class="sec">'+headL("Where Are They Now?","The eliminated. The disgraced. The nude.","#where","All "+L.length)+'<div class="wns">'+L.slice(0,3).map(whereCard).join("")+'</div>'+(window.FPGames?FPGames.tease():'')+'</div>';}
+  function whereTease(noGames){var L=whereList();if(!L.length) return "";
+    return '<div class="sec">'+headL("Where Are They Now?","The eliminated. The disgraced. The nude.","#where","All "+L.length)+'<div class="wns">'+L.slice(0,3).map(whereCard).join("")+'</div>'+(window.FPGames&&!noGames?FPGames.tease():'')+'</div>';}
   function nextGame(own){var B=bracket(),out="";[B.w,B.l].forEach(function(S){S.r.forEach(function(r){r.forEach(function(g){if(g.a&&g.b&&g.state!=="final"&&(g.a.own===own||g.b.own===own)&&!out) out=g.label+", Week "+g.w+", against "+(g.a.own===own?g.b.team:g.a.team);});});});return out||"Nothing. It's over.";}
   function wherePage(k){
     var L=whereList(), i=-1;L.forEach(function(x,j){if(x.key===k)i=j;});
