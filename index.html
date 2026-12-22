@@ -656,7 +656,6 @@ a[href^="#team-"]:hover{text-decoration:underline!important}
 body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 .src-bro a{color:#ff7ab3;font-weight:600;display:inline-block;padding:6px 0}
 h1,h3,.hl{overflow-wrap:anywhere}
-#app > .legend{padding-top:14px}
 .pe .dek{margin:0 0 6px;font-size:15px}
 .uw li p{margin:0}
 .pe{margin-top:22px;padding:22px 20px 18px;border:1px solid #3a2133;border-radius:8px;background:radial-gradient(120% 130% at 100% 0%,#4a1035 0%,#1a0d16 62%)}
@@ -711,11 +710,12 @@ h1,h3,.hl{overflow-wrap:anywhere}
 .wn-next{display:block;margin-top:22px;padding:18px;border-radius:8px;background:#ff4f9a;color:#14060d;text-decoration:none}
 .wn-next small{display:block;font-weight:600}.wn-next b{font-family:var(--display);font-weight:600;font-size:23px;line-height:1.1}
 .wn-next .mgr,.wn-next .tmn{color:inherit;font-weight:inherit}
-#app > .legend{align-items:center}
+.share-top{text-align:right;padding-top:14px}
 .share{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid #ff4f9a;border-radius:99px;background:#2a1020;color:#f6eef2;font:600 14px/1.2 var(--body);cursor:pointer}
 .share svg{width:18px;height:18px;fill:none;stroke:#ff7ab3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .share:hover,.share:focus-visible{background:#4a1035;outline:none;box-shadow:0 0 0 2px #ff4f9a66}
 .share-end{text-align:center;padding:26px 0 4px}
+.run a{color:inherit;text-decoration:none}.run a:hover b,.run a:focus-visible b{text-decoration:underline}
 .toast{position:fixed;z-index:70;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:12px 18px;border-radius:10px;background:#5fe3a8;color:#0c1a13;font:600 14.5px/1.35 var(--body);text-align:center}
 .toast:empty{display:none}
 .tabbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(12,6,9,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #3a2133;padding:6px max(6px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px));width:auto;gap:0}
@@ -762,13 +762,13 @@ h1,h3,.hl{overflow-wrap:anywhere}
     </a>
   </div>
 </header>
-<div class="ticker" aria-label="This week's matchups and win probabilities">
-  <div class="wrap"><span class="tag" id="tickTag">Final</span><div class="track"><div class="run" id="run"></div></div></div>
+<div class="ticker" aria-label="League headlines and numbers">
+  <div class="wrap"><span class="tag" id="tickTag">Breaking</span><div class="track"><div class="run" id="run"></div></div></div>
 </div>
 
 <main class="wrap" id="app">
   <p class="stamp" id="stamp">Warming up…</p>
-  <div class="legend"><span><i style="background:#1e3a8a"></i>Team</span><span><i style="background:var(--red)"></i>Manager</span><button class="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v8h14v-8"/></svg><span>Share</span></button></div>
+  <div class="share-top"><button class="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v8h14v-8"/></svg><span>Share</span></button></div>
 
   <section class="page" id="p-home"></section>
   <section class="page" id="p-recap" hidden></section>
@@ -1176,19 +1176,51 @@ h1,h3,.hl{overflow-wrap:anywhere}
     if(view==="home"||view==="bracket") setTimeout(startFx,0); else stopFx();
     if(openKey){var dt=document.getElementById("rk-"+openKey);if(dt){dt.open=true;setTimeout(function(){dt.scrollIntoView({block:"start"});},30);}}
   }
+  /* Top bar: one strip at a time, a headline between each set of numbers */
+  function ticker(){
+    var tr=document.querySelector(".ticker .track"),rn=document.getElementById("run"),tag=document.getElementById("tickTag"),wk=D.week-1,sets=[],turn=0,x=0,t0=null,hold=0;
+    var still=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var item=function(b,rest){return '<span><b>'+esc(b)+'</b> · '+esc(rest)+'</span>';};
+    var news=D.stories.map(function(s){return ["Breaking",'<span><a href="#story-'+esc(s.id)+'"><b>'+esc(s.title)+'</b></a></span>'];});
+    if(D.ticker&&D.ticker.length) sets.push(["Finals",D.ticker.map(function(t){return item(t[0]+" "+t[1],t[2]+" "+t[3]);}).join("")]);
+    if(D.shotgun&&D.shotgun.last) sets.push(["Owes a can",item(D.shotgun.last.u,D.shotgun.last.team+" scored "+D.shotgun.last.score+" in Week "+D.shotgun.last.w)]);
+    function next(){
+      var i=turn>>1, e=turn%2===0||!sets.length?news[i%news.length]:sets[i%sets.length];turn++;
+      tag.textContent=e[0];rn.innerHTML=e[1];x=0;hold=0;tr.scrollLeft=0;}
+    function tick(t){
+      var dt=t0===null?0:Math.min(t-t0,100);t0=t;hold+=dt;
+      var over=rn.scrollWidth-tr.clientWidth;
+      if(over<=0||still){tr.scrollLeft=0;if(still) tr.style.overflowX="auto";if(hold>(still?12000:5000)) next();}
+      else if(hold>1400&&!(tr.parentNode.matches(":hover")||tr.contains(document.activeElement))){
+        if(x<over){x=Math.min(x+dt*0.075,over);tr.scrollLeft=Math.round(x);if(x>=over) hold=1401;}
+        else if(hold>3200) next();}
+      requestAnimationFrame(tick);}
+    next();requestAnimationFrame(tick);
+    /* player numbers come from Sleeper, so they change every week on their own */
+    var J=function(u){return fetch(u).then(function(r){if(!r.ok) throw 0;return r.json();});},own={};
+    Object.keys(RID).forEach(function(u){own[RID[u]]=u;});
+    J("https://api.sleeper.app/v1/league/1340145739841425408/matchups/"+wk).then(function(M){
+      var st=[],bn=[];
+      M.forEach(function(m){(m.starters||[]).forEach(function(p,i){if(p!=="0") st.push({p:p,s:m.starters_points[i],u:own[m.roster_id]});});
+        (m.players||[]).forEach(function(p){if(m.starters.indexOf(p)<0) bn.push({p:p,s:(m.players_points||{})[p]||0,u:own[m.roster_id]});});});
+      st.sort(function(a,b){return b.s-a.s;});bn.sort(function(a,b){return b.s-a.s;});
+      if(!st.length||!(st[0].s>0)) return;
+      var top=st.slice(0,10),bad=st.slice(-18).reverse(),left=bn.slice(0,8),ids={};
+      top.concat(bad,left).forEach(function(e){ids[e.p]=null;});
+      return Promise.all(Object.keys(ids).map(function(id){return J("https://api.sleeper.com/players/nfl/"+encodeURIComponent(id)).then(function(p){ids[id]=p;}).catch(function(){});})).then(function(){
+        var name=function(e){var p=ids[e.p];return p.position==="DEF"?p.last_name+" defense":p.first_name+" "+p.last_name;};
+        var ok=function(e){return ids[e.p]&&ids[e.p].last_name;};
+        /* nobody gets roasted for a player who got hurt */
+        bad=bad.filter(function(e){return ok(e)&&!/^(Out|IR|Doubtful|PUP)$/.test(ids[e.p].injury_status||"");}).slice(0,8);
+        var strip=function(L,num){return L.filter(ok).map(function(e,i){return item((num?(i+1)+". ":"")+name(e)+" "+(+e.s.toFixed(2)),e.u);}).join("");};
+        sets.unshift(["Top 10 · Wk "+wk,strip(top,true)],["Worst starts · Wk "+wk,strip(bad)],["Left on the bench",strip(left)]);
+        sets=sets.filter(function(z){return z[1];});});
+    }).catch(function(){});
+  }
   function boot(data){
     D=data;
     document.getElementById("stamp").hidden=true;
-    var items;
-    if(D.lines&&D.lines.length&&D.lines[0].prob!=null){
-      document.getElementById("tickTag").textContent="Wk "+D.week+" · Win Prob";
-      items=D.lines.map(function(l){return '<span><b>'+esc(l.fav)+' '+l.prob+'%</b> vs '+esc(l.dog)+' '+(100-l.prob)+'% · '+(l.spread==="PK"?"Pick&#39;em":esc(l.spread))+'</span>';}).join("");
-    } else {
-      document.getElementById("tickTag").textContent="Wk "+(D.week-1)+" Final";
-      items=D.ticker.map(function(t){return '<span><b>'+esc(t[0])+' '+esc(t[1])+'</b> · '+esc(t[2])+' '+esc(t[3])+'</span>';}).join("");
-    }
-    document.getElementById("run").innerHTML=items+items;
-    (function(){var tr=document.querySelector(".ticker .track"),rn=document.getElementById("run"),x=0,t0=null;if(!tr||!rn||!window.requestAnimationFrame)return;function tick(t){if(t0!==null){x+=Math.min(t-t0,100)*0.045;var half=rn.scrollWidth/2;if(half>0&&x>=half)x-=half;tr.scrollLeft=Math.round(x);}t0=t;requestAnimationFrame(tick);}requestAnimationFrame(tick);})();
+    ticker();
     route();
     if(D.week>=15) loadLive();
   }
