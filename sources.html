@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#120a10">
+<title>Trust me bro</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#120a10;color:#f6eef2;font:15px/1.55 Inter,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 16px 60px}
+h1,h2{font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:44px;color:#ff4f9a;margin:18px 0 6px}
+h2{font-size:24px;margin:34px 0 4px;padding-bottom:8px;border-bottom:2px solid #ff4f9a}
+p{color:#d9c6d1;margin:0}
+ul{list-style:none;margin:0;padding:0}
+li{border-bottom:1px solid #3a2133}
+li a{display:block;padding:14px 0;color:#f6eef2;text-decoration:none;overflow-wrap:anywhere}
+li a:hover,li a:focus-visible{color:#ff7ab3}
+li small{display:block;color:#ffb238;margin-top:3px}
+.back{color:#ffb238;text-decoration:none;font-weight:600;display:inline-block;padding:8px 0}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">&larr; Back to Foreplay</a>
+<h1>Fine. Here.</h1>
+<p>You didn't trust me, bro. These are the actual sources.</p>
+<h2>Everything we checked</h2><ul id="s"><li><a>Loading…</a></li></ul>
+<h2>Story by story</h2><ul id="w"></ul>
+</main>
+<script>
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  const row=(ul,href,text,sub)=>{const li=document.createElement("li"),a=document.createElement("a");
+    if(/^https:\/\//.test(href)){a.href=href;a.target="_blank";a.rel="noopener";}
+    a.textContent=text;if(sub){const s=document.createElement("small");s.textContent=sub;a.append(s);}li.append(a);ul.append(li);};
+  const s=document.getElementById("s"),w=document.getElementById("w");s.textContent="";
+  (d.sources||[]).forEach(x=>row(s,x[1],x[0]));
+  (d.wire||[]).forEach(x=>row(w,x.url,x.t,x.src));
+}).catch(()=>{document.getElementById("s").textContent="The sources didn't load. Refresh to try again.";});
+</script>
+</body>
+</html>
