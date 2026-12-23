@@ -1160,25 +1160,29 @@ h1,h3,.hl{overflow-wrap:anywhere}
     var now=LIVE.week||D.week;
     var pts=function(w,t){var L=LIVE.scores[w],F=PO.scores[w];var v=L&&L[t.id]!=null?L[t.id]:(F?F[t.id]:null);return v==null?null:+v;};
     var game=function(api,m,w,label,a,b,ha,hb){
-      var g={m:m,w:w,label:label,a:a,b:b,ha:ha,hb:hb,win:null,lose:null,state:"up",tie:false};
+      var g={m:m,w:w,label:label,a:a,b:b,ha:ha,hb:hb,win:null,lose:null,adv:null,out:null,state:"up",tie:false};
       if(!a||!b) return g;
       g.pa=pts(w,a);g.pb=pts(w,b);
       var set=api&&api.filter(function(x){return x.m===m;})[0];
       if(now>w&&g.pa!=null&&g.pb!=null&&g.pa+g.pb>0){
         g.state="final";g.tie=g.pa===g.pb;
         var aw=g.tie?a.seed<b.seed:g.pa>g.pb;
-        if(set&&set.w) aw=set.w===a.id;
         g.win=aw?a:b;g.lose=aw?b:a;
+        /* adv moves on, out drops: in the losers bracket the loser moves on. Sleeper has the last word once it posts. */
+        var up=set&&set.w?set.w===a.id:aw!==toilet;
+        g.adv=up?a:b;g.out=up?b:a;
+        if(set&&set.w){g.win=toilet?g.out:g.adv;g.lose=toilet?g.adv:g.out;}
       } else if(now===w&&(g.pa||g.pb)) g.state="live";
       return g;};
-    var side=function(api,q,n){ /* q: [bye A, bye B, game 1 seeds, game 2 seeds]; bye A gets the game 1 winner */
-      var s=bySeed, W=function(g){return g.win;}, L=function(g){return g.lose;};
+    var toilet=false;
+    var side=function(api,q,n,bowl){ toilet=bowl; /* q: [bye A, bye B, game 1 seeds, game 2 seeds]; bye A gets whoever game 1 sends on */
+      var s=bySeed, W=function(g){return g.adv;}, L=function(g){return g.out;};
       var g1=game(api,1,15,"First round",s(q[2]),s(q[3])), g2=game(api,2,15,"First round",s(q[4]),s(q[5]));
-      var g3=game(api,3,16,"Semifinal",s(q[0]),W(g1),"","Winner of "+q[2]+" vs. "+q[3]), g4=game(api,4,16,"Semifinal",s(q[1]),W(g2),"","Winner of "+q[4]+" vs. "+q[5]);
-      var g5=game(api,5,16,n[2],L(g1),L(g2),"First-round loser","First-round loser");
-      var g6=game(api,6,17,n[0],W(g3),W(g4),"Semifinal winner","Semifinal winner"), g7=game(api,7,17,n[1],L(g3),L(g4),"Semifinal loser","Semifinal loser");
+      var g3=game(api,3,16,"Semifinal",s(q[0]),W(g1),"",(bowl?"Loser of ":"Winner of ")+q[2]+" vs. "+q[3]), g4=game(api,4,16,"Semifinal",s(q[1]),W(g2),"",(bowl?"Loser of ":"Winner of ")+q[4]+" vs. "+q[5]);
+      var g5=game(api,5,16,n[2],L(g1),L(g2),bowl?"First-round winner":"First-round loser",bowl?"First-round winner":"First-round loser");
+      var g6=game(api,6,17,n[0],W(g3),W(g4),bowl?"Semifinal loser":"Semifinal winner",bowl?"Semifinal loser":"Semifinal winner"), g7=game(api,7,17,n[1],L(g3),L(g4),bowl?"Semifinal winner":"Semifinal loser",bowl?"Semifinal winner":"Semifinal loser");
       return {byes:[s(q[0]),s(q[1])],r:[[g1,g2],[g3,g4,g5],[g6,g7]]};};
-    return {w:side(LIVE.wb,[1,2,4,5,3,6],["Championship","3rd-place game","5th-place game"]),l:side(LIVE.lb,[12,11,8,9,7,10],["7th-place game","9th-place game","11th-place game"])};
+    return {w:side(LIVE.wb,[1,2,4,5,3,6],["Championship","3rd-place game","5th-place game"],false),l:side(LIVE.lb,[12,11,8,9,7,10],["Last-place game","9th-place game","7th-place game"],true)};
   }
   function alive(B){var out={};[1,2,3,4,5,6].forEach(function(n){out[bySeed(n).own]=1;});
     B.w.r[0].concat(B.w.r[1].slice(0,2),B.w.r[2].slice(0,1)).forEach(function(g){if(g.lose) delete out[g.lose.own];});
@@ -1198,7 +1202,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
     var A=liveOdds();
     return '<div class="pe"><p class="pe-k">The Playoff Edition</p><h1>'+(A.length>1?A.length+" teams left. One trophy.":"It\'s over. Somebody won.")+'</h1><p class="dek">Odds to win the title</p>'+oddsRows(A)+'</div>'+
       '<div class="sec">'+head("Winners Bracket","Seeds 1 through 6. One gets the trophy.")+bracketSide(B.w,["First round","Semifinals","Finals"])+'</div>'+
-      '<div class="sec">'+head("Losers Bracket","Seeds 7 through 12. Winners advance, losers sink.")+bracketSide(B.l,["First round","Semifinals","Finals"])+'</div>'+pickBlocks()+whereTease();}
+      '<div class="sec">'+head("Losers Bracket","Seeds 7 through 12. Win and you\'re off the hook. Lose and you keep sinking.")+bracketSide(B.l,["First round","Semifinals","Finals"])+'</div>'+pickBlocks()+whereTease();}
   var champPct=function(own){var p=(D.projections||[]).filter(function(x){return x.own===own;})[0];var m=p&&/([\d.]+) percent (?:for|to win) the title/.exec(p.take);return m?parseFloat(m[1]):null;};
   function oddsRows(list){return '<div class="to">'+list.map(function(x){return '<a class="to-r" href="#team-'+teamKey(x.team)+'"><span class="to-t"><b class="tmn">'+esc(x.team)+'</b><small class="mgr">'+esc(x.own)+'</small></span><b class="to-n">'+(x.p==null?"In":x.p.toFixed(1)+"%")+'</b><span class="to-b"><i style="width:'+(x.p||0)+'%"></i></span></a>';}).join("")+'</div>';}
   function liveOdds(){return alive(bracket()).map(function(u){return {own:u,team:teamOf(u),p:champPct(u)};}).sort(function(a,b){return (b.p||0)-(a.p||0);});}
