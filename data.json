@@ -1,5 +1,5 @@
 {
- "updated": "Tuesday, Dec 29, 2026 · 7:07 AM ET",
+ "updated": "Wednesday, Dec 30, 2026 · 7:06 AM ET",
  "week": 17,
  "ticker": [
   [
@@ -41,93 +41,93 @@
  ],
  "wire": [
   {
-   "t": "Jahmyr Gibbs has a hip contusion, and Dan Campbell says the Lions will see where he's at. He went back in after treatment Monday night and finished with 24.4. Sleeper has him questionable for Sunday at Chicago, and he's the biggest name in RedDevil904's championship lineup.",
+   "t": "Jahmyr Gibbs says he has a bone bruise on his hip and expects to play Sunday at Chicago. He's still questionable on Sleeper. He averages 29.2 in 14 starts for RedDevil904, so that's most of the ballgame.",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/gibbs-says-he-has-bone-bruise-will-play-week-17"
+  },
+  {
+   "t": "CeeDee Lamb is still in the concussion protocol, and Marco_Polo has him on the bench for now. Jerry Jones said Tuesday that Lamb looked well and passed his initial tests, but he hasn't been cleared. The Cowboys host the Giants on Sunday.",
+   "src": "Athlon Sports",
+   "url": "https://athlonsports.com/nfl/dallas-cowboys/jerry-jones-provides-encouraging-ceedee-lamb-injury-update-ahead-of-giants-matchup"
+  },
+  {
+   "t": "Shootyeah spent the last $43 in the budget on Audric Estimé ($18), Denzel Boston ($18) and the Kansas City defense ($7). All three are starting in the last-place game. Estimé scored 21.3 and 23.7 the last two weeks.",
+   "src": "Sleeper transactions",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/17"
+  },
+  {
+   "t": "Chase Brown (ankle) was a full participant again Tuesday, and Samaje Perine (knee) was limited again. Zac Taylor is calling Brown day-to-day for Thursday. Brown's on the tballsmccall bench and Perine's in Bill_Buttlicker's lineup.",
+   "src": "A to Z Sports",
+   "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-tuesday-injury-report-vs-ravens-nfl-week-17-dalton-risner-chase-brown/"
+  },
+  {
+   "t": "Kyle Monangai is expected to miss two to four weeks with a knee injury, and he's still in tballsmccall's starting lineup. It should mean more work for D'Andre Swift, who starts for RedDevil904.",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/fowler-monangai-knee-to-miss-2-4-weeks"
+  },
+  {
+   "t": "Marco_Polo picked up Savion Williams and the Las Vegas defense for $0 each. Williams had six catches, 105 yards and a touchdown for Green Bay in Week 16. The Detroit defense and Josh Williams were dropped.",
+   "src": "Sleeper transactions",
+   "url": "https://api.sleeper.app/v1/league/1340145739841425408/transactions/17"
+  },
+  {
+   "t": "Zach Charbonnet could practice this week, and Sleeper moved him from out to questionable. He's still in the concussion protocol. GeorigaGoocher has him in the lineup for the 3rd-place game.",
    "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-dan-campbell-gives-early-063309525.html"
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-zach-charbonnet-josh-jobe-202532358.html"
   },
   {
-   "t": "CeeDee Lamb is in the concussion protocol and has to clear it to play Sunday against the Giants. He's in Marco_Polo's championship lineup right now. Marco_Polo has $1 in waiver money.",
-   "src": "SI",
-   "url": "https://www.si.com/nfl/cowboys/onsi/ceedee-lamb-injury-update-concussion-protocol-nfl-week-17"
-  },
-  {
-   "t": "The championship is Allen-tents & Purposes against Rome Alone. Sleeper hasn't advanced its bracket yet this morning, so the Week 17 matchups here come from the final Week 16 scores.",
-   "src": "Sleeper bracket",
-   "url": "https://api.sleeper.app/v1/league/1340145739841425408/winners_bracket"
-  },
-  {
-   "t": "The Bengals and Ravens play Thursday, so six Week 17 starters lock on New Year's Eve. That's Joe Burrow and Ja'Marr Chase for Cavemanfsu, Tee Higgins for Shootyeah, Samaje Perine for Bill_Buttlicker, and Justice Hill and the Cincinnati defense for tballsmccall.",
-   "src": "Sleeper schedule",
-   "url": "https://api.sleeper.com/schedule/nfl/regular/2026"
-  },
-  {
-   "t": "Chase Brown (ankle) was listed as a full participant on Monday's estimated report, and Samaje Perine (knee) was limited. Brown's on the tballsmccall bench. Perine just scored 31.6 for Bill_Buttlicker, so that backfield matters to two teams.",
-   "src": "Bengals.com",
-   "url": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
-  },
-  {
-   "t": "Amon-Ra St. Brown played Monday night and had five catches for 104 yards. He scored 15.4 on Bill_Buttlicker's bench. It wouldn't have changed the semifinal.",
-   "src": "DetroitLions.com",
-   "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff"
-  },
-  {
-   "t": "Lions at Bears on Sunday decides the NFC North and probably this league too. Six of the 18 players set to start in the championship are in it: Jahmyr Gibbs and D'Andre Swift for RedDevil904, and Caleb Williams, Rome Odunze, Colston Loveland and Jameson Williams for Marco_Polo.",
-   "src": "DetroitLions.com; Sleeper lineups",
-   "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff"
-  },
-  {
-   "t": "Drake Maye won't practice this week, so Tommy DeVito probably starts again for New England against Denver. That's worth knowing for Rhamondre Stevenson (Marco_Polo) and Hunter Henry (RedDevil904).",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"
+   "t": "Drake Maye is out for Sunday, so Tommy DeVito should start again for New England against Denver. The Patriots lost 34‑0 to the Jets last week. Marco_Polo is starting Rhamondre Stevenson and RedDevil904 is starting Hunter Henry.",
+   "src": "NBC Sports Boston",
+   "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/drake-maye-not-expected-week-17-broncos-albert-breer/821038/"
   }
  ],
  "stories": [
   {
-   "id": "final17",
-   "kicker": "Week 16 Recap",
-   "title": "It's RedDevil904 against Marco_Polo for the title, and one of them is finally going to stop being a runner-up",
-   "dek": "Allen-tents & Purposes 134.64, Josh is the Champion!! 119.96. Rome Alone 98.70, JTWaddlesHisPurdyJohnson 89.64. The 1 seed plays the 2 seed.",
+   "id": "last43",
+   "kicker": "Waivers",
+   "title": "Shootyeah spent the last $43 of the season trying not to finish 12th",
+   "dek": "Audric Estimé, Denzel Boston and the Kansas City defense are all starting in the last-place game. The budget is now $0, which matches the mood.",
    "body": [
-    "Marco_Polo lost the 2024 championship. RedDevil904 lost the 2025 championship. Now they play each other, so the league's two saddest trophies are in one room and somebody has to leave with a good one. There'll be a first-time champion. There'll also be a two-time runner-up, and everyone should be very normal about that.",
-    "RedDevil904 needed 9.8 from Jahmyr Gibbs on Monday night. Gibbs caught a four-yard touchdown and ran for a 20-yard touchdown before halftime, and those two plays alone were 15.4. He finished with 24.4. Bill_Buttlicker's lead lasted from Sunday to the second quarter, which is longer than anybody gave it on Friday.",
-    "Marco_Polo needed 15.0 from Jameson Williams and the Detroit defense. Williams had 16.0 by himself and the defense had 8.0. The 98.70 was the ninth-best score of the week, and it's in the final. GeorigaGoocher's 89.64 was the worst score of the week, so JTWaddlesHisPurdyJohnson lost a semifinal and won a beer.",
-    "The picks went 1‑2, and one of the misses was calling Your Mom’s Magic Dick by 34.1 over a team that then beat it. Allen-tents & Purposes opens as an 18.1-point favorite. The sim has RedDevil904 at 66.7 percent for the title and Marco_Polo at 33.3. Set your goddamn lineups."
+    "Some managers go out quietly. Shootyeah walked up to the waiver window with $43 and a 3‑11 record and bought $18 of Audric Estimé, $18 of Denzel Boston and $7 of the Kansas City defense. That's every dollar left. It's all riding on 11th place.",
+    "The Estimé part is honestly good. He had 21.3 in Week 15 and 23.7 in Week 16, with four rushing touchdowns. RedDevil904 wanted him too and bid $3, which was the whole wallet. Cavemanfsu bid $1, which was also the whole wallet. So $4 would've done it, and Shootyeah paid $18 like the building was on fire.",
+    "Boston went for $18 against a rival bid of $0. He had 18.9 last week, after 2.9, 3.2 and 2.6 in the three before that. As for the Kansas City defense, Shootyeah started it six times earlier this season, let it go, and has now paid to get it back. Everybody has an ex like that.",
+    "The line still has Your Mom’s Magic Dick by 19.2, because season averages don't care who went shopping. Sleeper's projections have it closer, 128.4 to 114.1. The 2024 champion is trying to buy a way out of last place, and nobody here is going to pretend that isn't beautiful."
    ]
   },
   {
-   "id": "skatawin",
-   "kicker": "Losers Bracket",
-   "title": "ClaytonBigsbi won a football game",
-   "dek": "Skatabooboo 116.64, Your Mom’s Magic Dick 113.78. It's the first win since last season, and it was the team's best score of the year.",
+   "id": "finalwed17",
+   "kicker": "The Championship",
+   "title": "Marco_Polo has CeeDee Lamb on the bench, $0 pickups, and an 18.6-point hole",
+   "dek": "Allen-tents & Purposes is a slightly bigger favorite than yesterday. Jahmyr Gibbs says he's playing.",
    "body": [
-    "It happened. After 14 losses and a bye, Skatabooboo beat somebody. Cam Skattebo needed 1.5 points on Monday night and scored 4.3, on five carries and two catches. It's the ugliest 4.3 anybody has ever framed.",
-    "This wasn't charity, either. The 116.64 is the best score Skatabooboo has had in 16 weeks. Antonio Williams and Tyler Warren had 21.3 each, Rashee Rice had 19.6 and Calvin Ridley had 16.1. Ridley and Williams were picked up within a day of each other over Christmas.",
-    "Cavemanfsu lost by 2.86 with 86.44 on the bench. Emeka Egbuka, Dalton Kincaid, Jordyn Tyson, Emanuel Wilson and Konata Mumpfield all sat, and swapping in any one of the five for the right starter wins the game. That's five separate exits off the highway, and Cavemanfsu waved at all of them.",
-    "It doesn't touch the 0‑14. It does send ClaytonBigsbi to the 9th-place game against DeflatedTballsMcCall and sends Your Mom’s Magic Dick to the last-place game. A 7‑7 team can now finish 12th, and the 0‑14 team can't."
+    "Marco_Polo opened championship week with $1 and somehow made two moves without spending it. In came Savion Williams, who had 22.5 for Green Bay last week, and the Las Vegas defense. Out went the Detroit defense, which scored 8.0 on Monday to help win the semifinal and was unemployed by Wednesday.",
+    "The bigger one is CeeDee Lamb. He's in the concussion protocol, so for now he's sitting and Jordan Addison is starting. That's the right call with what anybody knows today. Lamb averages 20.7 in 15 starts for Rome Alone and Addison averages 9.5 in five, so it's also a hell of a downgrade.",
+    "Across the way, Jahmyr Gibbs says it's a bone bruise and he expects to play. The line had been shaded a full point for his hip, and now it's half that, so Allen-tents & Purposes goes from 18.1 to 18.6. Sleeper's projections have it 143.8 to 117.5. That's not a gap, it's a commute.",
+    "RedDevil904 is also starting three Buffalo Bills in Miami: Josh Allen, Khalil Shakir and the defense. Shakir has scored 21.0 or more four straight weeks. If Buffalo shows up, this could be over before the Packers kick off Monday night. If it doesn't, Marco_Polo finally gets a turn."
    ]
   },
   {
-   "id": "cousins16",
-   "kicker": "The Other Semifinal",
-   "title": "Kirk Cousins was sitting right there",
-   "dek": "GeorigaGoocher lost by 9.06. Brock Purdy had 2.64, and the backup had 13.34.",
+   "id": "perine17",
+   "kicker": "The 3rd-Place Game",
+   "title": "Bill_Buttlicker is about to start Samaje Perine over Amon-Ra St. Brown",
+   "dek": "Perine locks Thursday night. St. Brown averages 18.9 a start and is sitting right there.",
    "body": [
-    "Do the subtraction. Take out Brock Purdy's 2.64, put in Kirk Cousins's 13.34, and JTWaddlesHisPurdyJohnson has 100.34. Rome Alone had 98.70. That's a spot in the championship, and it was on the bench holding a clipboard.",
-    "Nobody would've made that switch. Purdy has averaged 21.8 in 13 starts for this team, and he had 23.58 the week before. Benching him in a semifinal gets you committed. But the numbers don't care whether it was reasonable, and this website doesn't either.",
-    "It was a hell of a run for a 6 seed. GeorigaGoocher knocked I Pulled My McCaff out of the playoff picture in Week 14, knocked out the 3 seed in Week 15 with 98.58, and led this one until Monday night. The team was named for a quarterback and then went as far as he did.",
-    "What's left is the 3rd-place game against Josh is the Champion!!, who won their first meeting 132.80 to 83.36. Before that there's a can to drink. The 89.64 was the lowest score of Week 16."
+    "Last week Samaje Perine ran for 137 yards, scored 31.6 and nearly put Josh is the Champion!! in the final. So he's in the lineup again, and it's easy to see why. It's harder to see why once you read the injury report.",
+    "Chase Brown has practiced in full twice this week after missing Week 16, and Perine has been limited twice. If Brown is back Thursday, Perine goes back to sharing. His other two starts for Bill_Buttlicker produced 2.9 and 5.7. That's a sandwich and a bus ticket.",
+    "Meanwhile Amon-Ra St. Brown is on the bench. Sleeper projects him for 18.7 and Perine for 9.5. Slide Bhayshul Tuten to running back, put St. Brown at FLEX, and Josh is the Champion!! goes from a projected 107.4 to 116.5. JTWaddlesHisPurdyJohnson is projected for 109.6, so that's the difference between bronze and explaining yourself.",
+    "The line says Josh is the Champion!! by 10.1, down from 11.6. The deadline is Thursday's kickoff in Cincinnati. After that the only thing left to change is the team name, and nobody doubts that part will get handled."
    ]
   },
   {
-   "id": "bill16",
-   "kicker": "Semifinals",
-   "title": "Bill_Buttlicker lost, and the good news is that nothing would have helped",
-   "dek": "Josh is the Champion!!'s best possible lineup scored 133.18. Allen-tents & Purposes scored 134.64.",
+   "id": "monangai17",
+   "kicker": "Lineup Watch",
+   "title": "tballsmccall has until Thursday night to notice Kyle Monangai isn't playing",
+   "dek": "The replacement is Chase Brown, he's on the bench, and he plays first.",
    "body": [
-    "Usually there's a benched player to be mad at. Bill_Buttlicker went looking for one. Amon-Ra St. Brown had 15.4 on the bench, the Pittsburgh defense had 13.0 and Baker Mayfield had 14.08. Put them all in the right spots and it's 133.18, which loses by 1.46.",
-    "So this was a clean loss, and those are the worst kind, because there's no villain. Samaje Perine had 31.6. DJ Moore had 15.0. RedDevil904 left points all over the floor and still had enough, because having Josh Allen and Jahmyr Gibbs on one team is a bit much.",
-    "The team name still says Josh is the Champion!! It was a surrender on Friday, a curse on Sunday and a lie by Monday at halftime. In six days it could be the most accurate name in league history, and Bill_Buttlicker would've been the one who predicted it.",
-    "There's a 3rd-place game to play against JTWaddlesHisPurdyJohnson. The line is Josh is the Champion!! by 11.6. Nobody has ever put a bronze medal on the mantel on purpose, but there's room."
+    "DeflatedTballsMcCall is the biggest favorite on the board, by 20.2, and it's currently trying to do it with eight players. Kyle Monangai is listed out and expected to miss two to four weeks. He's in the starting lineup anyway, being supportive.",
+    "The fix is Chase Brown, who has averaged 11.3 in 12 starts for this team and has been a full participant all week. The catch is that Brown plays Thursday. If tballsmccall opens the app Friday, the best option is gone and so is the excuse.",
+    "It's worth doing. Sleeper has DeflatedTballsMcCall at 110.8 with the zero in there and 123.5 with Brown. Skatabooboo is at 96.0. ClaytonBigsbi was a 34.1-point dog last week and won, so the usual method of not worrying about Skatabooboo has been discontinued.",
+    "Thursday already has a strange setup for tballsmccall, who's starting Baltimore's Justice Hill and the Cincinnati defense in the same game. Every good run is going to be a celebration and an insult. Adding a Bengals running back to that would really complete the set."
    ]
   }
  ],
@@ -358,7 +358,7 @@
    "own": "RedDevil904",
    "rec": "10‑4",
    "ap": "113‑41",
-   "take": "Playing for the title at 66.7 percent. Scored 134.64 while leaving 16.9 more on the bench. Averages 141.8, and the last thing standing between RedDevil904 and a ring is one more week of being good."
+   "take": "Playing for the title at 66.7 percent. Averages 141.8, and Jahmyr Gibbs says he's playing. Tried to buy Audric Estimé with the last $3 and lost to a 3‑11 team, which is the only thing that's gone wrong this week."
   },
   {
    "rk": 2,
@@ -367,25 +367,25 @@
    "own": "Marco_Polo",
    "rec": "10‑4",
    "ap": "91‑63",
-   "take": "Playing for the title at 33.3 percent. Got here with 98.70, the ninth-best score of the week. Has gone over 175 twice this year, and could use a third."
+   "take": "Playing for the title at 33.3 percent. CeeDee Lamb is on the bench in the concussion protocol, and Marco_Polo still has $1. Has gone over 175 twice this year and needs to find that again by Sunday."
   },
   {
    "rk": 3,
-   "prev": 4,
+   "prev": 3,
    "team": "Josh is the Champion!!",
    "own": "Bill_Buttlicker",
    "rec": "8‑6",
    "ap": "78‑76",
-   "take": "Eliminated in the semifinal, 134.64 to 119.96. Playing for 3rd at 64.0 percent. The concession in the team name turned out to be early and also correct."
+   "take": "Eliminated in the semifinal. Playing for 3rd at 64.0 percent, with Amon-Ra St. Brown on the bench and Samaje Perine in the lineup. The manager has until Thursday night to save the manager."
   },
   {
    "rk": 4,
-   "prev": 3,
+   "prev": 4,
    "team": "JTWaddlesHisPurdyJohnson",
    "own": "GeorigaGoocher",
    "rec": "8‑6",
    "ap": "71‑83",
-   "take": "Eliminated in the semifinal with 89.64, the lowest score of the week. Playing for 3rd at 36.0 percent. Owes a can and a long look at Kirk Cousins."
+   "take": "Eliminated in the semifinal. Playing for 3rd at 36.0 percent. Brock Purdy is starting again after the 2.64, because he averages 21.8 and because it's his name on the building. Still owes the Week 16 can."
   },
   {
    "rk": 5,
@@ -430,7 +430,7 @@
    "own": "tballsmccall",
    "rec": "6‑8",
    "ap": "53‑101",
-   "take": "Eliminated. Won 122.62 to 92.70 and plays for 9th as the biggest favorite on the board. Has averaged 127.0 the last three weeks, now that it's useless."
+   "take": "Eliminated. Plays for 9th as the biggest favorite on the board, with Kyle Monangai listed out and also listed as a starter. Chase Brown is on the bench waving both arms."
   },
   {
    "rk": 10,
@@ -439,7 +439,7 @@
    "own": "ClaytonBigsbi",
    "rec": "0‑14",
    "ap": "14‑140",
-   "take": "Eliminated, and has won a football game. 116.64 was a season high. Plays for 9th and can't finish last, which is a sentence nobody had ready."
+   "take": "Eliminated, and still on a winning streak. Plays for 9th on scores of 112.14 and 116.64 the last two weeks. The 0‑14 is starting to look like it happened to someone else."
   },
   {
    "rk": 11,
@@ -448,7 +448,7 @@
    "own": "Cavemanfsu",
    "rec": "7‑7",
    "ap": "80‑74",
-   "take": "Eliminated. Lost to the 12 seed by 2.86 with 86.44 on the bench. Plays in the last-place game, 23.0 percent to finish 12th."
+   "take": "Eliminated. Plays in the last-place game, 23.0 percent to finish 12th. Bid the last $1 on Audric Estimé and lost him to the team it's playing. Emeka Egbuka is in the lineup now, one week late."
   },
   {
    "rk": 12,
@@ -457,7 +457,7 @@
    "own": "Shootyeah",
    "rec": "3‑11",
    "ap": "42‑112",
-   "take": "Eliminated. Scored 92.70 and got beat by 29.92. 77.0 percent to finish dead last, two years after winning the whole thing."
+   "take": "Eliminated. 77.0 percent to finish dead last on the season averages. Spent $43 on three new starters this week, so at least the furniture is new."
   }
  ],
  "teams": [
@@ -476,9 +476,9 @@
    ],
    "w7": "Eliminated in Week 15 by JTWaddlesHisPurdyJohnson · season over, finished 6th",
    "inj": [
-    "Mike Evans (Out on Sleeper)",
+    "Mike Evans (Questionable on Sleeper)",
     "Lamar Jackson (IR on Sleeper)",
-    "Drake London (Out on Sleeper)"
+    "Drake London (Questionable on Sleeper)"
    ],
    "body": [
     "Final regular season: 10‑4, 3rd in the standings, 1,729.58 points and a 94‑60 all-play.",
@@ -500,19 +500,18 @@
     "Amber Heard (2025, runner-up)",
     "WILSON! (2024, 6-8)"
    ],
-   "w7": "vs. Rome Alone · CHAMPIONSHIP (1 vs. 2) · Allen-tents & Purposes by 18.1",
+   "w7": "vs. Rome Alone · CHAMPIONSHIP (1 vs. 2) · Allen-tents & Purposes by 18.6",
    "inj": [
     "Davante Adams (IR on Sleeper)",
-    "Colby Parkinson (Questionable on Sleeper)",
-    "Isiah Pacheco (Out on Sleeper)",
+    "Isiah Pacheco (Questionable on Sleeper)",
     "Jahmyr Gibbs (Questionable on Sleeper)",
-    "Tank Dell (Out on Sleeper)"
+    "Tank Dell (Questionable on Sleeper)"
    ],
    "body": [
     "Final regular season: 10‑4, 1st in the standings, 1,972.22 points and a 113‑41 all-play.",
     "Week 16: beat Josh is the Champion!! 134.64 to 119.96 in the semifinal; Josh Allen 27.14, Jahmyr Gibbs 24.4, Khalil Shakir 23.3, D'Andre Swift 22.0.",
-    "Week 17: vs. Rome Alone · CHAMPIONSHIP (1 vs. 2) · Allen-tents & Purposes by 18.1.",
-    "Where it stands: 1 seed, in the championship for the second straight year after losing it in 2025. 66.7 percent to win the title. Jahmyr Gibbs is questionable with a hip contusion, and averages 29.2 in 14 starts here. $3 in waiver money."
+    "Week 17: vs. Rome Alone · CHAMPIONSHIP (1 vs. 2) · Allen-tents & Purposes by 18.6.",
+    "Where it stands: 1 seed, in the championship for the second straight year after losing it in 2025. 66.7 percent to win the title. Jahmyr Gibbs (hip) is questionable and says he expects to play. Missed on Audric Estimé with a $3 bid. $3 in waiver money."
    ]
   },
   {
@@ -579,16 +578,17 @@
     "Let. Him. Cook. (2025, 8-6)",
     "Team Marcus! (2024, 6-8)"
    ],
-   "w7": "Eliminated in Week 16 by Allen-tents & Purposes · 3rd-place game vs. JTWaddlesHisPurdyJohnson (Josh is the Champion!! by 11.6)",
+   "w7": "Eliminated in Week 16 by Allen-tents & Purposes · 3rd-place game vs. JTWaddlesHisPurdyJohnson (Josh is the Champion!! by 10.1)",
    "inj": [
+    "Stefon Diggs (Questionable on Sleeper)",
     "Samaje Perine (Questionable on Sleeper)",
     "DJ Moore (Questionable on Sleeper)"
    ],
    "body": [
     "Final regular season: 8‑6, 4th in the standings, 1,676.48 points and a 78‑76 all-play.",
     "Week 16: lost to Allen-tents & Purposes 134.64 to 119.96 in the semifinal; Samaje Perine 31.6, DJ Moore 15.0, C.J. Stroud 14.06, Amon-Ra St. Brown 15.4 on the bench.",
-    "Week 17: Eliminated in Week 16 by Allen-tents & Purposes · 3rd-place game vs. JTWaddlesHisPurdyJohnson (Josh is the Champion!! by 11.6).",
-    "Where it stands: 4 seed, out of the title race and playing for 3rd. 64.0 percent to win. Amon-Ra St. Brown played Monday night and should be back in the lineup conversation. $177 in waiver money."
+    "Week 17: Eliminated in Week 16 by Allen-tents & Purposes · 3rd-place game vs. JTWaddlesHisPurdyJohnson (Josh is the Champion!! by 10.1).",
+    "Where it stands: 4 seed, out of the title race and playing for 3rd. 64.0 percent to win. Samaje Perine is starting Thursday and Amon-Ra St. Brown is on the bench. $177 in waiver money."
    ]
   },
   {
@@ -604,7 +604,7 @@
     "Always A McBridesmaid (2025, 5-9)",
     "Kamara Sutra (2024, runner-up)"
    ],
-   "w7": "vs. Allen-tents & Purposes · CHAMPIONSHIP (1 vs. 2) · 18.1-point dog",
+   "w7": "vs. Allen-tents & Purposes · CHAMPIONSHIP (1 vs. 2) · 18.6-point dog",
    "inj": [
     "Bucky Irving (Out on Sleeper)",
     "CeeDee Lamb (Questionable on Sleeper)"
@@ -612,8 +612,8 @@
    "body": [
     "Final regular season: 10‑4, 2nd in the standings, 1,776.80 points and a 91‑63 all-play.",
     "Week 16: beat JTWaddlesHisPurdyJohnson 98.70 to 89.64 in the semifinal; Ashton Jeanty 25.7, Jameson Williams 16.0, CeeDee Lamb 11.2, Caleb Williams 7.4.",
-    "Week 17: vs. Allen-tents & Purposes · CHAMPIONSHIP (1 vs. 2) · 18.1-point dog.",
-    "Where it stands: 2 seed, in the championship for the second time in three years after losing it in 2024. 33.3 percent to win the title. CeeDee Lamb is in the concussion protocol, and Jordan Mason and Mack Hollins are the healthy bench options at FLEX and receiver. $1 in waiver money."
+    "Week 17: vs. Allen-tents & Purposes · CHAMPIONSHIP (1 vs. 2) · 18.6-point dog.",
+    "Where it stands: 2 seed, in the championship for the second time in three years after losing it in 2024. 33.3 percent to win the title. CeeDee Lamb is in the concussion protocol and on the bench, with Jordan Addison starting. Added Savion Williams and the Las Vegas defense. $1 in waiver money."
    ]
   },
   {
@@ -631,9 +631,8 @@
    ],
    "w7": "Eliminated in Week 14 (7‑7, out on points for) · season over, finished 7th",
    "inj": [
-    "Deebo Samuel Sr. (Out on Sleeper)",
-    "Anthony Richardson Sr. (Questionable on Sleeper)",
-    "Bijan Robinson (Out on Sleeper)"
+    "Deebo Samuel Sr. (Questionable on Sleeper)",
+    "Bijan Robinson (Questionable on Sleeper)"
    ],
    "body": [
     "Final regular season: 7‑7, 8th in the standings, 1,848.26 points and a 99‑55 all-play.",
@@ -656,15 +655,15 @@
     "JTT Dowdles my Chubb (2025, 11-3)",
     "Poo Poo Pachecoo (2024, 5-9)"
    ],
-   "w7": "Eliminated in Week 16 by Rome Alone · 3rd-place game vs. Josh is the Champion!! (11.6-point dog)",
+   "w7": "Eliminated in Week 16 by Rome Alone · 3rd-place game vs. Josh is the Champion!! (10.1-point dog)",
    "inj": [
-    "Zach Charbonnet (Out on Sleeper)"
+    "Zach Charbonnet (Questionable on Sleeper)"
    ],
    "body": [
     "Final regular season: 8‑6, 6th in the standings, 1,550.90 points and a 71‑83 all-play.",
     "Week 16: lost to Rome Alone 98.70 to 89.64 in the semifinal; Chris Olave 16.9, Jakobi Meyers 15.6, Brock Purdy 2.64, Kirk Cousins 13.34 on the bench.",
-    "Week 17: Eliminated in Week 16 by Rome Alone · 3rd-place game vs. Josh is the Champion!! (11.6-point dog).",
-    "Where it stands: 6 seed, out of the title race and playing for 3rd. 36.0 percent to win. Owes the Week 16 shotgun, the second can of the year for GeorigaGoocher. $105 in waiver money."
+    "Week 17: Eliminated in Week 16 by Rome Alone · 3rd-place game vs. Josh is the Champion!! (10.1-point dog).",
+    "Where it stands: 6 seed, out of the title race and playing for 3rd. 36.0 percent to win. Zach Charbonnet is starting but still in the concussion protocol, with Tyrone Tracy Jr. on the bench behind him. Owes the Week 16 shotgun. $105 in waiver money."
    ]
   },
   {
@@ -690,14 +689,13 @@
    "inj": [
     "Kyle Monangai (Out on Sleeper)",
     "Josh Cameron (Questionable on Sleeper)",
-    "Drew Lock (IR on Sleeper)",
-    "Chase Brown (Out on Sleeper)"
+    "Drew Lock (IR on Sleeper)"
    ],
    "body": [
     "Final regular season: 6‑8, 10th in the standings, 1,480.32 points and a 53‑101 all-play.",
     "Week 16: beat Slippery TBallsMcCall 122.62 to 92.70; Jaxon Smith-Njigba 27.2, Justin Herbert 19.92, Brock Bowers 19.0, Justice Hill 17.3.",
     "Week 17: Missed the playoffs at 6‑8 · 9th-place game vs. Skatabooboo (DeflatedTballsMcCall by 20.2).",
-    "Where it stands: 10 seed, playing for 9th. 76.5 percent to beat Skatabooboo. Chase Brown was estimated as a full participant on Monday. $165 in waiver money."
+    "Where it stands: 10 seed, playing for 9th. 76.5 percent to beat Skatabooboo. Kyle Monangai is out and still in the lineup, and Chase Brown has practiced in full all week. $165 in waiver money."
    ]
   },
   {
@@ -716,13 +714,13 @@
    "inj": [
     "Dalton Kincaid (Questionable on Sleeper)",
     "TreVeyon Henderson (IR on Sleeper)",
-    "Carnell Tate (Out on Sleeper)"
+    "Carnell Tate (Questionable on Sleeper)"
    ],
    "body": [
     "Final regular season: 7‑7, 9th in the standings, 1,668.02 points and an 80‑74 all-play.",
     "Week 16: lost to Skatabooboo 116.64 to 113.78; Joe Burrow 21.48, the Cleveland defense 19.0, Ja'Marr Chase 14.0, Emeka Egbuka 22.9 on the bench.",
     "Week 17: Eliminated in Week 14 by DeflatedTballsMcCall · last-place game vs. Slippery TBallsMcCall (Your Mom’s Magic Dick by 19.2).",
-    "Where it stands: 9 seed, playing to avoid 12th. 77.0 percent to win. Had 86.44 on the bench in a 2.86-point loss. $1 in waiver money."
+    "Where it stands: 9 seed, playing to avoid 12th. 77.0 percent to win. Lost out on Audric Estimé with a $1 bid. $1 in waiver money."
    ]
   },
   {
@@ -742,17 +740,15 @@
    ],
    "w7": "Missed the playoffs at 3‑11 · last-place game vs. Your Mom’s Magic Dick (19.2-point dog)",
    "inj": [
-    "Woody Marks (Questionable on Sleeper)",
     "Saquon Barkley (IR on Sleeper)",
-    "Pat Freiermuth (Out on Sleeper)",
-    "Garrett Wilson (Questionable on Sleeper)",
+    "Pat Freiermuth (Questionable on Sleeper)",
     "Dontayvion Wicks (IR on Sleeper)"
    ],
    "body": [
     "Final regular season: 3‑11, 11th in the standings, 1,383.70 points and a 42‑112 all-play.",
     "Week 16: lost to DeflatedTballsMcCall 122.62 to 92.70; Garrett Wilson 25.6, Braelon Allen 20.0, Jared Goff 13.0, Tre Tucker 1.8.",
     "Week 17: Missed the playoffs at 3‑11 · last-place game vs. Your Mom’s Magic Dick (19.2-point dog).",
-    "Where it stands: 11 seed, playing to avoid 12th. 23.0 percent to win. The 2024 champion is one loss from last place. $43 in waiver money."
+    "Where it stands: 11 seed, playing to avoid 12th. 23.0 percent to win. Audric Estimé, Denzel Boston and the Kansas City defense are all new this week and all starting. $0 in waiver money."
    ]
   },
   {
@@ -781,134 +777,134 @@
  "rumors": [
   {
    "src": "Developing",
-   "t": "RedDevil904 and Marco_Polo have reportedly agreed to share a cab to the championship, because both of them know how the ride home goes."
+   "t": "Shootyeah reportedly asked the waiver wire for a receipt, a gift bag, and whether the $43 counts toward free shipping."
   },
   {
    "src": "Per league sources",
-   "t": "Marco_Polo is said to have cleared a shelf for the trophy in 2024, dusted it twice a week since, and recently caught a raccoon living on it."
+   "t": "Marco_Polo is said to be keeping the last $1 framed over the cash register, like a restaurant, except the restaurant is also 33.3 percent to be on fire."
   },
   {
    "src": "I'm told",
-   "t": "ClaytonBigsbi has reportedly had the 116.64 bronzed, bought it a car seat, and told a cashier it's gifted."
+   "t": "RedDevil904 has reportedly written a championship speech, a runner-up speech, and a third speech that's just the word “Estimé” and some breathing."
   },
   {
    "src": "Sources say",
-   "t": "GeorigaGoocher is said to have written Kirk Cousins an apology, received a very polite reply, and gotten worse."
+   "t": "tballsmccall is said to believe that a running back in the lineup is asleep and shouldn't be moved, per the rules for cats."
   },
   {
    "src": "Word around the league",
-   "t": "Cavemanfsu has reportedly installed a second bench so the first bench has somewhere to sit and talk about Cavemanfsu."
+   "t": "Bill_Buttlicker has reportedly hired a consultant to pick the 3rd-place lineup. The consultant is a Magic 8 Ball, and it's asked for a raise."
   },
   {
    "src": "Unconfirmed",
-   "t": "Bill_Buttlicker is said to be shopping a fourth team name, and the front-runner is just a photo of a shrug."
+   "t": "ClaytonBigsbi is said to have joined a support group for people adjusting to success. ClaytonBigsbi is also the group."
   },
   {
    "src": "One witness",
-   "t": "ChuckJ10 has reportedly mailed the 135.08 back in time to Week 15. It came back marked insufficient postage, short by one hundredth of a cent."
+   "t": "GeorigaGoocher has reportedly been seen introducing the Week 16 can to family photos as “the other quarterback.”"
   },
   {
    "src": "Heard at the bar",
-   "t": "Shootyeah is said to be defending the last-place trophy before owning it, and has already asked if it comes in a medium."
+   "t": "Cavemanfsu is said to have bid $1 on Audric Estimé, $0 on Denzel Boston, and a firm handshake on a parking spot. All three were declined."
   }
  ],
  "trades": [
   {
    "a": "Rome Alone",
    "aget": [
-    "Emeka Egbuka"
-   ],
-   "b": "Your Mom’s Magic Dick",
-   "bget": [
-    "Jordan Mason"
-   ],
-   "why": "Marco_Polo may need a receiver for the championship, and Cavemanfsu clearly isn't using this one. Egbuka had 22.9 on the bench. The deadline passed weeks ago, so this is grief counseling.",
-   "tag": "Fair"
-  },
-  {
-   "a": "JTWaddlesHisPurdyJohnson",
-   "aget": [
-    "Baker Mayfield"
+    "Stefon Diggs"
    ],
    "b": "Josh is the Champion!!",
    "bget": [
-    "Rico Dowdle"
+    "Mack Hollins"
    ],
-   "why": "The two 3rd-place teams help each other out. GeorigaGoocher gets a quarterback with 14.08, and Bill_Buttlicker gets a running back who had 4.1 and a firm handshake.",
+   "why": "Marco_Polo needs a receiver for the final and Bill_Buttlicker has one Sleeper projects for 11.5 on the bench. Jordan Addison is projected for 9.8. The deadline is long gone, so please enjoy this as literature.",
    "tag": "Fair"
   },
   {
-   "a": "Slippery TBallsMcCall",
+   "a": "Allen-tents & Purposes",
    "aget": [
-    "Jacory Croskey-Merritt"
+    "Audric Estimé"
    ],
-   "b": "PickensMyPittsNFlowers",
+   "b": "Slippery TBallsMcCall",
    "bget": [
-    "Tee Higgins"
+    "DeVonta Smith"
    ],
-   "why": "Croskey-Merritt had 21.2 on a bench. Josh Jacobs had 5.6 in a lineup. ChuckJ10's season is over, so the paperwork can take as long as it wants.",
+   "why": "RedDevil904 gets the back that $3 couldn't buy. Shootyeah gets a receiver averaging 17.4 in eight starts who can't get into this lineup. It's sort of offensive how fair this is.",
    "tag": "Fair"
   },
   {
    "a": "DeflatedTballsMcCall",
    "aget": [
-    "Jaylen Warren"
+    "Aaron Jones Sr."
    ],
-   "b": "I Pulled My McCaff",
+   "b": "Your Mom’s Magic Dick",
    "bget": [
-    "Bo Nix"
+    "Sam Darnold"
    ],
-   "why": "tballsmccall owns three quarterbacks who play and has one spot for them. Hing1eMcCring13berry has running backs the way other people have ants.",
+   "why": "tballsmccall needs a running back who'll be on the field. Cavemanfsu needs nothing at quarterback, but has never let that stop a transaction.",
+   "tag": "Fair"
+  },
+  {
+   "a": "JTWaddlesHisPurdyJohnson",
+   "aget": [
+    "Braelon Allen"
+   ],
+   "b": "Slippery TBallsMcCall",
+   "bget": [
+    "Kirk Cousins"
+   ],
+   "why": "GeorigaGoocher could use a healthy back, and Allen had 20.6 and 20.0 the last two weeks. Cousins leaves the only home that ever apologized to him.",
    "tag": "Fair"
   },
   {
    "a": "Skatabooboo",
    "aget": [
-    "Tony Pollard"
+    "Jordan Love"
    ],
-   "b": "Likely Cookin That Diaper",
+   "b": "I Pulled My McCaff",
    "bget": [
-    "Quentin Johnston"
+    "Trevor Lawrence"
    ],
-   "why": "Raheim Sanders had 1.4 in a win. Pollard had 20.5 in a loss. ClaytonBigsbi has tasted victory and would like some more of it.",
+   "why": "Hing1eMcCring13berry's season is over and the quarterbacks are just standing around. ClaytonBigsbi has won once and would like to redecorate.",
    "tag": "Fair"
   },
   {
    "a": "Rome Alone",
    "aget": [
-    "Josh Allen"
+    "Jahmyr Gibbs"
    ],
    "b": "Allen-tents & Purposes",
    "bget": [
-    "Caleb Williams"
+    "The Las Vegas Raiders defense"
    ],
-   "why": "Marco_Polo proposes a straight quarterback swap before the final, for balance. RedDevil904 laughed for eleven minutes and then changed the locks.",
+   "why": "Marco_Polo offers a free waiver pickup for a 29.2-point running back, four days before they play each other. RedDevil904 has blocked the number.",
    "tag": "Absolutely not",
    "bad": true
   },
   {
-   "a": "JTWaddlesHisPurdyJohnson",
+   "a": "Slippery TBallsMcCall",
    "aget": [
-    "Jameson Williams"
+    "Ja'Marr Chase"
    ],
-   "b": "Rome Alone",
+   "b": "Your Mom’s Magic Dick",
    "bget": [
-    "Brock Purdy"
+    "The Kansas City Chiefs defense"
    ],
-   "why": "GeorigaGoocher would like Monday night's 16.0 applied retroactively. In return Marco_Polo gets 2.64 and three turnovers, gift-wrapped.",
+   "why": "Shootyeah already owns Tee Higgins and would like the set before the last-place game. Offering a defense that cost $7 on Tuesday, tags still on.",
    "tag": "Absolutely not",
    "bad": true
   },
   {
-   "a": "Your Mom’s Magic Dick",
+   "a": "Josh is the Champion!!",
    "aget": [
-    "Cam Skattebo"
+    "Jonathan Taylor"
    ],
-   "b": "Skatabooboo",
+   "b": "JTWaddlesHisPurdyJohnson",
    "bget": [
-    "Matthew Stafford"
+    "Samaje Perine"
    ],
-   "why": "Cavemanfsu wants to buy the man who scored the winning 4.3. ClaytonBigsbi says he isn't for sale, he's family now, and Stafford had 3.64.",
+   "why": "The 3rd-place opponents swap running backs, straight up. Bill_Buttlicker says 31.6 is 31.6. GeorigaGoocher asked what the other two starts were and hung up.",
    "tag": "Absolutely not",
    "bad": true
   }
@@ -916,30 +912,30 @@
  "hotseat": {
   "trying": [
    [
+    "Josh is the Champion!!",
+    "Bill_Buttlicker is starting Samaje Perine and benching Amon-Ra St. Brown. Sleeper has that at 9.5 against 18.7. Perine had 31.6 last week with the backfield to himself, and Chase Brown has practiced in full ever since. The lineup locks on that one Thursday night."
+   ],
+   [
+    "DeflatedTballsMcCall",
+    "tballsmccall has a running back in the lineup who isn't playing. Kyle Monangai is out, Chase Brown is on the bench, and Brown plays Thursday. The spread is 20.2 and tballsmccall is doing everything possible to make it interesting."
+   ],
+   [
     "Your Mom’s Magic Dick",
-    "Cavemanfsu lost to an 0‑14 team by 2.86 with 86.44 on the bench. Five different benched players would've won it with one swap each. That's not a lineup, it's a hostage situation."
-   ],
-   [
-    "JTWaddlesHisPurdyJohnson",
-    "GeorigaGoocher missed the final by 9.06 and had 10.70 more sitting behind Brock Purdy. Kirk Cousins gets you 100.34 and a championship game. Instead it's 89.64 and a beer."
-   ],
-   [
-    "Slippery TBallsMcCall",
-    "Shootyeah won this league in 2024 and is now a 19.2-point dog in the last-place game. The 92.70 had Tre Tucker's 1.8 and Gunnar Helm's 1.7 in it. Tank Bigsby had 13.7 on the bench, and he couldn't have saved this either."
+    "Cavemanfsu bid the last $1 on Audric Estimé, and now has to play against him. Shootyeah paid $18. Your Mom’s Magic Dick is still favored by 19.2, which is what they said about the last game too."
    ]
   ],
   "gfy": [
    [
-    "Skatabooboo",
-    "ClaytonBigsbi won a goddamn game. It took 15 weeks, a season-high 116.64 and 4.3 points from Cam Skattebo. Somebody hang a banner, and use the small nails."
-   ],
-   [
-    "Allen-tents & Purposes",
-    "RedDevil904 is back in the championship after losing it last year. Jahmyr Gibbs needed 9.8 and had 24.4. The lineup left 16.9 points on the bench and nobody has to hear about it now."
+    "Slippery TBallsMcCall",
+    "Shootyeah is 3‑11 and spent every last dollar anyway. That's $43 on three starters for a game that decides 11th place. It's pointless and a little desperate, and it's the most effort anybody has shown all week."
    ],
    [
     "Rome Alone",
-    "Marco_Polo scored 98.70 in a semifinal and is playing for the title. Eight teams did better than that this week, and seven of them are home or playing for nothing. Good teams win ugly, and this was hideous."
+    "Marco_Polo got two free players for a championship with $1 in the bank. Savion Williams had 22.5 last week and cost nothing. He's on the bench for now, but free is free."
+   ],
+   [
+    "Skatabooboo",
+    "ClaytonBigsbi woke up on a one-game winning streak again. The last two scores are 112.14 and 116.64, and Skatabooboo is 23.4 percent to finish 9th. In October that would've gotten somebody drug tested."
    ]
   ]
  },
@@ -947,18 +943,18 @@
   {
    "fav": "Allen-tents & Purposes",
    "dog": "Rome Alone",
-   "spread": "-18.1",
+   "spread": "-18.6",
    "total": "266.6",
-   "prob": 72,
-   "note": "Championship, winners bracket, 1 seed vs. 2 seed, for 1st place. Season averages are 141.8 to 124.8, a 17.1-point gap, nudged 2.0 toward Allen-tents & Purposes because CeeDee Lamb (concussion protocol) might not play for Rome Alone, and 1.0 back because Jahmyr Gibbs (hip contusion) is questionable. Allen-tents & Purposes won in Week 8, 132.26 to 100.58."
+   "prob": 73,
+   "note": "Championship, winners bracket, 1 seed vs. 2 seed, for 1st place. Season averages are 141.8 to 124.8, a 17.1-point gap, nudged 2.0 toward Allen-tents & Purposes because CeeDee Lamb (concussion protocol) is on the Rome Alone bench, and 0.5 back because Jahmyr Gibbs (hip) is still questionable. It opened at 18.1, and moved when Gibbs said he expects to play. Allen-tents & Purposes won in Week 8, 132.26 to 100.58."
   },
   {
    "fav": "Josh is the Champion!!",
    "dog": "JTWaddlesHisPurdyJohnson",
-   "spread": "-11.6",
+   "spread": "-10.1",
    "total": "228.5",
-   "prob": 65,
-   "note": "Winners bracket, 3rd-place game, 4 seed vs. 6 seed. Season averages are 119.8 to 108.7, an 11.1-point gap, nudged 1.5 toward Josh is the Champion!! because Zach Charbonnet (concussion) is listed out for JTWaddlesHisPurdyJohnson, and 1.0 back because Samaje Perine (knee) was limited Monday and DJ Moore (knee) is questionable. Josh is the Champion!! won in Week 6, 132.80 to 83.36."
+   "prob": 63,
+   "note": "Winners bracket, 3rd-place game, 4 seed vs. 6 seed. Season averages are 119.8 to 108.7, an 11.1-point gap, nudged 0.5 toward Josh is the Champion!! because Zach Charbonnet (concussion) is questionable, and 1.5 back because Samaje Perine (knee) is limited and Chase Brown is practicing in full in front of him. It opened at 11.6. Josh is the Champion!! won in Week 6, 132.80 to 83.36."
   },
   {
    "fav": "DeflatedTballsMcCall",
@@ -966,7 +962,7 @@
    "spread": "-20.2",
    "total": "192.8",
    "prob": 74,
-   "note": "Losers bracket, 9th-place game, 10 seed vs. 12 seed. Both won in Week 16. Season averages are 107.0 to 85.8, a 21.2-point gap, nudged 1.0 toward Skatabooboo because Kyle Monangai (knee) is out for DeflatedTballsMcCall. DeflatedTballsMcCall won in Week 4, 132.26 to 70.28. Skatabooboo has scored 112.14 and 116.64 the last two weeks, so the season average may be underselling it."
+   "note": "Losers bracket, 9th-place game, 10 seed vs. 12 seed. Season averages are 107.0 to 85.8, a 21.2-point gap, nudged 1.0 toward Skatabooboo because Kyle Monangai (knee) is out and still in the DeflatedTballsMcCall lineup. Chase Brown is the obvious swap, and he plays Thursday. DeflatedTballsMcCall won in Week 4, 132.26 to 70.28. Skatabooboo won last week as a 34.1-point dog."
   },
   {
    "fav": "Your Mom’s Magic Dick",
@@ -974,7 +970,7 @@
    "spread": "-19.2",
    "total": "216.9",
    "prob": 73,
-   "note": "Losers bracket, last-place game, 9 seed vs. 11 seed; the winner finishes 11th and the loser finishes 12th. Season averages are 118.1 to 98.9, a 19.2-point gap. Carnell Tate (ankle, out) for Your Mom’s Magic Dick and Saquon Barkley (injured reserve) for Slippery TBallsMcCall cancel out. Your Mom’s Magic Dick won in Week 5, 121.08 to 120.04."
+   "note": "Losers bracket, last-place game, 9 seed vs. 11 seed; the winner finishes 11th and the loser finishes 12th. Season averages are 118.1 to 98.9, a 19.2-point gap, with no injury nudge: Carnell Tate (ankle) for Your Mom’s Magic Dick and Pat Freiermuth (questionable) for Slippery TBallsMcCall cancel out. Three of Shootyeah's starters were bought this week, so the season average doesn't know about them. Your Mom’s Magic Dick won in Week 5, 121.08 to 120.04."
   }
  ],
  "sources": [
@@ -1035,36 +1031,60 @@
    "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff"
   ],
   [
-   "Jahmyr Gibbs hip contusion update (Yahoo Sports)",
-   "https://sports.yahoo.com/nfl/articles/lions-dan-campbell-gives-early-063309525.html"
-  ],
-  [
-   "CeeDee Lamb in concussion protocol (SI)",
-   "https://www.si.com/nfl/cowboys/onsi/ceedee-lamb-injury-update-concussion-protocol-nfl-week-17"
-  ],
-  [
-   "CeeDee Lamb in concussion protocol (NBC Sports)",
-   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schottenheimer-ceedee-lamb-in-concussion-protocol"
-  ],
-  [
-   "Ravens-Bengals Week 17 injury report (Bengals.com)",
-   "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
-  ],
-  [
-   "Chase Brown and Samaje Perine Week 17 outlook (SI)",
-   "https://www.si.com/onsi/fantasy/injuries/fantasy-football-injury-update-chase-brown-and-samaje-perine-s-week-17"
-  ],
-  [
-   "Week 17 NFL injury report (Yahoo Sports)",
-   "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"
-  ],
-  [
    "Lions 17, Giants 10 (NBC Sports)",
    "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10"
   ],
   [
    "What we learned from Week 16 Sunday (NFL.com)",
    "https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games"
+  ],
+  [
+   "Week 17 transactions (Sleeper API)",
+   "https://api.sleeper.app/v1/league/1340145739841425408/transactions/17"
+  ],
+  [
+   "Jahmyr Gibbs expects to play Week 17 (NBC Sports)",
+   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/gibbs-says-he-has-bone-bruise-will-play-week-17"
+  ],
+  [
+   "CeeDee Lamb update from Jerry Jones (Athlon Sports)",
+   "https://athlonsports.com/nfl/dallas-cowboys/jerry-jones-provides-encouraging-ceedee-lamb-injury-update-ahead-of-giants-matchup"
+  ],
+  [
+   "Bengals Tuesday injury report, Week 17 (A to Z Sports)",
+   "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-tuesday-injury-report-vs-ravens-nfl-week-17-dalton-risner-chase-brown/"
+  ],
+  [
+   "Chase Brown and Samaje Perine Week 17 outlook (Yahoo Sports)",
+   "https://sports.yahoo.com/fantasy/articles/fantasy-football-injury-chase-brown-021218545.html"
+  ],
+  [
+   "Kyle Monangai to miss 2-4 weeks (NBC Sports)",
+   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/fowler-monangai-knee-to-miss-2-4-weeks"
+  ],
+  [
+   "Zach Charbonnet injury update (Yahoo Sports)",
+   "https://sports.yahoo.com/nfl/articles/seahawks-zach-charbonnet-josh-jobe-202532358.html"
+  ],
+  [
+   "Drake Maye not expected for Week 17 (NBC Sports Boston)",
+   "https://www.nbcsportsboston.com/nfl/new-england-patriots/drake-maye-not-expected-week-17-broncos-albert-breer/821038/"
+  ],
+  [
+   "Patriots rule out Drake Maye vs. Broncos (X95)",
+   "https://www.x95radio.com/2026/12/29/new-england-patriots-rule-out-qb-drake-maye-vs-broncos-leave-week-18-return-open/"
+  ],
+  [
+   "DJ Moore knee update (Athlon Sports)",
+   "https://athlonsports.com/nfl/buffalo-bills/buffalo-bills-dj-moore-knee-injury-update-dalton-kincaid-miami-dolphins-week-17"
+  ],
+  [
+   "Week 17 waiver wire: Audric Estimé (NFL.com)",
+   "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-17-rb-audric-estime-headlines-top-15-targets"
+  ],
+  [
+   "Week 17 NFL injury report, Dec. 30 (Yahoo Sports)",
+   "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-jahmyr-gibbs-and-more-players-for-fantasy-football-championship-week-161343174.html"
   ]
  ],
  "columnists": [
@@ -1099,103 +1119,101 @@
  ],
  "columns": [
   {
-   "id": "cc-mouthtue17",
+   "id": "cc-mouthwed17",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "Always the runner-up",
-   "dek": "Barry McCockiner on a championship between two managers who already know what losing one feels like.",
+   "title": "Forty-three dollars and a dream of eleventh",
+   "dek": "Barry McCockiner salutes the only manager who tried this week.",
    "body": [
-    "I was engaged once for nine years. I know what it is to stand near an altar. So I feel qualified to discuss RedDevil904 and Marco_Polo.",
-    "Marco_Polo lost the final in 2024 and named the next team Always A McBridesmaid. That team went 5‑9. RedDevil904 lost the final in 2025, came back this year, and scored 1,972.22 points, more than anybody in the league. Two people, two silver medals, and now one door.",
-    "Look at how they got here. Allen-tents & Purposes had 134.64 and needed Jahmyr Gibbs on the last night of the week. Rome Alone had 98.70 and needed the other team to be worse, and GeorigaGoocher obliged with 89.64. One of those is a semifinal win. The other is finding a wallet.",
-    "Word around the Rome Alone locker room is that Ashton Jeanty has grown very fond of Marco_Polo, but he's asked for softer lighting, a better candle, and somebody else to score a touchdown once in a while.",
-    "I like RedDevil904. The numbers like RedDevil904. But I've seen a favorite get to the altar before, and I've seen the car pull away. There's no third consolation prize coming for either of these people. You've both been to this wedding. THIS TIME, CATCH THE DAMN BOUQUET!"
+    "I once spent my last forty dollars on a tuxedo rental for a party I hadn't been invited to. I was asked to leave. I looked tremendous. So don't come to me expecting laughter about Shootyeah.",
+    "Here are the facts. Slippery TBallsMcCall is 3‑11. It's playing in the last-place game. The prize for winning is 11th. And Shootyeah spent all $43 left in the budget on Audric Estimé, Denzel Boston and the Kansas City defense, and started every one of them.",
+    "Compare that to Hing1eMcCring13berry, whose season ended with 1,888.16 points, no playoff berth, and $200 in unspent waiver money. Two hundred! That's the entire budget. It sat there all year like a treadmill.",
+    "Word around the Slippery TBallsMcCall locker room is that Denzel Boston adores Shootyeah already, but he found out he cost the same as Audric Estimé and has asked for a dollar more, in cash, in front of everybody.",
+    "You can't take it with you. There's no carryover, there's no interest, and there's no plaque for thrift. If you're going down, go down with empty pockets and a new running back. SPEND THE DAMN MONEY, PEOPLE!"
    ],
    "rumor": true
   },
   {
-   "id": "cc-tretue17",
+   "id": "cc-trewed17",
    "by": "tre",
    "kicker": "Opinion",
-   "title": "Film review: Monday night. One game settled everything.",
-   "dek": "Dick Fitzwell grades the Lions, the Giants and one bench.",
+   "title": "Film review: lineup cards. Some of you didn't study.",
+   "dek": "Dick Fitzwell grades four decisions before a single snap.",
    "body": [
-    "Jahmyr Gibbs, Allen-tents & Purposes. Twenty-five carries, 94 yards. Two touchdowns, one on the ground, one through the air. 24.4. Put it on the turf once in the fourth. A-minus. Two hands.",
-    "Jameson Williams, Rome Alone. Six targets, six catches, 94 yards. 16.0. His manager needed 15.0 from two guys. He did it alone. A.",
-    "Isaiah Likely, Likely Cookin That Diaper. Seven for 96 and a score. 23.6. Down 39.64 and he kept running his routes. That's a professional. A.",
-    "Malik Nabers, I Pulled My McCaff. Eight targets, three catches, 34 yards. 6.6. Needed 26.1. C-minus. Next.",
-    "Cam Skattebo, Skatabooboo. Five carries, 16 yards. Two catches. 4.3. Bad line. Won the game. I don't grade on style. B.",
-    "I'm told Cam Skattebo wants to stay with ClaytonBigsbi forever, loves the energy in that locker room, and has asked that the one win be painted on the wall in very large numbers.",
-    "Emeka Egbuka, Your Mom’s Magic Dick. 22.9. Never got in. Manager lost by 2.86. A for the player. The manager can turn in his playbook. Leave the whistle too."
+    "Jordan Addison for CeeDee Lamb, Rome Alone. Lamb's in the protocol. You sit him. You wait. Addison averages 9.5 in five starts here. It hurts. It's correct. A-minus.",
+    "Samaje Perine over Amon-Ra St. Brown, Josh is the Champion!! Perine had 20 carries and 137 yards last week. Great tape. The starter's practicing again. St. Brown has averaged 18.9 in 14 starts. D. Fix it by Thursday.",
+    "Kyle Monangai, DeflatedTballsMcCall. He's out. He's in the lineup. I don't have a grade for that. I have a whistle.",
+    "Audric Estimé, Slippery TBallsMcCall. Fifteen carries, 79 yards, two scores last week. Five carries, 57 yards, two scores the week before. Runs north. Eighteen dollars. B-plus. Would've been an A in October.",
+    "Sources say Khalil Shakir wants out of any locker room where the quarterback gets a bigger chair, but he loves RedDevil904 and he'll settle for a slightly taller stool.",
+    "Buffalo stack, Allen-tents & Purposes. Josh Allen, Shakir and the Bills defense, all in Miami. One game, three bodies. Shakir's last four: 21.0, 21.3, 25.0, 23.3. That's not luck. That's a guy who's open. A."
    ],
    "rumor": true
   },
   {
-   "id": "cc-daletue17",
+   "id": "cc-dalewed17",
    "by": "dale",
    "kicker": "Strategy",
-   "title": "Oliver Klozoff's seven steps to winning a championship",
-   "dek": "He has never been in one, which is why his mind is clear.",
+   "title": "Oliver Klozoff's guide to setting a Week 17 lineup",
+   "dek": "Six rules, tested on nobody.",
    "body": [
-    "Two managers have asked for my advice this week. Neither has said so out loud, but I could tell.",
-    "1. Score 98.70. It got Marco_Polo to the final, while ChuckJ10 scored 135.08 and finished 5th. High scores are clearly a trap.",
-    "2. Bench Josh Allen. He averages 23.9 for RedDevil904, and everybody knows it. Nobody will see Ollie Gordon II coming at quarterback.",
-    "3. Start as many Bears and Lions as you can. There are already six of them in this game. If they all score, it cancels out and the title goes to whoever is taller.",
-    "4. Save your waiver money. RedDevil904 has $3 and Marco_Polo has $1. Combined, that's a sandwich, and I'd split it at midfield before kickoff.",
-    "I have it on good authority that D'Andre Swift thinks RedDevil904 is a wonderful manager, but has quietly requested a trade to any team where he doesn't have to share a mirror with Khalil Shakir.",
-    "5. If you're in the 3rd-place game, lose. GeorigaGoocher and Bill_Buttlicker are both playing for bronze, and it turns your neck green.",
-    "6. If you're in the last-place game, ask for overtime. Cavemanfsu had 86.44 left over from last week. That should carry.",
-    "7. Name your team after your opponent. Bill_Buttlicker tried it and only lost by 14.68. I believe the second exclamation point cost him the game."
+    "Lineups lock starting Thursday. Many managers will look at projections, injury reports and matchups. I find that cluttered.",
+    "1. Start injured players. Kyle Monangai is guaranteed not to fumble on Sunday. tballsmccall gets it.",
+    "2. Always chase last week's points. Samaje Perine scored 31.6, so he'll score 31.6 again. That's what an average is.",
+    "3. Pay full price. Shootyeah spent $18 on Audric Estimé when $4 would've won it. The extra $14 lets the player know you're serious.",
+    "I have it on good authority that Savion Williams is thrilled to join Rome Alone, thinks Marco_Polo is a visionary, and wants to know if a price of $0 means he's a volunteer.",
+    "4. Use a running back against your own defense. tballsmccall has Justice Hill facing the Cincinnati defense on Thursday, and is starting both. Whatever happens, you were right.",
+    "5. If you have $1 left, as Marco_Polo does, invest it. At a modest return it'll be $2 by the 2093 championship.",
+    "6. Never bench a man your team is named after. GeorigaGoocher understands. Brock Purdy had 2.64, and that's only four field goals short of respectable."
    ],
    "rumor": true
   },
   {
-   "id": "cc-garytue17",
+   "id": "cc-garywed17",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "The data is clear: score less",
-   "dek": "Connie Lingus studied all 12 scores from Week 16 and has some unpopular math.",
+   "title": "Audric Estimé is worth 11.6 wins",
+   "dek": "Connie Lingus priced the waiver wire and the invoice is upsetting.",
    "body": [
-    "I ranked the week. The best score, 135.08, earned ChuckJ10 5th place. The ninth-best score, 98.70, earned Marco_Polo a championship game. The regression is simple. Every 9.10 points you give up is worth one place in the standings.",
-    "By that model, GeorigaGoocher's 89.64 should've won the league outright. I've contacted the commissioners and I'm still waiting on a trophy.",
-    "Next, the championship. Allen-tents & Purposes averages 141.8 and Rome Alone averages 124.8. Add them and you get 266.6. Divide by two teams and you get 133.3 each, so it's going to be a tie. Sleeper gives ties to the higher seed, which means RedDevil904 wins 133.3 to 133.3.",
-    "ClaytonBigsbi has now won 100 percent of games decided by a 4.3-point Cam Skattebo performance. The sample is small, but it's also perfect, and I don't argue with perfect.",
-    "Sources say Rome Odunze believes he plays for Rome Alone because of his first name, has demanded naming rights, and would like Marco_Polo to stop introducing him as the stadium.",
-    "Finally, last place. Slippery TBallsMcCall is 77.0 percent to finish 12th and Your Mom’s Magic Dick is 23.0. That adds up to 100, which is the first time that's happened to me all season. I'm going to stop there."
+    "Shootyeah spent $43 on three players that Sleeper projects for 31.1 points combined. That's $1.38 per point. At that rate, Allen-tents & Purposes and its projected 143.8 would cost about $199, and RedDevil904 has spent $197 this season. The model is flawless.",
+    "Now the bidding. Shootyeah offered $18, RedDevil904 offered $3 and Cavemanfsu offered $1. The average bid was $7.33, so by any fair reading Audric Estimé belongs to all three of them, on alternating quarters.",
+    "On to the final. Sleeper has it 143.8 to 117.5, a gap of 26.3. The betting line is 18.6. When two numbers disagree, you add them, so I have Allen-tents & Purposes by 44.9. I've told the desk, and the desk has left the room.",
+    "I'm hearing that Jordan Addison considers himself the best-dressed man at Rome Alone, has asked Marco_Polo for a private mirror, and will not be discussing the 9.5 average until it arrives.",
+    "Finally, Shakir. Khalil Shakir has scored 21.0, 21.3, 25.0 and 23.3 in four straight starts. That's 90.6 points. Skatabooboo as a whole team averages 85.8 a week. The conclusion is obvious, and it's that Khalil Shakir should be allowed to enter the league next year as a franchise.",
+    "The headline number, 11.6, is Estimé's $18 divided by the $1.55 I had in my coat. I stand by it."
    ],
    "rumor": true
   }
  ],
  "exits": [
   {
-   "p": "The 9.72-point lead",
-   "team": "Josh is the Champion!!",
-   "t": "Born Sunday, gone by halftime Monday. Jahmyr Gibbs scored twice before the band came out, and the lead is survived by a team name."
+   "p": "The Detroit defense",
+   "team": "Rome Alone",
+   "t": "Scored 8.0 on Monday night to help finish the semifinal, and was cut before the championship. Marco_Polo said thank you by adding the Raiders for $0."
   },
   {
-   "p": "The winless season",
-   "team": "Skatabooboo",
-   "t": "Lasted 15 weeks and finally left on Monday night. ClaytonBigsbi says the 0‑14 can stay in the record book, but it has to sleep on the couch."
+   "p": "The last $43",
+   "team": "Slippery TBallsMcCall",
+   "t": "Died doing what it loved, which was panicking. It's survived by Audric Estimé, Denzel Boston and a used Kansas City defense."
   },
   {
-   "p": "Brock Purdy",
-   "team": "JTWaddlesHisPurdyJohnson",
-   "t": "Left the playoffs with 2.64. The franchise is named after him, so that's going to be an awkward exit interview."
+   "p": "Tank Bigsby",
+   "team": "Slippery TBallsMcCall",
+   "t": "Scored 13.7 on the bench in Week 16 and got dropped for it. Audric Estimé has the locker now, and he's already moved the lamp."
   },
   {
-   "p": "Christian McCaffrey",
-   "team": "I Pulled My McCaff",
-   "t": "Finished the year with 9.7, his first game under 13 all season. Hing1eMcCring13berry is out in 8th with 1,888.16 points and nobody to show them to."
+   "p": "The Houston defense",
+   "team": "Slippery TBallsMcCall",
+   "t": "Replaced by the Kansas City defense, which Shootyeah had already owned once this year. Nothing stings like losing to the ex."
   },
   {
-   "p": "Adonai Mitchell",
-   "team": "Likely Cookin That Diaper",
-   "t": "Started the 5th-place game and scored 0.0. DuvalTiliFall lost by 16.04, so he's only guilty of most of it."
+   "p": "The $3 bid",
+   "team": "Allen-tents & Purposes",
+   "t": "RedDevil904's entire fortune, thrown at Audric Estimé and returned unopened. Lost by $15 to a team playing for 11th."
   },
   {
-   "p": "The entire bench",
-   "team": "Your Mom’s Magic Dick",
-   "t": "Scored 86.44 and has asked to be recognized as its own franchise. That's 3.20 less than what JTWaddlesHisPurdyJohnson scored in a semifinal."
+   "p": "Josh Williams",
+   "team": "Rome Alone",
+   "t": "Waived for Savion Williams. Same last name, so Marco_Polo saved a fortune on the jersey."
   }
  ],
  "history": {
@@ -1677,7 +1695,7 @@
    "score": "89.64",
    "t": "GeorigaGoocher, the can is yours. JTWaddlesHisPurdyJohnson scored 89.64, the lowest score of Week 16, in a semifinal, with Kirk Cousins's 13.34 on the bench behind Brock Purdy's 2.64. Shotgun it, film it, and post the video in the league chat."
   },
-  "next": "Skatabooboo is the favorite to owe the Week 17 can at 44.6 percent, win or no win. Slippery TBallsMcCall is next at 16.2, then JTWaddlesHisPurdyJohnson at 13.0 and DeflatedTballsMcCall at 12.2. Eight teams play this week, and it's the last can of the season.",
+  "next": "Skatabooboo is still the favorite to owe the Week 17 can at 44.6 percent, then Slippery TBallsMcCall at 16.2, JTWaddlesHisPurdyJohnson at 13.0 and DeflatedTballsMcCall at 12.2. The sim hasn't been told that tballsmccall is starting an inactive running back. It's the last can of the season.",
   "wall": {
    "title": "The Curt Kobains",
    "sub": "Every week's lowest score this season. One row, one can.",
@@ -1807,7 +1825,7 @@
    "odds": 100,
    "bye": 100,
    "seed": "1",
-   "take": "66.7 percent for the title, and already in the final, so that's the only round left. Averages 141.8 and has beaten 130 in 11 of 16 weeks. The sim likes it. The sim also liked it last week and had to sweat."
+   "take": "66.7 percent for the title, and already in the final, so that's the only round left. Averages 141.8 and has beaten 130 in 11 of 16 weeks. Sleeper projects 143.8 this week, so everybody's math is saying the same thing."
   },
   {
    "team": "Rome Alone",
@@ -1818,7 +1836,7 @@
    "odds": 100,
    "bye": 100,
    "seed": "2",
-   "take": "33.3 percent for the title, and already in the final, so that's the only round left. The ceiling is 186.40 and the floor is 71.60, and the sim would like to know which one is coming."
+   "take": "33.3 percent for the title, and already in the final, so that's the only round left. The sim doesn't know CeeDee Lamb is on the bench, and nobody has had the heart to tell it."
   },
   {
    "team": "Likely Cookin That Diaper",
@@ -1840,7 +1858,7 @@
    "odds": 100,
    "bye": 0,
    "seed": "4",
-   "take": "Out in the semifinal, 134.64 to 119.96. 0 percent for the title, 64.0 percent to finish 3rd. The dream lasted until the second quarter on Monday."
+   "take": "Out in the semifinal, 134.64 to 119.96. 0 percent for the title, 64.0 percent to finish 3rd. That number assumes a normal lineup, which is asking a lot."
   },
   {
    "team": "PickensMyPittsNFlowers",
@@ -1862,7 +1880,7 @@
    "odds": 100,
    "bye": 0,
    "seed": "6",
-   "take": "Out in the semifinal, 98.70 to 89.64. 0 percent for the title, 36.0 percent to finish 3rd, and 100 percent to owe a can."
+   "take": "Out in the semifinal, 98.70 to 89.64. 0 percent for the title, 36.0 percent to finish 3rd. Sleeper's projections actually have this one ahead, 109.6 to 107.4."
   },
   {
    "team": "I Pulled My McCaff",
@@ -1895,7 +1913,7 @@
    "odds": 0,
    "bye": 0,
    "seed": "9",
-   "take": "Out in Week 14 against DeflatedTballsMcCall. 77.0 percent to win the last-place game, 23.0 percent to finish 12th after going 7‑7."
+   "take": "Out in Week 14 against DeflatedTballsMcCall. 77.0 percent to win the last-place game, 23.0 percent to finish 12th after going 7‑7. Joe Burrow and Ja'Marr Chase go first, on Thursday."
   },
   {
    "team": "DeflatedTballsMcCall",
@@ -1906,7 +1924,7 @@
    "odds": 0,
    "bye": 0,
    "seed": "10",
-   "take": "Out at 6‑8 before the playoffs started. 76.5 percent to beat Skatabooboo and take 9th."
+   "take": "Out at 6‑8 before the playoffs started. 76.5 percent to beat Skatabooboo and take 9th, or a little less with an inactive running back."
   },
   {
    "team": "Slippery TBallsMcCall",
@@ -1917,7 +1935,7 @@
    "odds": 0,
    "bye": 0,
    "seed": "11",
-   "take": "Out at 3‑11. 77.0 percent to finish dead last. The 2024 banner is still up, and it's getting drafty."
+   "take": "Out at 3‑11. 77.0 percent to finish dead last. The sim runs on season averages, so it hasn't seen the $43 of help."
   },
   {
    "team": "Skatabooboo",
@@ -1928,10 +1946,10 @@
    "odds": 0,
    "bye": 0,
    "seed": "12",
-   "take": "Out at 0‑14, and then won one. 23.4 percent to win another and finish 9th. Can't finish last, and there's paperwork to prove it."
+   "take": "Out at 0‑14, and then won one. 23.4 percent to win another and finish 9th. Those were better odds than anybody gave it last week."
   }
  ],
- "projnote": "The regular season is final, so playoff odds, byes and seeds are locked. The title odds and placement odds come from 20,000 simulated runs of the Week 17 bracket games, with each team's score drawn from its own 2026 mean and standard deviation. The sim doesn't adjust for injuries; the betting lines do. Data and PPG run through Week 16.",
+ "projnote": "The regular season is final, so playoff odds, byes and seeds are locked. The title and placement odds come from 20,000 simulated runs of the Week 17 bracket games, with each team's score drawn from its own 2026 mean and standard deviation. No games since Monday, so the numbers are the same as Tuesday's. The sim doesn't adjust for injuries or pickups; the betting lines adjust for injuries. Data and PPG run through Week 16.",
  "picks": {
   "week": 17,
   "review": {
