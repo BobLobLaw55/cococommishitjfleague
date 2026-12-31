@@ -655,6 +655,24 @@ a[href^="#team-"]:hover{text-decoration:underline!important}
 .press-h h2{margin:10px 0 4px;color:#f6eef2;font-size:clamp(24px,5vw,38px);line-height:1.08}
 .press-h p{margin:0;color:#d9c6d1}
 .press video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0c0609}
+.press-c{border-top:1px solid #3a2133;padding:16px 18px 18px;color:#f6eef2}
+.press-c h3{margin:0 0 10px;font-size:22px;color:#f6eef2}
+.pc-form{display:grid;gap:10px}
+.pc-form select,.pc-form textarea{width:100%;box-sizing:border-box;background:#120a10;color:#f6eef2;border:1px solid #6b4560;border-radius:10px;padding:11px 12px;font:400 16px/1.4 Inter,sans-serif}
+.pc-form textarea{resize:vertical;min-height:84px}
+.pc-form :focus-visible,.pc-del:focus-visible{outline:2px solid #ffb238;outline-offset:2px}
+.pc-hp{position:absolute;left:-9999px;width:1px;height:1px}
+.pc-row{display:flex;align-items:center;justify-content:flex-end;gap:12px}
+.pc-n{color:#d9c6d1;font-size:14px}
+.pc-send{background:#ff4f9a;color:#14060d;border:0;border-radius:999px;min-height:44px;padding:0 26px;font:700 16px/1 Inter,sans-serif;cursor:pointer}
+.pc-send:disabled{opacity:.6}
+.pc-msg{margin:8px 0 0;color:#ffb238;font-size:15px}.pc-msg:empty{display:none}
+.pc-list{list-style:none;margin:14px 0 0;padding:0;max-height:560px;overflow:auto}
+.pc-list li{border-top:1px solid #3a2133;padding:12px 0}
+.pc-top{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}.pc-top b{color:#ff8fbf}.pc-top span{color:#a48d9b;font-size:13px}
+.pc-list p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:#f6eef2}
+.pc-del{margin-left:auto;background:none;border:0;color:#d9c6d1;text-decoration:underline;font:400 14px/1 Inter,sans-serif;padding:8px 0;cursor:pointer}
+.pc-none{color:#d9c6d1}
 .press-v{position:relative}
 .press-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;border:3px solid #f6eef2;background:#ff4f9a;color:#14060d;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
 .press-play[hidden]{display:none}
@@ -930,7 +948,7 @@ h1,h3,.hl{overflow-wrap:anywhere}
   function pressBox(){
     return '<div class="sec press" id="press"><div class="press-h"><span class="press-k">Watch this first</span><h2>The Championship Press Conference</h2><p>Josh and Marcus take questions before the final. Some of the questions are even about football.</p></div>'+
       '<div class="press-v"><video controls playsinline webkit-playsinline preload="metadata" poster="video/press-conference.jpg" width="1280" height="720" src="video/press-conference.mp4?v=2" aria-label="Championship Press Conference video"></video><button type="button" class="press-play" aria-label="Play the press conference"><svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div>'+
-      '<div class="press-f">7 min 32 sec · Sound on · Not safe for work<p class="press-msg" role="status"></p><a href="video/press-conference.mp4?v=2" target="_blank" rel="noopener">Won\'t play? Open the video by itself</a></div></div>';
+      '<div class="press-f">7 min 32 sec · Sound on · Not safe for work<p class="press-msg" role="status"></p><a href="video/press-conference.mp4?v=2" target="_blank" rel="noopener">Won\'t play? Open the video by itself</a></div><div class="press-c" id="press-c"></div></div>';
   }
   document.addEventListener("click",function(e){
     var b=e.target.closest&&e.target.closest(".press-play");if(!b)return;
@@ -1407,5 +1425,6 @@ fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);add
   });
 })();
 </script>
+<script src="comments.js?v=1"></script>
 </body>
 </html>
