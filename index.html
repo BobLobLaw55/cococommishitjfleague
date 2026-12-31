@@ -649,6 +649,13 @@ a[href^="#team-"]:hover{text-decoration:underline!important}
 .pk-res{width:100%;font-size:12.5px;line-height:1.45;padding:7px 10px;border-radius:4px;background:rgba(0,0,0,.4);color:#f6eef2}
 .pk-res b{display:inline-block;font:700 10px var(--body);letter-spacing:.12em;text-transform:uppercase;padding:2px 7px;border-radius:2px;margin-right:6px}
 .pk-res.hit b{background:#5fe3a8;color:#0c1a13}.pk-res.miss b{background:#ff4f9a;color:#14060d}.pk-res.live b{background:#ffb238;color:#1a1004}
+.press{border:2px solid #ff4f9a;border-radius:16px;background:#1e1019;padding:0;overflow:hidden;margin-top:18px}
+.press-h{padding:16px 18px 14px}
+.press-k{display:inline-block;background:#ff4f9a;color:#14060d;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:6px}
+.press-h h2{margin:10px 0 4px;color:#f6eef2;font-size:clamp(24px,5vw,38px);line-height:1.08}
+.press-h p{margin:0;color:#d9c6d1}
+.press video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0c0609}
+.press-f{padding:10px 18px 13px;color:#ffb238;font:600 17px/1.2 "Barlow Condensed",sans-serif}
 </style>
 
 <style id="playoffs">
@@ -915,9 +922,15 @@ h1,h3,.hl{overflow-wrap:anywhere}
     if(D.week>=15) h+=playoffBox();
     return h?'<div class="topboxes">'+h+'</div>':'';
   }
+  function pressBox(){
+    return '<div class="sec press" id="press"><div class="press-h"><span class="press-k">Watch this first</span><h2>The Championship Press Conference</h2><p>Josh and Marcus take questions before the final. Some of the questions are even about football.</p></div>'+
+      '<video controls playsinline preload="none" poster="video/press-conference.jpg" width="1280" height="720" aria-label="Championship Press Conference video"><source src="video/press-conference.mp4" type="video/mp4"><a href="video/press-conference.mp4">Watch the video</a></video>'+
+      '<div class="press-f">7 min 32 sec · Sound on · Not safe for work</div></div>';
+  }
+  window.addEventListener("hashchange",function(){setTimeout(function(){var v=document.querySelector("#press video");if(v&&!v.paused&&!v.offsetParent)v.pause();},60);});
   function home(){
     var s=D.stories, lead=s[0], rest=s.slice(1);
-    var h=(window.FPGames?FPGames.tease():'')+topBoxes()+'<div class="sec top-sec">'+head("Top Stories")+'<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+'<a class="hl" href="#story-'+lead.id+'">'+esc(lead.title)+'</a></h1><p class="dek">'+esc(lead.dek)+'</p><div class="byl"><span>By the Foreplay news desk</span><span>'+mins(lead)+'</span></div><a class="cta" href="#story-'+lead.id+'">Read the full story</a></article><aside class="tsl"><h3 class="tsl-h">More top stories</h3>'+rest.map(function(x){return '<a class="tsr" href="#story-'+x.id+'"><span class="tsk">'+esc(x.kicker)+'</span><b>'+esc(x.title)+'</b><span class="tsr-go" aria-hidden="true">&rarr;</span></a>';}).join("")+'</aside></div></div>';
+    var h=pressBox()+(window.FPGames?FPGames.tease():'')+topBoxes()+'<div class="sec top-sec">'+head("Top Stories")+'<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+'<a class="hl" href="#story-'+lead.id+'">'+esc(lead.title)+'</a></h1><p class="dek">'+esc(lead.dek)+'</p><div class="byl"><span>By the Foreplay news desk</span><span>'+mins(lead)+'</span></div><a class="cta" href="#story-'+lead.id+'">Read the full story</a></article><aside class="tsl"><h3 class="tsl-h">More top stories</h3>'+rest.map(function(x){return '<a class="tsr" href="#story-'+x.id+'"><span class="tsk">'+esc(x.kicker)+'</span><b>'+esc(x.title)+'</b><span class="tsr-go" aria-hidden="true">&rarr;</span></a>';}).join("")+'</aside></div></div>';
     var HS=D.hotseat||{trying:[],gfy:[]};var first=function(t){return (t||"").split(/(?<=[.!?])\s+/)[0];};
     h+=pickBlocks();
     if(D.week>=15) h+=whereTease(true);
