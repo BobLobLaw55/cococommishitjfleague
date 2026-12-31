@@ -655,6 +655,11 @@ a[href^="#team-"]:hover{text-decoration:underline!important}
 .press-h h2{margin:10px 0 4px;color:#f6eef2;font-size:clamp(24px,5vw,38px);line-height:1.08}
 .press-h p{margin:0;color:#d9c6d1}
 .press video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0c0609}
+.press-v{position:relative}
+.press-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;border:3px solid #f6eef2;background:#ff4f9a;color:#14060d;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
+.press-play[hidden]{display:none}
+.press-msg{margin:6px 0 0;color:#f6eef2}.press-msg:empty{display:none}
+.press-f a{display:block;width:fit-content;margin-top:4px;padding:8px 0;color:#ff8fbf;text-decoration:underline}
 .press-f{padding:10px 18px 13px;color:#ffb238;font:600 17px/1.2 "Barlow Condensed",sans-serif}
 </style>
 
@@ -924,9 +929,20 @@ h1,h3,.hl{overflow-wrap:anywhere}
   }
   function pressBox(){
     return '<div class="sec press" id="press"><div class="press-h"><span class="press-k">Watch this first</span><h2>The Championship Press Conference</h2><p>Josh and Marcus take questions before the final. Some of the questions are even about football.</p></div>'+
-      '<video controls playsinline preload="none" poster="video/press-conference.jpg" width="1280" height="720" aria-label="Championship Press Conference video"><source src="video/press-conference.mp4" type="video/mp4"><a href="video/press-conference.mp4">Watch the video</a></video>'+
-      '<div class="press-f">7 min 32 sec · Sound on · Not safe for work</div></div>';
+      '<div class="press-v"><video controls playsinline webkit-playsinline preload="metadata" poster="video/press-conference.jpg" width="1280" height="720" src="video/press-conference.mp4?v=2" aria-label="Championship Press Conference video"></video><button type="button" class="press-play" aria-label="Play the press conference"><svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div>'+
+      '<div class="press-f">7 min 32 sec · Sound on · Not safe for work<p class="press-msg" role="status"></p><a href="video/press-conference.mp4?v=2" target="_blank" rel="noopener">Won\'t play? Open the video by itself</a></div></div>';
   }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest(".press-play");if(!b)return;
+    var v=b.parentNode.querySelector("video"),m=document.querySelector(".press-msg");
+    var bad=function(why){b.hidden=false;m.textContent="It didn't start ("+why+"). Tap play again, or use the link below.";};
+    m.textContent="Loading…";b.hidden=true;
+    if(v.error||v.networkState===3) v.load();
+    v.onplaying=function(){m.textContent="";b.hidden=true;};
+    v.onerror=function(){bad("error "+(v.error?v.error.code:"unknown"));};
+    var p=v.play();if(p&&p.catch)p.catch(function(x){if(x.name!=="AbortError")bad(x.name);});
+  });
+  document.addEventListener("play",function(e){if(e.target.closest&&e.target.closest("#press")){var b=document.querySelector(".press-play");if(b)b.hidden=true;}},true);
   window.addEventListener("hashchange",function(){setTimeout(function(){var v=document.querySelector("#press video");if(v&&!v.paused&&!v.offsetParent)v.pause();},60);});
   function home(){
     var s=D.stories, lead=s[0], rest=s.slice(1);
